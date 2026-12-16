@@ -1,0 +1,218 @@
+{
+  "id": "b1_08_verben_praepositionen",
+  "level": "B1",
+  "order": 8,
+  "title": "Управление глаголов с предлогами (Verben mit Präpositionen)",
+  "shortDesc": "Почему warten AUF, denken AN и träumen VON — плюс главное правило B1: люди (auf wen?) vs вещи (worauf? / darauf)",
+  "blocks": {
+    "intro": "В немецком языке десятки важнейших глаголов «приклеены» к строго определённому предлогу и падежу — и они часто НЕ совпадают с русским! По-русски мы говорим «ждать автобус» (без предлога), а по-немецки — «warten AUF den Bus» (+ Akkusativ); «думать О чём-то» — «denken AN + Akk»; «бояться чего-то» — «Angst haben VOR + Dat». Но главная фишка уровня B1 — это вопросы и местоименные наречия с «wo(r)-» и «da(r)-»: если речь идёт о ВЕЩИ или действии, немцы склеивают предлог в одно слово («Worauf wartest du? — Ich warte darauf!»), а если о ЧЕЛОВЕКЕ — используют падежное слово («Auf wen wartest du? — Auf meinen Bruder / Auf ihn!»).",
+    "detector": {
+      "title": "Главные группы глаголов и правило «Вещь vs Человек»",
+      "signals": [
+        {
+          "label": "Топ глаголов с AKKUSATIV (учим связкой!)",
+          "items": ["warten auf + Akk (ждать)", "denken an + Akk (думать о)", "sich erinnern an + Akk (вспоминать)", "sich interessieren für + Akk (интересоваться)", "sich kümmern um + Akk (заботиться о)", "bitten um + Akk (просить о)", "danken für + Akk (благодарить за)", "sich ärgern über + Akk (злиться из-за)", "achten auf + Akk (следить за)"]
+        },
+        {
+          "label": "Топ глаголов с DATIV (учим связкой!)",
+          "items": ["träumen von + Dat (мечтать о)", "sprechen mit + Dat (говорить с)", "teilnehmen an + Dat (участвовать в)", "abhängen von + Dat (зависеть от)", "Angst haben vor + Dat (бояться чего/кого)", "fragen nach + Dat (спрашивать о)", "sich treffen mit + Dat (встречаться с)", "gratulieren zu + Dat (поздравлять с)"]
+        },
+        {
+          "label": "Опасные пары с разным предлогом / смыслом!",
+          "items": ["sich freuen AUF + Akk (ждать будущее!) vs sich freuen ÜBER + Akk (радоваться настоящему/прошлому!)", "sprechen MIT + Dat (с кем) vs sprechen ÜBER + Akk (о чём)", "sich beschweren BEI + Dat (у кого) vs ÜBER + Akk (на что)"]
+        },
+        {
+          "label": "Вещь / событие → WO(R)- / DA(R)-! (перед гласной вставляем -r-!)",
+          "items": ["auf → worauf? / darauf", "an → woran? / daran", "über → worüber? / darüber", "um → worum? / darum", "mit → womit? / damit", "von → wovon? / davon", "für → wofür? / dafür", "vor → wovor? / davor"]
+        },
+        {
+          "label": "Человек → Предлог + WEN (Akk) / WEM (Dat) — НИКОГДА не wo-/da-!",
+          "items": ["Auf wen wartest du? — Auf ihn! (НЕ worauf / darauf!)", "Mit wem sprichst du? — Mit ihr! (НЕ womit / damit!)", "An wen denkst du? — An meine Mutter!"]
+        }
+      ]
+    },
+    "tables": [
+      {
+        "title": "Ключевые глаголы с предлогами (русские ловушки B1)",
+        "headers": ["Глагол + предлог", "Падеж", "Перевод", "Пример уровня B1"],
+        "rows": [
+          ["warten auf", "Akkusativ", "ждать", "Ich warte auf den nächsten Zug."],
+          ["denken an", "Akkusativ", "думать о", "Ich denke oft an unseren Urlaub."],
+          ["sich erinnern an", "Akkusativ", "вспоминать о", "Erinnerst du dich an das Gespräch?"],
+          ["sich freuen auf", "Akkusativ", "предвкушать (будущее)", "Ich freue mich auf den Sommer!"],
+          ["sich freuen über", "Akkusativ", "радоваться (уже есть)", "Ich freue mich über dein Geschenk!"],
+          ["sich interessieren für", "Akkusativ", "интересоваться", "Sie interessiert sich für Architektur."],
+          ["sich kümmern um", "Akkusativ", "заботиться о", "Wer kümmert sich um die Katze?"],
+          ["sich ärgern über", "Akkusativ", "злиться из-за", "Er ärgert sich über die Verspätung."],
+          ["träumen von", "Dativ", "мечтать о / видеть во сне", "Ich träume von einer eigenen Wohnung."],
+          ["teilnehmen an", "Dativ", "участвовать в", "Ich nehme an dem Deutschkurs teil."],
+          ["abhängen von", "Dativ", "зависеть от", "Das hängt ganz vom Wetter ab."],
+          ["Angst haben vor", "Dativ", "бояться", "Viele Menschen haben Angst vor Spinnen."]
+        ]
+      },
+      {
+        "title": "Как спрашивать и заменять: Вещь (wo-/da-) vs Человек (wen/wem)",
+        "headers": ["Связка", "О ВЕЩИ (вопрос → ответ)", "О ЧЕЛОВЕКЕ (вопрос → ответ)", "С придаточным (dass / zu)"],
+        "rows": [
+          ["warten auf + Akk", "Worauf? → Darauf.", "Auf wen? → Auf ihn.", "Ich warte darauf, dass er anruft."],
+          ["denken an + Akk", "Woran? → Daran.", "An wen? → An sie.", "Denk daran, das Fenster zu schließen!"],
+          ["sprechen über + Akk", "Worüber? → Darüber.", "Über wen? → Über ihn.", "Wir sprechen darüber, was wir machen."],
+          ["träumen von + Dat", "Wovon? → Davon.", "Von wem? → Von dir.", "Ich träume davon, im Ausland zu leben."],
+          ["sich treffen mit + Dat", "Womit? → Damit.", "Mit wem? → Mit ihm.", "— (обычно про людей!)"],
+          ["sich interessieren für + Akk", "Wofür? → Dafür.", "Für wen? → Für sie.", "Ich interessiere mich dafür, wie das klappt."]
+        ]
+      }
+    ],
+    "breakdown": [
+      {
+        "de": "Worauf freust du dich am meisten? — Ich freue mich darauf, im Sommer ans Meer zu fahren.",
+        "ru": "Чего ты ждёшь с наибольшей радостью? — Я с радостью жду поездки на море летом.",
+        "steps": "Речь о будущем событии (вещи/действии) -> «sich freuen auf». Предлог «auf» начинается с гласной, поэтому вставляем буферную -r- -> «Worauf?» и «darauf» (которое служит «мостиком» перед инфинитивом с zu!)."
+      },
+      {
+        "de": "Auf wen wartest du hier? — Ich warte auf meinen Bruder, er kommt gleich.",
+        "ru": "Кого ты здесь ждёшь? — Я жду своего брата, он сейчас подойдёт.",
+        "steps": "Речь о ЧЕЛОВЕКЕ! Поэтому «Worauf?» здесь запрещено -> берём «Auf wen?» (потому что «warten auf» требует Akkusativ!). Ответ: «auf meinen Bruder» (или «auf ihn»)."
+      },
+      {
+        "de": "Wovon träumst du? — Ich träume von einem kleinen Haus in den Bergen.",
+        "ru": "О чём ты мечтаешь? — Я мечтаю о маленьком домике в горах.",
+        "steps": "«träumen von + Dativ» (не «über»!). Предлог «von» начинается с согласной -> просто «Wovon?» (без -r-). В ответе «das Haus» в Dativ -> «von einem kleinen Haus»."
+      },
+      {
+        "de": "Ich ärgere mich darüber, dass der Zug schon wieder Verspätung hat.",
+        "ru": "Я злюсь из-за того, что поезд снова опаздывает.",
+        "steps": "Супер-конструкция B1! Когда после глагола с предлогом идёт придаточное «dass...» или «zu...», в главном предложении ставится «мостик» da(r)+предлог: «sich ärgern über» -> «darüber, dass...»!"
+      }
+    ],
+    "traps": [
+      "ГЛАВНАЯ ЛОВУШКА: «wo(r)-» и «da(r)-» работают ТОЛЬКО для предметов, фактов и событий! О людях ВСЕГДА спрашивают «Предлог + wen (Akk) / wem (Dat)»: «Mit wem sprichst du?» (НИКОГДА не «Womit sprichst du?» про человека!).",
+      "Не путайте «sich freuen AUF» (радоваться ПРЕДСТОЯЩЕМУ событию: auf den Urlaub) и «sich freuen ÜBER» (радоваться тому, что УЖЕ есть или было: über das Geschenk)!",
+      "Запомните 3 главные нестыковки с русским: «warten AUF» (ждать), «Angst haben VOR + Dat» (бояться), «träumen VON + Dat» (мечтать о) — здесь дословный перевод с русского всегда ведёт к ошибке!",
+      "Буква «-r-» в wo(r)- / da(r)- вставляется ТОЛЬКО когда предлог начинается на гласную (an, auf, aus, in, über, um): woran, worauf, worüber, darum. Перед согласной «-r-» НЕТ: womit, wofür, wovon, wovor, dazu!"
+    ]
+  },
+  "exercises": [
+    {
+      "type": "choice",
+      "question": "Ich warte schon seit einer halben Stunde ___ den Bus!",
+      "translation": "Я жду автобус уже полчаса!",
+      "options": ["für", "auf", "über", "an"],
+      "answer": "auf",
+      "explanation": "Глагол «warten» всегда требует предлог «auf» + Akkusativ (der Bus -> den Bus)."
+    },
+    {
+      "type": "choice",
+      "question": "Ich freue mich schon riesig ___ unseren Sommerurlaub in Italien!",
+      "translation": "Я уже ужасно жду (радуюсь предстоящему) нашего летнего отпуска в Италии!",
+      "options": ["über", "auf", "von", "für"],
+      "answer": "auf",
+      "explanation": "Отпуск ещё в будущем (предвкушение) -> «sich freuen AUF + Akkusativ»."
+    },
+    {
+      "type": "choice",
+      "question": "Vielen Dank! Ich habe mich sehr ___ dein schönes Geburtstagsgeschenk gefreut.",
+      "translation": "Большое спасибо! Я очень обрадовался твоему красивому подарку на день рождения.",
+      "options": ["auf", "über", "an", "um"],
+      "answer": "über",
+      "explanation": "Подарок уже получен (настоящее/прошлое событие) -> «sich freuen ÜBER + Akkusativ»."
+    },
+    {
+      "type": "input",
+      "question": "___ (О чём?) denkst du gerade? Du wirkst so nachdenklich. (denken an)",
+      "translation": "О чём ты сейчас думаешь? Ты выглядишь таким задумчивым.",
+      "answer": "Woran",
+      "explanation": "Вопрос о вещи/мысли с «denken an»: предлог «an» начинается с гласной -> вставляем -r- -> Woran?"
+    },
+    {
+      "type": "choice",
+      "question": "___ wartest du hier vor dem Kino? — Auf meine Schwester!",
+      "translation": "Кого ты ждёшь здесь перед кинотеатром? — Мою сестру!",
+      "options": ["Worauf", "Auf wem", "Auf wen", "Darauf"],
+      "answer": "Auf wen",
+      "explanation": "Речь о ЧЕЛОВЕКЕ («meine Schwester»), поэтому «Worauf?» нельзя! «warten auf» требует Akkusativ -> Auf wen?"
+    },
+    {
+      "type": "choice",
+      "question": "Viele Kinder haben im Dunkeln Angst ___ großen Hunden.",
+      "translation": "Многие дети в темноте боятся больших собак.",
+      "options": ["über", "für", "vor", "gegen"],
+      "answer": "vor",
+      "explanation": "Устойчивая связка: «Angst haben vor + Dativ» (бояться чего-л./кого-л.)."
+    },
+    {
+      "type": "input",
+      "question": "Meine Entscheidung hängt stark ___ (от) dem Gehalt ab.",
+      "translation": "Моё решение сильно зависит от зарплаты.",
+      "answer": "von",
+      "explanation": "Глагол «abhängen» всегда требует предлог «von» + Dativ (das Gehalt -> dem Gehalt)."
+    },
+    {
+      "type": "build",
+      "translation": "Я очень интересуюсь немецкой историей.",
+      "words": ["Ich", "interessiere", "mich", "sehr", "für", "deutsche", "Geschichte."],
+      "answer": "Ich interessiere mich sehr für deutsche Geschichte.",
+      "explanation": "«sich interessieren für + Akkusativ»."
+    },
+    {
+      "type": "choice",
+      "question": "___ sprechen die Kollegen gerade? — Über das neue Projekt.",
+      "translation": "О чём сейчас говорят коллеги? — О новом проекте.",
+      "options": ["Über wen", "Worüber", "Wovon", "Darüber"],
+      "answer": "Worüber",
+      "explanation": "Вопрос о теме/предмете с «sprechen über»: предлог «über» начинается с гласной -> Worüber? (с умлаутом ü!)."
+    },
+    {
+      "type": "choice",
+      "question": "Nimmst du am Samstag auch ___ dem Wanderausflug teil?",
+      "translation": "Ты в субботу тоже участвуешь в пешем походе?",
+      "options": ["in", "auf", "an", "mit"],
+      "answer": "an",
+      "explanation": "Глагол «teilnehmen» всегда требует «an + Dativ» (der Ausflug -> dem Ausflug)."
+    },
+    {
+      "type": "input",
+      "question": "Ich ärgere mich sehr ___ (из-за того), dass es schon wieder regnet.",
+      "translation": "Я очень злюсь из-за того, что снова идёт дождь. (sich ärgern über)",
+      "answer": "darüber",
+      "explanation": "Мостик перед придаточным «dass» от «sich ärgern über»: da + r + über -> darüber!"
+    },
+    {
+      "type": "choice",
+      "question": "Während meines Urlaubs kümmert sich meine Nachbarin ___ meine Blumen.",
+      "translation": "Во время моего отпуска моя соседка заботится о моих цветах.",
+      "options": ["für", "über", "um", "an"],
+      "answer": "um",
+      "explanation": "«sich kümmern um + Akkusativ» (заботиться / присматривать за)."
+    },
+    {
+      "type": "build",
+      "translation": "Я мечтаю о спокойной жизни у моря.",
+      "words": ["Ich", "träume", "von", "einem", "ruhigen", "Leben", "am", "Meer."],
+      "answer": "Ich träume von einem ruhigen Leben am Meer.",
+      "explanation": "«träumen von + Dativ» (das Leben -> einem ruhigen Leben)."
+    },
+    {
+      "type": "choice",
+      "question": "Denk bitte ___, morgen früh deinen Ausweis mitzunehmen!",
+      "translation": "Не забудь (подумай о том), пожалуйста, завтра утром взять с собой документы!",
+      "options": ["woran", "daran", "darauf", "damit"],
+      "answer": "daran",
+      "explanation": "«denken an» + инфинитивный оборот с «zu» требует мостика «daran» (da + r + an)."
+    },
+    {
+      "type": "input",
+      "question": "___ (С кем?) hast du gestern so lange telefoniert? — Mit meinem alten Schulfreund.",
+      "translation": "С кем ты вчера так долго разговаривал по телефону? — Со своим старым школьным другом.",
+      "answer": "Mit wem",
+      "explanation": "Речь о человеке + «telefonieren mit + Dativ» -> Mit wem?"
+    },
+    {
+      "type": "build",
+      "translation": "Гости пожаловались администратору на шум в отеле.",
+      "words": ["Die", "Gäste", "haben", "sich", "beim", "Chef", "über", "den", "Lärm", "beschwert."],
+      "answer": "Die Gäste haben sich beim Chef über den Lärm beschwert.",
+      "explanation": "«sich beschweren bei + Dat» (кому жаловаться) + «über + Akk» (на что жаловаться)."
+    }
+  ]
+}

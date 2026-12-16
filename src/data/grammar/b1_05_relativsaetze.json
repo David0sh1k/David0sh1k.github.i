@@ -1,0 +1,194 @@
+{
+  "id": "b1_05_relativsaetze",
+  "level": "B1",
+  "order": 5,
+  "title": "Относительные придаточные (Relativsätze)",
+  "shortDesc": "«Человек, КОТОРЫЙ / КОТОРОГО / С КОТОРЫМ...» — железный 2-шаговый алгоритм выбора der/den/dem/denen/dessen",
+  "blocks": {
+    "intro": "Относительное придаточное (Relativsatz) описывает существительное с помощью слова «который / которая / которое / которые». В немецком для этого НЕ нужно новое слово — используется обычный определённый артикль (der, die, das, den, dem...), который берёт на себя роль слова «который» и выгоняет глагол в САМЫЙ КОНЕЦ придаточного! Самый частый ступор — выбрать правильную форму этого «который». Но есть 2-шаговый алгоритм, который работает в 100% случаев: 1) РОД и ЧИСЛО берём от существительного из ГЛАВНОГО предложения; 2) ПАДЕЖ берём от глагола или предлога внутри ПРИДАТОЧНОГО!",
+    "detector": {
+      "title": "2-шаговый алгоритм выбора относительного местоимения",
+      "signals": [
+        {
+          "label": "Шаг 1: Смотрим на слово перед запятой → узнаём РОД (der/die/das) или МН. ЧИСЛО",
+          "items": ["Der Mann, ... (м.р.)", "Die Frau, ... (ж.р.)", "Das Buch, ... (ср.р.)", "Die Freunde, ... (мн.ч.)"]
+        },
+        {
+          "label": "Шаг 2: Проверяем, какого падежа требует глагол/предлог ВНУТРИ придаточного!",
+          "items": ["Nominativ (кто действует?): der dort steht", "Akkusativ (кого/что?): den ich kenne", "Dativ (кому/с кем?): dem ich helfe / mit dem ich spreche", "Genitiv (чей?): dessen Auto / deren Tasche"]
+        },
+        {
+          "label": "Единственные 5 отличий от обычного артикля (обязательно запомнить!)",
+          "items": ["Dativ мн.ч.: DENEN (не den!)", "Genitiv м.р.: DESSEN", "Genitiv ж.р.: DEREN", "Genitiv ср.р.: DESSEN", "Genitiv мн.ч.: DEREN"]
+        },
+        {
+          "label": "Если есть предлог — он стоит СРАЗУ после запятой ПЕРЕД местоимением!",
+          "items": ["Der Freund, MIT DEM ich wohne...", "Die Stadt, IN DER ich lebe...", "Der Film, ÜBER DEN wir sprechen..."]
+        }
+      ]
+    },
+    "tables": [
+      {
+        "title": "Полная таблица относительных местоимений («который»)",
+        "headers": ["Род (из главного)", "Nominativ", "Akkusativ", "Dativ", "Genitiv («чей»)"],
+        "rows": [
+          ["der (м.р.)", "der", "den", "dem", "dessen (чей)"],
+          ["die (ж.р.)", "die", "die", "der", "deren (чьей)"],
+          ["das (ср.р.)", "das", "das", "dem", "dessen (чьего)"],
+          ["die (мн.ч.)", "die", "die", "denen (!)", "deren (чьих)"]
+        ]
+      }
+    ],
+    "breakdown": [
+      {
+        "de": "Das ist der Kollege, den ich gestern auf der Konferenz kennengelernt habe.",
+        "ru": "Это коллега, которого я вчера узнал на конференции.",
+        "steps": "Шаг 1: «der Kollege» = мужской род. Шаг 2: в придаточном уже есть подлежащее «ich», а глагол «kennenlernen» требует Akkusativ (кого я узнал?) -> м.р. + Akkusativ = «den»!"
+      },
+      {
+        "de": "Die Nachbarin, der ich beim Umzug geholfen habe, hat mir einen Kuchen gebacken.",
+        "ru": "Соседка, которой я помог с переездом, испекла мне пирог.",
+        "steps": "Шаг 1: «Die Nachbarin» = женский род. Шаг 2: глагол «helfen» требует Dativ -> ж.р. + Dativ = «der»! (Обратите внимание: придаточное «врезано» в середину главного и выделено запятыми с ОБЕИХ сторон!)."
+      },
+      {
+        "de": "Das sind die Freunde, mit denen ich im Sommer nach Griechenland fahre.",
+        "ru": "Это друзья, с которыми я летом еду в Грецию.",
+        "steps": "Шаг 1: «die Freunde» = мн. число. Шаг 2: предлог «mit» требует Dativ -> мн.ч. + Dativ = особая форма «denen» (не «den»!)."
+      },
+      {
+        "de": "Kennst du die Frau, deren Hund immer im Park spielt?",
+        "ru": "Ты знаешь женщину, чья собака всегда играет в парке?",
+        "steps": "Шаг 1: «die Frau» = женский род. Шаг 2: «чья собака?» = Genitiv -> ж.р. + Genitiv = «deren»! (После dessen/deren артикль перед «Hund» исчезает!)."
+      }
+    ],
+    "traps": [
+      "НИКОГДА не ставьте запятую только с одной стороны, если Relativsatz стоит ВНУТРИ главного предложения! Нужны ОБЕ запятые: «Das Buch, das ich lese, ist toll».",
+      "В Dativ множественного числа это ВСЕГДА «denen», а не «den»: «Die Leute, denen ich vertraue» (Люди, которым я доверяю)!",
+      "После «dessen» и «deren» артикль перед следующим существительным пропадает, а само «dessen/deren» зависит от рода ВЛАДЕЛЬЦА (перед запятой), а НЕ предмета после него: «der Mann, dessen Tasche...» (владелец м.р. -> dessen!), «die Frau, deren Sohn...» (владелец ж.р. -> deren!)!",
+      "Когда мы описываем НЕ конкретное слово, а целое предложение или слова «alles / etwas / nichts / das», вместо der/die/das используется «was»: «Alles, was du sagst, ist richtig!»"
+    ]
+  },
+  "exercises": [
+    {
+      "type": "choice",
+      "question": "Das ist der Film, ___ ich dir gestern empfohlen habe.",
+      "translation": "Это фильм, который я тебе вчера порекомендовал. (der Film)",
+      "options": ["der", "den", "dem", "dessen"],
+      "answer": "den",
+      "explanation": "Шаг 1: der Film (м.р.). Шаг 2: «empfehlen» требует Akkusativ (что я порекомендовал?) -> м.р. + Akkusativ = den."
+    },
+    {
+      "type": "choice",
+      "question": "Die Wohnung, in ___ wir seit drei Jahren wohnen, ist sehr hell.",
+      "translation": "Квартира, в которой мы живём уже три года, очень светлая. (die Wohnung)",
+      "options": ["die", "dem", "der", "denen"],
+      "answer": "der",
+      "explanation": "Шаг 1: die Wohnung (ж.р.). Шаг 2: «wohnen in» (где? Wo?) -> Dativ. Ж.р. + Dativ = der."
+    },
+    {
+      "type": "input",
+      "question": "Das sind die Kinder, ___ (Dativ мн.ч.) wir die Geschenke gegeben haben.",
+      "translation": "Это дети, которым мы отдали подарки.",
+      "answer": "denen",
+      "explanation": "Особая форма относительного местоимения в Dativ множественного числа — всегда «denen»!"
+    },
+    {
+      "type": "choice",
+      "question": "Der Mann, ___ dort an der Bushaltestelle steht, ist mein Deutschlehrer.",
+      "translation": "Мужчина, который стоит там на автобусной остановке, — мой учитель немецкого.",
+      "options": ["den", "dem", "der", "dessen"],
+      "answer": "der",
+      "explanation": "В придаточном «который» сам является подлежащим (кто стоит? Nominativ). Der Mann (м.р.) + Nominativ = der."
+    },
+    {
+      "type": "build",
+      "translation": "Книга, которую я сейчас читаю, очень увлекательная.",
+      "words": ["Das", "Buch,", "das", "ich", "gerade", "lese,", "ist", "sehr", "spannend."],
+      "answer": "Das Buch, das ich gerade lese, ist sehr spannend.",
+      "explanation": "Das Buch (ср.р.) + Akkusativ = «das»; глагол «lese» в конце придаточного, выделенного запятыми с двух сторон."
+    },
+    {
+      "type": "choice",
+      "question": "Das ist mein Freund Paul, mit ___ ich oft Tennis spiele.",
+      "translation": "Это мой друг Пауль, с которым я часто играю в теннис.",
+      "options": ["den", "der", "dem", "dessen"],
+      "answer": "dem",
+      "explanation": "Предлог «mit» всегда требует Dativ. Der Freund (м.р.) + Dativ = dem -> mit dem."
+    },
+    {
+      "type": "input",
+      "question": "Kennst du den Nachbarn, ___ (чей — Genitiv) Auto immer vor unserer Garage steht?",
+      "translation": "Ты знаешь соседа, чья машина всегда стоит перед нашим гаражом?",
+      "answer": "dessen",
+      "explanation": "Владелец — «der Nachbar» (мужской род) -> Genitiv: dessen!"
+    },
+    {
+      "type": "choice",
+      "question": "Die Kollegin, ___ Bruder in Berlin arbeitet, kommt heute auch zur Party.",
+      "translation": "Коллега (жен.), чей брат работает в Берлине, сегодня тоже придёт на вечеринку.",
+      "options": ["dessen", "deren", "der", "die"],
+      "answer": "deren",
+      "explanation": "Ловушка! Форма зависит от владельца перед запятой («die Kollegin» — женский род!), а не от слова «Bruder» -> deren!"
+    },
+    {
+      "type": "choice",
+      "question": "Das ist der Kurs, für ___ ich mich letzte Woche angemeldet habe.",
+      "translation": "Это курс, на который я записался на прошлой неделе. (der Kurs)",
+      "options": ["dem", "der", "den", "dessen"],
+      "answer": "den",
+      "explanation": "Предлог «für» требует Akkusativ. Der Kurs (м.р.) + Akkusativ = den -> für den."
+    },
+    {
+      "type": "build",
+      "translation": "Друзья, с которыми мы ездили в горы, живут в Гамбурге.",
+      "words": ["Die", "Freunde,", "mit", "denen", "wir", "in", "die", "Berge", "gefahren", "sind,", "wohnen", "in", "Hamburg."],
+      "answer": "Die Freunde, mit denen wir in die Berge gefahren sind, wohnen in Hamburg.",
+      "explanation": "Die Freunde (мн.ч.) + «mit» (Dativ) -> «mit denen»; в Perfekt «sind» стоит в самом конце придаточного."
+    },
+    {
+      "type": "input",
+      "question": "Alles, ___ (что) ich über Deutschland weiß, habe ich aus diesem Kurs gelernt.",
+      "translation": "Всё, что я знаю о Германии, я узнал из этого курса.",
+      "answer": "was",
+      "explanation": "После обобщающих слов «alles, etwas, nichts, das» относительным местоимением всегда выступает «was»."
+    },
+    {
+      "type": "choice",
+      "question": "Das Restaurant, in ___ wir gestern gegessen haben, war ausgezeichnet.",
+      "translation": "Ресторан, в котором мы вчера ели, был превосходным. (das Restaurant)",
+      "options": ["das", "den", "dem", "der"],
+      "answer": "dem",
+      "explanation": "Das Restaurant (ср.р.) + «essen in» (где? Wo? -> Dativ) -> ср.р. + Dativ = dem."
+    },
+    {
+      "type": "choice",
+      "question": "Die Leute, ___ ich diese E-Mail geschickt habe, haben schon geantwortet.",
+      "translation": "Люди, которым я отправил это письмо, уже ответили. (die Leute, мн.ч.)",
+      "options": ["die", "den", "denen", "deren"],
+      "answer": "denen",
+      "explanation": "Отправил кому? (Dativ) + мн. число «die Leute» -> denen!"
+    },
+    {
+      "type": "input",
+      "question": "Die Stadt, in ___ (die Stadt) ich geboren bin, liegt am Meer.",
+      "translation": "Город, в котором я родился, лежит у моря.",
+      "answer": "der",
+      "explanation": "Die Stadt (ж.р.) + «in» (где? Wo? -> Dativ) -> ж.р. + Dativ = der."
+    },
+    {
+      "type": "choice",
+      "question": "Das ist das Hotel, über ___ ich so viele gute Bewertungen gelesen habe.",
+      "translation": "Это отель, о котором я читал столько хороших отзывов. (das Hotel)",
+      "options": ["dem", "den", "das", "dessen"],
+      "answer": "das",
+      "explanation": "«lesen über» («читать о чём-то») требует Akkusativ! Das Hotel (ср.р.) + Akkusativ = das."
+    },
+    {
+      "type": "build",
+      "translation": "Женщина, которой принадлежит эта собака, очень дружелюбная.",
+      "words": ["Die", "Frau,", "der", "dieser", "Hund", "gehört,", "ist", "sehr", "freundlich."],
+      "answer": "Die Frau, der dieser Hund gehört, ist sehr freundlich.",
+      "explanation": "Глагол «gehören» требует Dativ; die Frau (ж.р.) + Dativ = «der»."
+    }
+  ]
+}

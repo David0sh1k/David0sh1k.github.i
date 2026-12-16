@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#0f172a"/>
+  <!-- 3 gender stripes accent at top -->
+  <rect x="64" y="68" width="120" height="22" rx="11" fill="#3b82f6"/>
+  <rect x="196" y="68" width="120" height="22" rx="11" fill="#f43f5e"/>
+  <rect x="328" y="68" width="120" height="22" rx="11" fill="#10b981"/>
+  <!-- Main typography -->
+  <text x="256" y="295" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-weight="800" font-size="190" fill="#f8fafc" letter-spacing="-6">DE</text>
+  <rect x="148" y="346" width="216" height="66" rx="33" fill="#f59e0b"/>
+  <text x="256" y="392" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-weight="800" font-size="40" fill="#0f172a">A1 → B1</text>
+</svg>

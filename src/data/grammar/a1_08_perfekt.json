@@ -1,0 +1,198 @@
+{
+  "id": "a1_08_perfekt",
+  "level": "A1",
+  "order": 8,
+  "title": "Perfekt (Прошедшее время с haben и sein)",
+  "shortDesc": "Главное разговорное прошедшее время в немецком: когда брать haben, когда sein и как собрать Partizip II",
+  "blocks": {
+    "intro": "В разговорном немецком почти всё, что случилось вчера, на прошлой неделе или год назад, рассказывают в Perfekt! Формула простая, как конструктор из 2 деталей: на 2-м месте стоит вспомогательный глагол (haben или sein в настоящем времени), а в САМОМ КОНЦЕ предложения стоит третья форма глагола — Partizip II (обычно с приставкой ge-: gemacht, gegessen, gegangen). Главное правило выбора помощника: 90% глаголов берут «haben», а «sein» берут глаголы движения из точки А в точку Б, смены состояния и 3 особых глагола (sein, bleiben, passieren)!",
+    "detector": {
+      "title": "Алгоритм сборки Perfekt за 3 шага",
+      "signals": [
+        {
+          "label": "Шаг 1: Выбираем SEIN (движение A → B, смена состояния, 3 исключения)",
+          "items": ["gehen → ist gegangen", "fahren → ist gefahren", "kommen → ist gekommen", "fliegen → ist geflogen", "aufstehen → ist aufgestanden", "einschlafen → ist eingeschlafen", "sein → ist gewesen", "bleiben → ist geblieben", "passieren → ist passiert"]
+        },
+        {
+          "label": "Шаг 1б: Все остальные (~90% глаголов) берут HABEN",
+          "items": ["machen → hat gemacht", "kaufen → hat gekauft", "essen → hat gegessen", "trinken → hat getrunken", "schlafen → hat geschlafen", "arbeiten → hat gearbeitet"]
+        },
+        {
+          "label": "Шаг 2: Слабые (обычные) глаголы: ge- + основа + -t",
+          "items": ["machen → gemacht", "lernen → gelernt", "kaufen → gekauft", "arbeiten → gearbeitet (-et после -t/-d)"]
+        },
+        {
+          "label": "Шаг 2б: Сильные глаголы (учим по таблице!): ge- + ... + -en",
+          "items": ["sehen → gesehen", "lesen → gelesen", "schreiben → geschrieben", "sprechen → gesprochen", "trinken → getrunken"]
+        },
+        {
+          "label": "Шаг 3: БЕЗ приставки ge-! (глаголы на -ieren и 8 неотделяемых приставок)",
+          "items": ["studieren → studiert", "telefonieren → telefoniert", "besuchen → besucht", "verstehen → verstanden", "bezahlen → bezahlt", "bekommen → bekommen"]
+        }
+      ]
+    },
+    "tables": [
+      {
+        "title": "Как образуется Partizip II для 5 типов глаголов",
+        "headers": ["Тип глагола", "Формула", "Примеры", "Помощник"],
+        "rows": [
+          ["Обычный (слабый)", "ge- + основа + -t", "gemacht, gekauft, gespielt, gelernt", "обычно haben"],
+          ["Сильный (неправильный)", "ge- + изменен. основа + -en", "gegangen, gegessen, geschrieben, getrunken", "haben или sein"],
+          ["С отделяемой приставкой", "приставка + ge + основа + -t/-en", "eingekauft, angerufen, aufgestanden", "haben или sein"],
+          ["С неотделяемой (be-, ver-...)", "БЕЗ ge-! основа + -t/-en", "besucht, bezahlt, verstanden, vergessen", "обычно haben"],
+          ["Заканчивается на -ieren", "БЕЗ ge-! основа + -t", "studiert, fotografiert, reserviert, passiert", "haben (passieren: sein)"]
+        ]
+      }
+    ],
+    "breakdown": [
+      {
+        "de": "Gestern habe ich eine neue Jacke gekauft.",
+        "ru": "Вчера я купил новую куртку.",
+        "steps": "«kaufen» — обычный глагол без движения A→B -> помощник «haben» (для ich: habe) на 2-м месте (после Gestern — инверсия!). «gekauft» — в самом конце."
+      },
+      {
+        "de": "Am Wochenende sind wir mit dem Zug nach Wien gefahren.",
+        "ru": "На выходных мы ездили на поезде в Вену.",
+        "steps": "«fahren» — движение из точки А в точку Б -> помощник «sein» (для wir: sind) на 2-м месте. Сильный глагол «gefahren» закрывает рамку в конце."
+      },
+      {
+        "de": "Hast du am Samstag schon eingekauft und deine Oma angerufen?",
+        "ru": "Ты в субботу уже закупился продуктами и позвонил своей бабушке?",
+        "steps": "У отделяемых глаголов «einkaufen» и «anrufen» частица «ge» пролезает прямо МЕЖДУ приставкой и корнем: ein-ge-kauft, an-ge-rufen!"
+      },
+      {
+        "de": "Ich habe in München studiert und dort viele Freunde besucht.",
+        "ru": "Я учился в Мюнхене и навещал там много друзей.",
+        "steps": "Два случая БЕЗ «ge-»: «studieren» оканчивается на -ieren -> studiert; «besuchen» имеет неотделяемую приставку be- -> besucht!"
+      }
+    ],
+    "traps": [
+      "Глагол «bleiben» (оставаться) — статичный, без движения, НО он ВСЕГДА требует «sein»! «Ich bin zu Hause geblieben» (НЕ «habe geblieben»!).",
+      "Глаголы «schlafen» (спать), «sitzen», «liegen», «stehen», «arbeiten» — это статика без смены состояния, поэтому они берут «haben» (Ich habe gut geschlafen). А вот «einschlafen» (заснуть) и «aufwachen» (проснуться) — это смена состояния, поэтому берут «sein» (Ich bin eingeschlafen)!",
+      "Никогда не лепите «ge-» к глаголам на -ieren и к неотделяемым приставкам! Нельзя «gestudiert» или «gebesucht» — только «studiert» и «besucht».",
+      "Разговорные глаголы «sein», «haben» и модальные глаголы немцы обычно используют в простом Präteritum (war, hatte, konnte, musste), а не в Perfekt — так короче и естественнее!"
+    ]
+  },
+  "exercises": [
+    {
+      "type": "choice",
+      "question": "Gestern ___ wir ins Kino gegangen.",
+      "translation": "Вчера мы ходили в кино.",
+      "options": ["haben", "sind", "seid", "waren"],
+      "answer": "sind",
+      "explanation": "«gehen» — глагол движения из точки А в точку Б -> всегда требует вспомогательный глагол «sein» (для wir -> sind)."
+    },
+    {
+      "type": "choice",
+      "question": "Am Sonntag ___ ich leider den ganzen Tag zu Hause geblieben.",
+      "translation": "В воскресенье я, к сожалению, весь день оставался дома.",
+      "options": ["habe", "bin", "war", "bist"],
+      "answer": "bin",
+      "explanation": "Исключение! Глагол «bleiben» (оставаться) всегда образует Perfekt с глаголом «sein» -> ich bin geblieben."
+    },
+    {
+      "type": "input",
+      "question": "Ich habe gestern Abend eine sehr leckere Pizza ___ (essen).",
+      "translation": "Вчера вечером я съел очень вкусную пиццу.",
+      "answer": "gegessen",
+      "explanation": "Сильный глагол «essen» в Partizip II имеет особую вставку «-g-» -> gegessen (не geessen!)."
+    },
+    {
+      "type": "choice",
+      "question": "Meine Schwester hat fünf Jahre lang Medizin ___.",
+      "translation": "Моя сестра пять лет изучала медицину (в вузе).",
+      "options": ["gestudiert", "studiert", "studieren", "gestudieren"],
+      "answer": "studiert",
+      "explanation": "Глаголы на «-ieren» образуют Partizip II БЕЗ приставки «ge-» -> studiert."
+    },
+    {
+      "type": "build",
+      "translation": "Вчера я купил в магазине новый словарь.",
+      "words": ["Gestern", "habe", "ich", "ein", "neues", "Wörterbuch", "gekauft."],
+      "answer": "Gestern habe ich ein neues Wörterbuch gekauft.",
+      "explanation": "Глагольная рамка Perfekt: «habe» на 2-м месте (инверсия после Gestern), «gekauft» в самом конце."
+    },
+    {
+      "type": "input",
+      "question": "Hast du heute Morgen schon ___ (einkaufen)?",
+      "translation": "Ты сегодня утром уже закупился продуктами?",
+      "answer": "eingekauft",
+      "explanation": "Отделяемая приставка «ein-»: частица «ge» вставляется внутрь между приставкой и корнем -> eingekauft."
+    },
+    {
+      "type": "choice",
+      "question": "Wir haben letzte Woche unsere Großeltern in Dresden ___.",
+      "translation": "На прошлой неделе мы навестили наших бабушку и дедушку в Дрездене.",
+      "options": ["gebesucht", "besucht", "begesucht", "besuchen"],
+      "answer": "besucht",
+      "explanation": "«be-» — неотделяемая приставка -> Partizip II образуется БЕЗ «ge-» -> besucht."
+    },
+    {
+      "type": "choice",
+      "question": "Heute Nacht ___ ich wunderbar geschlafen!",
+      "translation": "Сегодня ночью я чудесно спал!",
+      "options": ["bin", "habe", "hat", "war"],
+      "answer": "habe",
+      "explanation": "«schlafen» — спокойное состояние без движения и без перехода в новое состояние -> всегда «haben» (ich habe geschlafen)."
+    },
+    {
+      "type": "input",
+      "question": "Um wie viel Uhr ___ (sein) du heute Morgen aufgestanden?",
+      "translation": "Во сколько ты сегодня утром встал?",
+      "answer": "bist",
+      "explanation": "«aufstehen» (вставать) — смена состояния/положения -> требует «sein». Для «du» -> bist."
+    },
+    {
+      "type": "build",
+      "translation": "Летом мы летали в Испанию.",
+      "words": ["Im", "Sommer", "sind", "wir", "nach", "Spanien", "geflogen."],
+      "answer": "Im Sommer sind wir nach Spanien geflogen.",
+      "explanation": "«fliegen» (движение) требует «sein» (sind) на 2-м месте и сильное причастие «geflogen» в конце."
+    },
+    {
+      "type": "choice",
+      "question": "Oh nein, ich habe meinen Schlüssel zu Hause ___!",
+      "translation": "О нет, я забыл свой ключ дома!",
+      "options": ["gevergessen", "vergesst", "vergessen", "vergegessen"],
+      "answer": "vergessen",
+      "explanation": "«ver-» — неотделяемая приставка, поэтому «ge-» не добавляется, а сильный глагол сохраняет -en -> vergessen."
+    },
+    {
+      "type": "choice",
+      "question": "Was ___ gestern auf der Straße passiert?",
+      "translation": "Что случилось вчера на улице?",
+      "options": ["hat", "ist", "wird", "war"],
+      "answer": "ist",
+      "explanation": "Глагол «passieren» (случаться) всегда образует Perfekt с «sein» -> Was ist passiert?"
+    },
+    {
+      "type": "input",
+      "question": "Er hat mir gestern eine lange E-Mail ___ (schreiben).",
+      "translation": "Он написал мне вчера длинное электронное письмо.",
+      "answer": "geschrieben",
+      "explanation": "Сильный глагол «schreiben» меняет корневую гласную ei → ie -> geschrieben."
+    },
+    {
+      "type": "choice",
+      "question": "Ich habe dich dreimal ___, aber du warst nicht erreichbar.",
+      "translation": "Я звонил тебе три раза, но ты был недоступен.",
+      "options": ["geanrufen", "angeruft", "angerufen", "anrufen"],
+      "answer": "angerufen",
+      "explanation": "Отделяемая приставка «an-» + сильный глагол «rufen» (gerufen) -> angerufen."
+    },
+    {
+      "type": "build",
+      "translation": "Ты уже понял эту грамматику?",
+      "words": ["Hast", "du", "diese", "Grammatik", "schon", "verstanden?"],
+      "answer": "Hast du diese Grammatik schon verstanden?",
+      "explanation": "«verstehen» имеет неотделяемую приставку ver- -> без «ge-»: verstanden."
+    },
+    {
+      "type": "input",
+      "question": "Wir haben am Samstag im Park Kaffee ___ (trinken).",
+      "translation": "В субботу мы пили кофе в парке.",
+      "answer": "getrunken",
+      "explanation": "Сильный глагол «trinken» (trinken — trank — hat getrunken) -> getrunken."
+    }
+  ]
+}

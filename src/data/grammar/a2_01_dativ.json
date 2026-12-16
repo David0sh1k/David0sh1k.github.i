@@ -1,0 +1,206 @@
+{
+  "id": "a2_01_dativ",
+  "level": "A2",
+  "order": 1,
+  "title": "Dativ (Дательный падеж)",
+  "shortDesc": "Кому? Чему? Где? — полный разбор без боли, правило M-R-M-N и главные глаголы-триггеры",
+  "blocks": {
+    "intro": "Dativ — это почти точный брат русского дательного падежа («кому? чему?»), плюс одна важная суперсила: в немецком Dativ отвечает ещё и на вопрос «ГДЕ?» (когда объект никуда не движется, а спокойно находится на месте). Главная шпаргалка для запоминания всех четырёх окончаний определённых артиклей — слово «MRMN»: deM (м.р.), deR (ж.р.), deM (ср.р.), deN (мн.ч. + буква -n в конце самого существительного!).",
+    "detector": {
+      "title": "Как узнать Dativ в предложении за 3 секунды",
+      "signals": [
+        {
+          "label": "Вопросы",
+          "items": ["Wem? (Кому? Чему?)", "Wo? (Где? — статика, без движения)"]
+        },
+        {
+          "label": "Предлоги-маркеры (100% Dativ)",
+          "items": ["mit", "nach", "aus", "zu", "von", "bei", "seit", "gegenüber", "außer"]
+        },
+        {
+          "label": "Глаголы-триггеры (ВСЕГДА требуют Dativ!)",
+          "items": ["helfen (помогать)", "danken (благодарить)", "gehören (принадлежать)", "gefallen (нравиться)", "passen (подходить)", "schmecken (быть вкусным)", "antworten (отвечать)", "gratulieren (поздравлять)", "folgen (следовать)", "glauben (верить)"]
+        },
+        {
+          "label": "Двойное дополнение (кому → Dativ, что → Akkusativ)",
+          "items": ["Ich gebe dem Freund (Dat) das Buch (Akk).", "Sie schenkt ihrer Mutter (Dat) Blumen (Akk)."]
+        }
+      ]
+    },
+    "tables": [
+      {
+        "title": "Изменение артиклей в Dativ (правило M-R-M-N)",
+        "headers": ["Род", "Nominativ", "Dativ (опред.)", "Dativ (неопред.)", "Dativ (притяж. / kein)"],
+        "rows": [
+          ["der (м.р.)", "der", "dem", "einem", "meinem / keinem"],
+          ["die (ж.р.)", "die", "der", "einer", "meiner / keiner"],
+          ["das (ср.р.)", "das", "dem", "einem", "meinem / keinem"],
+          ["die (мн.ч.)", "die", "den (+n к сущ.)", "—", "meinen / keinen (+n)"]
+        ]
+      },
+      {
+        "title": "Личные местоимения в Dativ",
+        "headers": ["Nominativ (Кто?)", "Dativ (Кому?)", "Перевод", "Пример"],
+        "rows": [
+          ["ich", "mir", "мне", "Das gefällt mir."],
+          ["du", "dir", "тебе", "Ich helfe dir."],
+          ["er / es", "ihm", "ему", "Ich danke ihm."],
+          ["sie (она)", "ihr", "ей", "Das Buch gehört ihr."],
+          ["wir", "uns", "нам", "Die Pizza schmeckt uns."],
+          ["ihr (вы)", "euch", "вам", "Ich gratuliere euch!"],
+          ["sie / Sie", "ihnen / Ihnen", "им / Вам", "Wie geht es Ihnen?"]
+        ]
+      }
+    ],
+    "breakdown": [
+      {
+        "de": "Ich fahre mit dem Bus zur Arbeit.",
+        "ru": "Я еду на автобусе на работу.",
+        "steps": "Предлог «mit» всегда требует Dativ -> «der Bus» (мужской род) -> «der» меняется на «dem» -> mit dem Bus. А «zur» — это склейка «zu + der» (die Arbeit -> der Arbeit)."
+      },
+      {
+        "de": "Das Buch gehört meiner Schwester.",
+        "ru": "Эта книга принадлежит моей сестре.",
+        "steps": "Глагол «gehören» — триггер Dativ -> «die Schwester» (женский род) -> в Dativ женский род получает окончание -er -> meiner Schwester."
+      },
+      {
+        "de": "Wir spielen oft mit den Kindern im Park.",
+        "ru": "Мы часто играем с детьми в парке.",
+        "steps": "«mit» -> Dativ -> «die Kinder» (мн. число) -> артикль становится «den», и к самому существительному добавляется «-n» -> mit den Kindern."
+      },
+      {
+        "de": "Ich kaufe meinem Vater einen Pullover.",
+        "ru": "Я покупаю своему папе свитер.",
+        "steps": "Когда оба дополнения — существительные, сначала идёт «кому?» (Dativ: meinem Vater), а затем «что?» (Akkusativ: einen Pullover)."
+      }
+    ],
+    "traps": [
+      "Глагол «fragen» (спрашивать) и «anrufen» (звонить) в немецком требуют Akkusativ, а НЕ Dativ: «Ich frage den Lehrer», «Ich rufe dich an».",
+      "А вот глагол «danken» (благодарить) и «gratulieren» (поздравлять), наоборот, требуют Dativ (не как в русском!): «Ich danke dir!» (не dich!), «Ich gratuliere meinem Freund!».",
+      "Во множественном числе Dativ к самому существительному добавляется -n (mit den Freunden, mit den Kindern), КРОМЕ слов, чьё мн. число уже кончается на -n или -s (mit den Frauen, mit den Autos).",
+      "Не пугайтесь артикля «der» перед женским родом в Dativ (mit der Frau, aus der Schweiz) — это НЕ мужской род, а женский род в дательном падеже!"
+    ]
+  },
+  "exercises": [
+    {
+      "type": "choice",
+      "question": "Ich helfe ___ Freund bei den Hausaufgaben.",
+      "translation": "Я помогаю другу с домашним заданием.",
+      "options": ["der", "den", "dem", "das"],
+      "answer": "dem",
+      "explanation": "Глагол «helfen» всегда требует Dativ. Der Freund (м.р.) в Dativ -> dem."
+    },
+    {
+      "type": "input",
+      "question": "Sie wohnt bei ___ (ihre) Oma in München.",
+      "translation": "Она живёт у своей бабушки в Мюнхене.",
+      "answer": "ihrer",
+      "explanation": "Предлог «bei» всегда требует Dativ. Die Oma (ж.р.) -> окончание -er -> ihrer."
+    },
+    {
+      "type": "build",
+      "translation": "Я еду на поезде в Берлин.",
+      "words": ["Ich", "fahre", "mit", "dem", "Zug", "nach", "Berlin."],
+      "answer": "Ich fahre mit dem Zug nach Berlin.",
+      "explanation": "Глагол на 2-м месте, предлоги «mit» и «nach» требуют Dativ (der Zug -> dem Zug)."
+    },
+    {
+      "type": "choice",
+      "question": "Die Suppe schmeckt ___ sehr gut!",
+      "translation": "Суп мне очень нравится (вкусный)!",
+      "options": ["mich", "mir", "mein", "ich"],
+      "answer": "mir",
+      "explanation": "Глагол «schmecken» требует Dativ (кому? -> ich -> mir)."
+    },
+    {
+      "type": "input",
+      "question": "Diese Wohnung ___ (gehören) meinem Onkel.",
+      "translation": "Эта квартира принадлежит моему дяде.",
+      "answer": "gehört",
+      "explanation": "Глагол «gehören» для ед. числа (diese Wohnung = sie) имеет форму «gehört» (с умлаутом ö)."
+    },
+    {
+      "type": "choice",
+      "question": "Am Sonntag gehe ich mit ___ Kindern in den Zoo.",
+      "translation": "В воскресенье я иду с детьми в зоопарк.",
+      "options": ["die", "dem", "der", "den"],
+      "answer": "den",
+      "explanation": "«mit» + множественное число (die Kinder) в Dativ -> «den» + окончание -n у существительного (den Kindern)."
+    },
+    {
+      "type": "choice",
+      "question": "Er kommt gerade aus ___ Küche.",
+      "translation": "Он как раз выходит из кухни.",
+      "options": ["die", "dem", "der", "den"],
+      "answer": "der",
+      "explanation": "Предлог «aus» всегда требует Dativ. Die Küche (ж.р.) в Dativ -> der."
+    },
+    {
+      "type": "build",
+      "translation": "Эта куртка мне очень нравится.",
+      "words": ["Diese", "Jacke", "gefällt", "mir", "sehr", "gut."],
+      "answer": "Diese Jacke gefällt mir sehr gut.",
+      "explanation": "Глагол «gefallen» требует Dativ: кто нравится (Diese Jacke) — Nominativ, кому (mir) — Dativ."
+    },
+    {
+      "type": "choice",
+      "question": "Ich danke ___ herzlich für deine Hilfe!",
+      "translation": "Я сердечно благодарю тебя за твою помощь!",
+      "options": ["dich", "du", "dir", "dein"],
+      "answer": "dir",
+      "explanation": "Ловушка! Глагол «danken» в немецком всегда требует Dativ (не Akkusativ!): du -> dir."
+    },
+    {
+      "type": "input",
+      "question": "Wir gratulieren ___ (unser) Chef zum Geburtstag!",
+      "translation": "Мы поздравляем нашего шефа с днём рождения!",
+      "answer": "unserem",
+      "explanation": "Глагол «gratulieren» требует Dativ. Der Chef (м.р.) -> unser + -em -> unserem."
+    },
+    {
+      "type": "choice",
+      "question": "Как правильно сказать «с моими друзьями» в Dativ (мн.ч. — die Freunde)?",
+      "translation": "с моими друзьями",
+      "options": ["mit meine Freunde", "mit meinen Freunde", "mit meinen Freunden", "mit meinem Freunden"],
+      "answer": "mit meinen Freunden",
+      "explanation": "Во множественном числе Dativ окончание -n получает И артикль (meinen), И само существительное (Freunden)!"
+    },
+    {
+      "type": "choice",
+      "question": "Guten Tag, Herr Klein! Wie geht es ___ heute?",
+      "translation": "Добрый день, господин Кляйн! Как у Вас сегодня дела?",
+      "options": ["Sie", "Ihnen", "ihnen", "Euch"],
+      "answer": "Ihnen",
+      "explanation": "Выражение «Wie geht es ...?» требует Dativ. Вежливое «Sie» в Dativ -> Ihnen (с заглавной буквы!)."
+    },
+    {
+      "type": "input",
+      "question": "Die neuen Schuhe passen ___ (sie, она) leider nicht.",
+      "translation": "Новые туфли ей, к сожалению, не подходят (по размеру).",
+      "answer": "ihr",
+      "explanation": "Глагол «passen» требует Dativ. Местоимение «sie» (она) в Dativ -> ihr."
+    },
+    {
+      "type": "build",
+      "translation": "Я дарю своей маме красивую книгу.",
+      "words": ["Ich", "schenke", "meiner", "Mutter", "ein", "schönes", "Buch."],
+      "answer": "Ich schenke meiner Mutter ein schönes Buch.",
+      "explanation": "Сначала кому (Dativ: meiner Mutter), затем что (Akkusativ: ein schönes Buch)."
+    },
+    {
+      "type": "choice",
+      "question": "Das kleine Kind antwortet ___ Lehrer sehr höflich.",
+      "translation": "Маленький ребёнок очень вежливо отвечает учителю.",
+      "options": ["den", "der", "dem", "das"],
+      "answer": "dem",
+      "explanation": "Глагол «antworten» (отвечать кому) требует Dativ. Der Lehrer (м.р.) -> dem."
+    },
+    {
+      "type": "build",
+      "translation": "Мы верим нашему другу.",
+      "words": ["Wir", "glauben", "unserem", "Freund."],
+      "answer": "Wir glauben unserem Freund.",
+      "explanation": "Глагол «glauben» (верить кому) требует Dativ: der Freund -> unserem Freund."
+    }
+  ]
+}

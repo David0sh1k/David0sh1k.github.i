@@ -1,0 +1,212 @@
+{
+  "id": "a1_06_modal_verbs",
+  "level": "A1",
+  "order": 6,
+  "title": "Модальные глаголы (können, müssen, wollen...)",
+  "shortDesc": "Шестёрка главных помощников + волшебная рамка: модальный на 2-м месте, инфинитив — строго в конце!",
+  "blocks": {
+    "intro": "Модальные глаголы показывают не само действие, а наше отношение к нему: «могу», «должен», «хочу», «мне можно», «мне следует», «люблю». В немецком они образуют знаменитую «глагольную рамку» (Satzklammer): сам модальный глагол спрягается и стоит на 2-м месте, а смысловой глагол в начальной форме (Infinitiv) улетает в САМЫЙ КОНЕЦ предложения. Вторая супер-подсказка: в единственном числе у всех модальных глаголов формы «ich» и «er/sie/es» АБСОЛЮТНО ОДИНАКОВЫЕ и не имеют окончания (-e/-t)!",
+    "detector": {
+      "title": "6 модальных глаголов (+ möchten): значение за 1 взгляд",
+      "signals": [
+        {
+          "label": "können — мочь, уметь (способность / возможность)",
+          "items": ["Ich kann gut schwimmen.", "Kannst du mir helfen?"]
+        },
+        {
+          "label": "müssen — быть должным, вынужденным (необходимость)",
+          "items": ["Ich muss morgen früh aufstehen.", "Wir müssen lernen."]
+        },
+        {
+          "label": "wollen — хотеть (твёрдое намерение, прямолинейно)",
+          "items": ["Ich will nach Berlin fahren.", "Was willst du machen?"]
+        },
+        {
+          "label": "möchten — хотел бы (вежливая форма для кафе/просьб)",
+          "items": ["Ich möchte einen Kaffee.", "Möchtest du mitkommen?"]
+        },
+        {
+          "label": "dürfen — иметь разрешение («можно» / с nicht = «НЕЛЬЗЯ!»)",
+          "items": ["Darf ich hier sitzen?", "Hier darf man nicht rauchen!"]
+        },
+        {
+          "label": "sollen — следует (чужой совет, рекомендация врача, поручение)",
+          "items": ["Der Arzt sagt, ich soll viel schlafen.", "Was soll ich mitbringen?"]
+        },
+        {
+          "label": "mögen — любить, нравиться (обычно БЕЗ второго глагола)",
+          "items": ["Ich mag Pizza.", "Sie mag keine Katzen."]
+        }
+      ]
+    },
+    "tables": [
+      {
+        "title": "Спряжение всех модальных глаголов (ich = er/sie/es!)",
+        "headers": ["Лицо", "können", "müssen", "wollen", "dürfen", "sollen", "mögen / möchten"],
+        "rows": [
+          ["ich", "kann", "muss", "will", "darf", "soll", "mag / möchte"],
+          ["du", "kannst", "musst", "willst", "darfst", "sollst", "magst / möchtest"],
+          ["er / sie / es", "kann", "muss", "will", "darf", "soll", "mag / möchte"],
+          ["wir", "können", "müssen", "wollen", "dürfen", "sollen", "mögen / möchten"],
+          ["ihr", "könnt", "müsst", "wollt", "dürft", "sollt", "mögt / möchtet"],
+          ["sie / Sie", "können", "müssen", "wollen", "dürfen", "sollen", "mögen / möchten"]
+        ]
+      }
+    ],
+    "breakdown": [
+      {
+        "de": "Ich kann heute Abend leider nicht ins Kino gehen.",
+        "ru": "Я, к сожалению, не могу пойти сегодня вечером в кино.",
+        "steps": "Рамка предложения: модальный глагол «kann» (без окончания -e!) стоит на 2-м месте, вся начинка внутри, а инфинитив «gehen» закрывает предложение в самом конце."
+      },
+      {
+        "de": "Hier darf man nicht parken!",
+        "ru": "Здесь нельзя парковаться!",
+        "steps": "Ловушка №1! Запрет («нельзя») по-немецки — это ВСЕГДА «nicht dürfen» (а НЕ «nicht müssen»!). Безличное подлежащее «man» спрягается как er/sie/es -> darf."
+      },
+      {
+        "de": "Du musst am Sonntag nicht früh aufstehen.",
+        "ru": "Тебе не обязательно (не нужно) вставать рано в воскресенье.",
+        "steps": "«nicht müssen» означает НЕ «нельзя», а «не обязан / не нужно»! Сравни с «nicht dürfen» (запрещено)."
+      },
+      {
+        "de": "Der Arzt sagt, ich soll viel Tee trinken und im Bett bleiben.",
+        "ru": "Врач говорит, мне следует пить много чая и оставаться в постели.",
+        "steps": "Когда рекомендация или задание исходит от другого человека (врач, начальник, мама), немцы используют «sollen», а не «müssen»."
+      }
+    ],
+    "traps": [
+      "ГЛАВНАЯ ЛОВУШКА: «nicht müssen» ≠ «нельзя»! «Du musst nicht kommen» = «Тебе не обязательно приходить». А запрет «нельзя» — это «nicht dürfen»: «Hier darf man nicht rauchen»!",
+      "После модальных глаголов частица «zu» перед вторым глаголом НИКОГДА не ставится: «Ich will schlafen» (не «zu schlafen»!).",
+      "У «ich» и «er/sie/es» НЕТ окончаний -e и -t: «er kann» (не kannt!), «ich will» (не wille!), «er muss» (не musst!), «sie möchte» (не möchtet!).",
+      "В единственном числе умлаут исчезает (kann, muss, darf, mag), а во множественном (wir, ihr, sie/Sie) снова возвращается (wir können, ihr müsst, sie dürfen)!"
+    ]
+  },
+  "exercises": [
+    {
+      "type": "choice",
+      "question": "Hier ___ man nicht fotografieren — das ist verboten!",
+      "translation": "Здесь нельзя фотографировать — это запрещено!",
+      "options": ["muss", "darf", "kann", "will"],
+      "answer": "darf",
+      "explanation": "Запрет («нельзя») всегда передаётся через «nicht dürfen» -> с «man» (3-е лицо ед.ч.) форма «darf»."
+    },
+    {
+      "type": "choice",
+      "question": "Morgen ist Feiertag, also ___ ich nicht arbeiten.",
+      "translation": "Завтра праздник, поэтому мне не нужно работать.",
+      "options": ["darf", "muss", "soll", "mag"],
+      "answer": "muss",
+      "explanation": "«nicht müssen» = «не нужно / нет необходимости». Для «ich» форма без -e -> muss."
+    },
+    {
+      "type": "input",
+      "question": "___ (Können) du mir bitte das Salz geben?",
+      "translation": "Можешь, пожалуйста, передать мне соль?",
+      "answer": "Kannst",
+      "explanation": "Для «du» глагол können теряет умлаут -> Kannst."
+    },
+    {
+      "type": "choice",
+      "question": "Mein Bruder ___ sehr gut Gitarre spielen.",
+      "translation": "Мой брат очень хорошо умеет играть на гитаре.",
+      "options": ["kannt", "könnt", "kann", "können"],
+      "answer": "kann",
+      "explanation": "В 3-м лице ед.ч. (er/mein Bruder) у модальных глаголов НЕТ окончания -t -> er kann."
+    },
+    {
+      "type": "build",
+      "translation": "Я хочу в следующем году поехать в Германию.",
+      "words": ["Ich", "will", "nächstes", "Jahr", "nach", "Deutschland", "fahren."],
+      "answer": "Ich will nächstes Jahr nach Deutschland fahren.",
+      "explanation": "Глагольная рамка: «will» на 2-м месте, а смысловой инфинитив «fahren» строго в конце."
+    },
+    {
+      "type": "input",
+      "question": "Ich ___ (möchten) bitte einen Kaffee mit Hafermilch bestellen.",
+      "translation": "Я хотел бы, пожалуйста, заказать кофе с овсяным молоком.",
+      "answer": "möchte",
+      "explanation": "Вежливый заказ в кафе — «möchten». Форма для «ich» -> möchte (с умлаутом ö)."
+    },
+    {
+      "type": "choice",
+      "question": "Kinder, ihr ___ zuerst eure Hausaufgaben machen!",
+      "translation": "Дети, вы должны сначала сделать свои домашние задания!",
+      "options": ["muss", "musst", "müsst", "müssen"],
+      "answer": "müsst",
+      "explanation": "Во множественном числе (ihr) у глагола «müssen» возвращается умлаут ü -> ihr müsst."
+    },
+    {
+      "type": "choice",
+      "question": "Der Arzt hat gesagt, ich ___ diese Tabletten dreimal täglich nehmen.",
+      "translation": "Врач сказал, мне следует принимать эти таблетки три раза в день.",
+      "options": ["will", "soll", "mag", "darf"],
+      "answer": "soll",
+      "explanation": "Рекомендация или предписание от другого лица (врача) — всегда глагол «sollen» -> ich soll."
+    },
+    {
+      "type": "build",
+      "translation": "Можно мне открыть здесь окно?",
+      "words": ["Darf", "ich", "hier", "das", "Fenster", "öffnen?"],
+      "answer": "Darf ich hier das Fenster öffnen?",
+      "explanation": "Вежливый запрос разрешения — «dürfen». Вопрос Да/Нет: «Darf» на 1-м месте, инфинитив «öffnen» в конце."
+    },
+    {
+      "type": "input",
+      "question": "Er ___ (wollen) im Sommer eine neue Sprache lernen.",
+      "translation": "Он хочет летом выучить новый язык.",
+      "answer": "will",
+      "explanation": "У «wollen» формы ich и er совпадают: er will (без -t!)."
+    },
+    {
+      "type": "choice",
+      "question": "Ich ___ keine Pilze, aber ich esse gern Tomaten.",
+      "translation": "Я не люблю грибы, но с удовольствием ем помидоры.",
+      "options": ["möchte", "mag", "will", "kann"],
+      "answer": "mag",
+      "explanation": "Для выражения вкусов и предпочтений (люблю / не люблю) используется «mögen» -> ich mag."
+    },
+    {
+      "type": "input",
+      "question": "Wir ___ (dürfen) leider unseren Hund nicht ins Hotel mitnehmen.",
+      "translation": "Нам, к сожалению, нельзя брать нашу собаку с собой в отель.",
+      "answer": "dürfen",
+      "explanation": "Для «wir» форма совпадает с инфинитивом (с умлаутом ü) -> dürfen."
+    },
+    {
+      "type": "build",
+      "translation": "Ты должен завтра рано прийти в офис.",
+      "words": ["Du", "musst", "morgen", "früh", "ins", "Büro", "kommen."],
+      "answer": "Du musst morgen früh ins Büro kommen.",
+      "explanation": "«musst» на 2-м месте, смысловой глагол «kommen» закрывает предложение в конце."
+    },
+    {
+      "type": "choice",
+      "question": "Was ___ wir heute Abend kochen?",
+      "translation": "Что нам следует приготовить сегодня вечером?",
+      "options": ["sollt", "sollen", "soll", "sollst"],
+      "answer": "sollen",
+      "explanation": "С подлежащим «wir» модальный глагол стоит в форме инфинитива -> sollen."
+    },
+    {
+      "type": "choice",
+      "question": "Выберите правильное предложение без лишней частицы:",
+      "translation": "Она хочет хорошо сдать экзамен.",
+      "options": [
+        "Sie will die Prüfung gut zu bestehen.",
+        "Sie will bestehen die Prüfung gut.",
+        "Sie will die Prüfung gut bestehen.",
+        "Sie willt die Prüfung gut bestehen."
+      ],
+      "answer": "Sie will die Prüfung gut bestehen.",
+      "explanation": "После модального глагола частица «zu» НЕ используется, а инфинитив «bestehen» стоит в самом конце."
+    },
+    {
+      "type": "build",
+      "translation": "Вы (вежл.) можете говорить немного медленнее?",
+      "words": ["Können", "Sie", "bitte", "etwas", "langsamer", "sprechen?"],
+      "answer": "Können Sie bitte etwas langsamer sprechen?",
+      "explanation": "Вежливая просьба-вопрос: «Können» на 1-м месте, «sprechen» в конце."
+    }
+  ]
+}

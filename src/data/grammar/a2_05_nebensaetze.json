@@ -1,0 +1,219 @@
+{
+  "id": "a2_05_nebensaetze",
+  "level": "A2",
+  "order": 5,
+  "title": "Придаточные предложения (weil, dass, wenn, ob)",
+  "shortDesc": "Правило «глагол в конец», запятая, «глагол-к-глаголу» при начале с придаточного и разница если (wenn) vs ли (ob)",
+  "blocks": {
+    "intro": "Если в главном предложении глагол гордо стоит на 2-м месте, то после подчинительных союзов (weil, dass, wenn, ob, als, obwohl...) работает «эффект пинка»: союз выпихивает спрягаемый глагол В САМЫЙ КОНЕЦ придаточного предложения, прямо перед точкой или запятой! При этом перед каждым придаточным ВСЕГДА ставится запятая. А если вы начинаете фразу с придаточного («Wenn es regnet, ...»), то главное предложение обязано начаться сразу со СВОЕГО глагола — получается правило «глагол — запятая — глагол»!",
+    "detector": {
+      "title": "4 главных союза A2 (выгоняют глагол в конец!)",
+      "signals": [
+        {
+          "label": "weil — потому что (причина; отвечает на Warum?)",
+          "items": ["Ich bleibe zu Hause, weil ich krank bin.", "Weil es regnet, nehme ich den Bus."]
+        },
+        {
+          "label": "dass — что (мнение, факт; после glauben, denken, wissen, hoffen, finden)",
+          "items": ["Ich glaube, dass die Prüfung leicht ist.", "Er sagt, dass er morgen kommt."]
+        },
+        {
+          "label": "wenn — если / когда (условие или повторяющееся действие)",
+          "items": ["Wenn ich Zeit habe, gehe ich ins Kino.", "Ich rufe dich an, wenn ich fertig bin."]
+        },
+        {
+          "label": "ob — ли (косвенный Да/Нет-вопрос; после nicht wissen, fragen)",
+          "items": ["Ich weiß nicht, ob er heute kommt.", "Kannst du mir sagen, ob das Café offen ist?"]
+        },
+        {
+          "label": "Особый союз als — когда (ТОЛЬКО про ОДНОКРАТНОЕ событие в прошлом!)",
+          "items": ["Als ich ein Kind war, wohnte ich in Köln.", "Als ich gestern nach Hause kam, regnete es."]
+        }
+      ]
+    },
+    "tables": [
+      {
+        "title": "Куда уходит глагол в придаточном (все 4 конструкции)",
+        "headers": ["Тип конструкции", "Главное предложение", "В придаточном (после weil/dass/wenn/ob)"],
+        "rows": [
+          ["Обычный глагол", "Ich bin krank.", "..., weil ich krank bin."],
+          ["С отделяемой приставкой", "Ich stehe früh auf.", "..., weil ich früh aufstehe. (СКЛЕИВАЕТСЯ обратно!)"],
+          ["С модальным глаголом", "Ich kann nicht kommen.", "..., weil ich nicht kommen kann. (модальный в самом конце!)"],
+          ["Perfekt (haben/sein)", "Ich habe viel gelernt.", "..., weil ich viel gelernt habe. (haben/sein в самом конце!)"],
+          ["Придаточное НА 1-м месте!", "Wenn es regnet,", "bleibe ich zu Hause. (глагол — запятая — глагол!)"]
+        ]
+      },
+      {
+        "title": "Не путайте союзы: wenn vs ob vs als vs denn!",
+        "headers": ["Союз", "Перевод", "Порядок слов", "Когда использовать"],
+        "rows": [
+          ["weil", "потому что", "Глагол в КОНЕЦ", "Причина (можно начинать фразу с Weil...)"],
+          ["denn", "потому что / так как", "Глагол на 2-М месте!", "Союз позиции 0 (ADUSO): ..., denn ich bin müde."],
+          ["wenn", "если / когда (много раз)", "Глагол в КОНЕЦ", "Условие или регулярное действие (immer wenn)"],
+          ["als", "когда (1 раз в прошлом)", "Глагол в КОНЕЦ", "Однократное событие/период в прошлом (Als ich 10 war...)"],
+          ["ob", "ли (сомнение / вопрос)", "Глагол в КОНЕЦ", "Вместо вопроса Да/Нет: Ich weiß nicht, ob..."]
+        ]
+      }
+    ],
+    "breakdown": [
+      {
+        "de": "Ich gehe heute nicht zur Arbeit, weil ich mich schlecht fühle.",
+        "ru": "Я сегодня не иду на работу, потому что плохо себя чувствую.",
+        "steps": "Запятая -> союз «weil» -> подлежащее «ich» -> всё остальное («mich schlecht») -> спрягаемый глагол «fühle» в самом конце!"
+      },
+      {
+        "de": "Wenn das Wetter morgen schön ist, fahren wir an den See.",
+        "ru": "Если завтра погода будет хорошей, мы поедем на озеро.",
+        "steps": "Всё придаточное «Wenn das Wetter morgen schön ist» занимает целиком позицию 1! Поэтому сразу после запятой идёт глагол главного предложения «fahren» (правило «глагол — запятая — глагол»: ist, fahren)."
+      },
+      {
+        "de": "Er sagt, dass er morgen früh aufstehen muss.",
+        "ru": "Он говорит, что ему завтра нужно рано встать.",
+        "steps": "Два важных эффекта в одном предложении: 1) приставка «auf-» склеилась обратно («aufstehen»); 2) спрягаемый модальный глагол «muss» встал ПОСЛЕ инфинитива в самый-самый конец!"
+      },
+      {
+        "de": "Ich weiß leider nicht, ob sie den Brief schon abgeschickt hat.",
+        "ru": "Я, к сожалению, не знаю, отправила ли она уже письмо.",
+        "steps": "Русское «ли» = союз «ob» (НЕ «wenn»!). В Perfekt вспомогательный глагол «hat» переезжает за Partizip II в самый конец: abgeschickt hat."
+      }
+    ],
+    "traps": [
+      "В придаточном предложении отделяемая приставка СНОВА ПРИКЛЕИВАЕТСЯ к глаголу в конце! Главное: «Ich rufe dich an». Придаточное: «..., weil ich dich anrufe» (слитно!).",
+      "Сравни «weil» и «denn» (оба значат «потому что»): после «weil» глагол в КОНЦЕ («..., weil ich keine Zeit habe»), после «denn» глагол на 2-М месте («..., denn ich habe keine Zeit»)!",
+      "Не путайте «ob» («ли») и «wenn» («если»)! «Я не знаю, придёт ли он» = «Ich weiß nicht, ob er kommt» (никогда не «wenn»!).",
+      "Косвенные W-вопросы (wo, wann, was, wie, warum...) тоже работают как придаточные и отправляют глагол в конец: «Können Sie mir sagen, wo der Bahnhof ist?» (НЕ «wo ist der Bahnhof?»)."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "choice",
+      "question": "Ich lerne jeden Tag Deutsch, weil ich bald in Berlin arbeiten ___.",
+      "translation": "Я учу немецкий каждый день, потому что скоро хочу работать в Берлине.",
+      "options": ["will arbeiten", "will", "wollen", "ich will"],
+      "answer": "will",
+      "explanation": "После «weil» спрягаемый модальный глагол «will» уходит в самый конец — ПОСЛЕ инфинитива «arbeiten»."
+    },
+    {
+      "type": "choice",
+      "question": "Wenn ich am Wochenende Zeit habe, ___ ich meine Eltern.",
+      "translation": "Если на выходных у меня есть время, я навещаю своих родителей.",
+      "options": ["ich besuche", "besuche", "besucht", "besuchen"],
+      "answer": "besuche",
+      "explanation": "Придаточное стоит на 1-м месте -> работает правило «глагол — запятая — глагол»: habe, besuche ich."
+    },
+    {
+      "type": "input",
+      "question": "Ich weiß leider nicht, ___ (ли) das Museum heute geöffnet ist.",
+      "translation": "Я, к сожалению, не знаю, открыт ли сегодня музей.",
+      "answer": "ob",
+      "explanation": "Частица «ли» в косвенном вопросе всегда переводится союзом «ob»."
+    },
+    {
+      "type": "choice",
+      "question": "Er ist sehr müde, weil er heute um fünf Uhr ___.",
+      "translation": "Он очень устал, потому что сегодня встал в пять часов.",
+      "options": ["ist aufgestanden", "aufgestanden ist", "aufsteht ist", "hat aufgestanden"],
+      "answer": "aufgestanden ist",
+      "explanation": "В придаточном предложении в Perfekt вспомогательный глагол «ist» встаёт ПОСЛЕ Partizip II в самый конец."
+    },
+    {
+      "type": "build",
+      "translation": "Я думаю, что эта книга тебе понравится.",
+      "words": ["Ich", "glaube,", "dass", "dieses", "Buch", "dir", "gefällt."],
+      "answer": "Ich glaube, dass dieses Buch dir gefällt.",
+      "explanation": "После «dass» спрягаемый глагол «gefällt» уходит в самый конец придаточного."
+    },
+    {
+      "type": "choice",
+      "question": "___ ich ein Kind war, habe ich sehr gern gemalt.",
+      "translation": "Когда я был ребёнком, я очень любил рисовать.",
+      "options": ["Wenn", "Ob", "Als", "Dass"],
+      "answer": "Als",
+      "explanation": "«Когда» про ОДНОКРАТНОЕ событие или единый этап в прошлом («когда я был ребёнком») — всегда «als» (не wenn!)."
+    },
+    {
+      "type": "input",
+      "question": "Ich gehe früh ins Bett, weil ich morgen um sechs Uhr ___ (aufstehen).",
+      "translation": "Я ложусь рано спать, потому что завтра встаю в шесть часов.",
+      "answer": "aufstehe",
+      "explanation": "В придаточном предложении отделяемая приставка «auf-» склеивается обратно с глаголом в конце -> aufstehe."
+    },
+    {
+      "type": "choice",
+      "question": "Выберите правильный косвенный вопрос:",
+      "translation": "Ты можешь мне сказать, когда отправляется поезд?",
+      "options": [
+        "Kannst du mir sagen, wann fährt der Zug ab?",
+        "Kannst du mir sagen, wann der Zug abfährt?",
+        "Kannst du mir sagen, ob der Zug abfährt?",
+        "Kannst du mir sagen, wann der Zug fährt ab?"
+      ],
+      "answer": "Kannst du mir sagen, wann der Zug abfährt?",
+      "explanation": "Косвенный вопрос с «wann» работает как придаточное: глагол уходит в конец и склеивается с приставкой -> abfährt."
+    },
+    {
+      "type": "choice",
+      "question": "Ich komme heute nicht mit, denn ___.",
+      "translation": "Я сегодня не пойду с вами, так как у меня болит голова.",
+      "options": [
+        "ich Kopfschmerzen habe",
+        "habe ich Kopfschmerzen",
+        "ich habe Kopfschmerzen",
+        "Kopfschmerzen ich habe"
+      ],
+      "answer": "ich habe Kopfschmerzen",
+      "explanation": "Внимание на союз! После «denn» (позиция 0) глагол остаётся на 2-м месте: ich (1) habe (2) Kopfschmerzen."
+    },
+    {
+      "type": "build",
+      "translation": "Если завтра будет дождь, мы останемся дома.",
+      "words": ["Wenn", "es", "morgen", "regnet,", "bleiben", "wir", "zu", "Hause."],
+      "answer": "Wenn es morgen regnet, bleiben wir zu Hause.",
+      "explanation": "Правило «глагол — запятая — глагол»: regnet, bleiben wir..."
+    },
+    {
+      "type": "input",
+      "question": "Anna freut sich, ___ (что) ihre Freunde am Samstag kommen.",
+      "translation": "Анна радуется, что её друзья придут в субботу.",
+      "answer": "dass",
+      "explanation": "Союз «что» всегда пишется с двойной s -> «dass» (не путать с артиклем «das»!)."
+    },
+    {
+      "type": "choice",
+      "question": "Immer ___ ich nach Hause komme, begrüßt mich mein Hund.",
+      "translation": "Всякий раз, когда я прихожу домой, меня встречает моя собака.",
+      "options": ["als", "ob", "wenn", "weil"],
+      "answer": "wenn",
+      "explanation": "Повторяющееся действие («immer wenn» — всякий раз, когда) всегда требует «wenn» (даже в прошлом!)."
+    },
+    {
+      "type": "choice",
+      "question": "Sie ruft mich an, sobald sie im Hotel ___.",
+      "translation": "Она позвонит мне, как только прибудет в отель. (ankommen)",
+      "options": ["kommt an", "ankommt", "an kommt", "kommt"],
+      "answer": "ankommt",
+      "explanation": "После союза «sobald» (как только) отделяемая приставка «an-» возвращается к глаголу в конце -> ankommt."
+    },
+    {
+      "type": "build",
+      "translation": "Я не знаю, говорит ли он по-немецки.",
+      "words": ["Ich", "weiß", "nicht,", "ob", "er", "Deutsch", "spricht."],
+      "answer": "Ich weiß nicht, ob er Deutsch spricht.",
+      "explanation": "Косвенный Да/Нет-вопрос вводится союзом «ob», глагол «spricht» в самом конце."
+    },
+    {
+      "type": "input",
+      "question": "Ich nehme eine Jacke mit, ___ (потому что) es abends kalt wird.",
+      "translation": "Я беру с собой куртку, потому что вечером становится холодно.",
+      "answer": "weil",
+      "explanation": "Глагол «wird» стоит в самом конце предложения -> значит нужен подчинительный союз причины «weil»."
+    },
+    {
+      "type": "build",
+      "translation": "Поскольку у меня нет машины, я езжу на велосипеде.",
+      "words": ["Weil", "ich", "kein", "Auto", "habe,", "fahre", "ich", "mit", "dem", "Fahrrad."],
+      "answer": "Weil ich kein Auto habe, fahre ich mit dem Fahrrad.",
+      "explanation": "Начинаем с «Weil... habe,» -> сразу после запятой глагол главного предложения «fahre»!"
+    }
+  ]
+}

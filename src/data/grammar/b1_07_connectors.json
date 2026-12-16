@@ -1,0 +1,221 @@
+{
+  "id": "b1_07_connectors",
+  "level": "B1",
+  "order": 7,
+  "title": "Сложные и двойные союзы (obwohl, trotzdem, deshalb, je...desto)",
+  "shortDesc": "Главный секрет речи уровня B1: порядок слов после trotzdem/deshalb (поз. 1!) vs obwohl (в конец!) и 5 двойных союзов",
+  "blocks": {
+    "intro": "Именно сложные и двойные союзы превращают рублёную речь A1 («Я устал. Я иду работать.») в красивую связную речь B1 («Хотя я устал, я иду работать» / «Я устал, тем не менее я иду работать»)! На экзамене B1 проверяют ДВЕ вещи: 1) знаете ли вы, какой союз отправляет глагол в КОНЕЦ (obwohl), а какой сам занимает 1-Е МЕСТО и тянет глагол СРАЗУ за собой (trotzdem, deshalb, außerdem); 2) умеете ли вы строить 5 двойных союзов (sowohl...als auch, weder...noch, entweder...oder, nicht nur...sondern auch, je...desto)!",
+    "detector": {
+      "title": "3 группы коннекторов по позиции глагола (шпаргалка B1)",
+      "signals": [
+        {
+          "label": "Группа 1: ГЛАГОЛ В КОНЕЦ (подчинительные союзы — Nebensatz)",
+          "items": ["obwohl (хотя)", "während (в то время как)", "bevor (прежде чем)", "nachdem (после того как)", "seit / seitdem (с тех пор как)", "solange (пока)"]
+        },
+        {
+          "label": "Группа 2: ГЛАГОЛ СРАЗУ НА 2-М МЕСТЕ (союзы-наречия — Konjunktionaladverbien!)",
+          "items": ["trotzdem (тем не менее / всё равно)", "deshalb / deswegen / darum (поэтому)", "außerdem (кроме того)", "sonst (иначе)", "danach / dann (потом)"]
+        },
+        {
+          "label": "Группа 3: 5 золотых ДВОЙНЫХ союзов B1",
+          "items": ["sowohl ... als auch (как ..., так и ...)", "weder ... noch (ни ..., ни ...)", "entweder ... oder (либо ..., либо ...)", "nicht nur ..., sondern auch (не только ..., но и ...)", "je + Komp. ..., desto + Komp. ... (чем ..., тем ...)"]
+        }
+      ]
+    },
+    "tables": [
+      {
+        "title": "Главное противостояние B1: obwohl vs trotzdem и weil vs deshalb",
+        "headers": ["Пара (одинаковый смысл!)", "Союз → глагол в КОНЕЦ", "Наречие → ГЛАГОЛ СРАЗУ ПОСЛЕ (поз. 2!)"],
+        "rows": [
+          ["Уступка (дождь ↔ гулять)", "Obwohl es regnet, gehen wir spazieren.", "Es regnet, trotzdem gehen wir spazieren."],
+          ["Причина / следствие", "Weil ich krank bin, bleibe ich zu Hause.", "Ich bin krank, deshalb bleibe ich zu Hause."],
+          ["Добавление факта", "—", "Die Wohnung ist billig, außerdem liegt sie zentral."],
+          ["Угроза / условие («иначе»)", "Wenn du dich nicht beeilst, verpasst du den Zug.", "Beeil dich, sonst verpasst du den Zug!"]
+        ]
+      },
+      {
+        "title": "5 двойных союзов (Doppelkonnektoren) с примерами",
+        "headers": ["Двойной союз", "Перевод", "Пример уровня B1", "Тонкость!"],
+        "rows": [
+          ["sowohl ... als auch", "как ..., так и ...", "Er spricht sowohl Deutsch als auch Englisch.", "Усиливает оба пункта (глагол во мн.ч. при 2 подлежащих!)"],
+          ["weder ... noch", "ни ..., ни ...", "Ich trinke weder Kaffee noch Alkohol.", "БЕЗ «nicht»! (Нет двойного отрицания!)"],
+          ["entweder ... oder", "либо ..., либо ...", "Entweder fahren wir ans Meer oder wir bleiben hier.", "После «Entweder» в начале может быть инверсия!"],
+          ["nicht nur ..., sondern auch", "не только ..., но и ...", "Sie ist nicht nur klug, sondern auch sehr nett.", "Перед «sondern» ВСЕГДА запятая!"],
+          ["je + Komp. ..., desto + Komp.", "чем ..., тем ...", "Je mehr ich lerne, desto besser spreche ich.", "В 1-й части глагол в КОНЦЕ, во 2-й — СРАЗУ после «desto + Komp.»!"]
+        ]
+      }
+    ],
+    "breakdown": [
+      {
+        "de": "Es hat den ganzen Tag geregnet, trotzdem sind wir wandern gegangen.",
+        "ru": "Весь день шёл дождь, тем не менее мы пошли в поход.",
+        "steps": "«trotzdem» — это союз-наречие! Он сам занимает 1-е место во второй части предложения, поэтому сразу за ним ОБЯЗАН стоять глагол «sind» (инверсия: trotzdem sind wir...)."
+      },
+      {
+        "de": "Obwohl ich sehr müde war, habe ich das Buch zu Ende gelesen.",
+        "ru": "Хотя я был очень уставшим, я дочитал книгу до конца.",
+        "steps": "«Obwohl» — подчинительный союз -> отправляет «war» в конец первой части; срабатывает «глагол — запятая — глагол» (war, habe ich...)."
+      },
+      {
+        "de": "Ich habe weder Zeit noch Geld für so eine lange Reise.",
+        "ru": "У меня нет ни времени, ни денег на такое долгое путешествие.",
+        "steps": "«weder ... noch» само по себе уже является отрицанием! Поэтому здесь НЕЛЬЗЯ писать «keine Zeit» или «nicht» — просто «Ich habe weder Zeit noch Geld»!"
+      },
+      {
+        "de": "Je öfter du Deutsch sprichst, desto sicherer fühlst du dich.",
+        "ru": "Чем чаще ты говоришь по-немецки, тем увереннее ты себя чувствуешь.",
+        "steps": "Формула «je ... desto»: 1-я часть — придаточное (Je + öfter ... глагол «sprichst» в конце!); 2-я часть — главное, где «desto + sicherer» занимает позицию 1, значит сразу за ним идёт глагол «fühlst»!"
+      }
+    ],
+    "traps": [
+      "САМАЯ ЧАСТАЯ ОШИБКА B1: ставить прямой порядок после «trotzdem» и «deshalb»! Нельзя «deshalb ich bleibe» или «trotzdem wir gehen» — ТОЛЬКО «deshalb bleibe ich» и «trotzdem gehen wir»!",
+      "После «weder ... noch» (ни... ни...) НИКОГДА не добавляйте «nicht» или «kein»! Правильно: «Er isst weder Fleisch noch Fisch» (а НЕ «Er isst nicht weder...»!).",
+      "Не путайте направление логики между «weil» (потому что — ПРИЧИНА) и «deshalb» (поэтому — СЛЕДСТВИЕ): «Я болен, ПОЭТОМУ (deshalb) я дома» vs «Я дома, ПОТОМУ ЧТО (weil) я болен».",
+      "В конструкции «je ... desto» в ОБЕИХ частях обязательно стоит сравнительная степень (Komparativ на -er!): «Je früher, desto besser» (Чем раньше, тем лучше)!"
+    ]
+  },
+  "exercises": [
+    {
+      "type": "choice",
+      "question": "Ich hatte gestern starke Kopfschmerzen, ___ bin ich nicht zur Party gegangen.",
+      "translation": "У меня вчера сильно болела голова, поэтому я не пошёл на вечеринку.",
+      "options": ["weil", "obwohl", "deshalb", "trotzdem"],
+      "answer": "deshalb",
+      "explanation": "По смыслу — следствие («поэтому»), а по порядку слов сразу за пропуском идёт глагол «bin» -> союз-наречие «deshalb»!"
+    },
+    {
+      "type": "choice",
+      "question": "___ das Restaurant sehr teuer ist, ist es jeden Abend voll.",
+      "translation": "Хотя ресторан очень дорогой, он каждый вечер полон.",
+      "options": ["Trotzdem", "Obwohl", "Deshalb", "Außerdem"],
+      "answer": "Obwohl",
+      "explanation": "Глагол «ist» стоит в самом конце первой части -> нужен подчинительный союз уступки «Obwohl»."
+    },
+    {
+      "type": "input",
+      "question": "Er war stark erkältet, ___ (тем не менее / всё равно) ist er zur Arbeit gegangen.",
+      "translation": "Он был сильно простужен, тем не менее он пошёл на работу.",
+      "answer": "trotzdem",
+      "explanation": "Сразу за пропуском стоит глагол «ist» (инверсия) + значение «тем не менее» -> «trotzdem»."
+    },
+    {
+      "type": "choice",
+      "question": "Je mehr man übt, ___ leichter fällt die Grammatik!",
+      "translation": "Чем больше тренируешься, тем легче даётся грамматика!",
+      "options": ["als", "wie", "desto", "noch"],
+      "answer": "desto",
+      "explanation": "Двойной союз «je + Komparativ ..., desto + Komparativ ...» (чем ..., тем ...)."
+    },
+    {
+      "type": "choice",
+      "question": "Ловушка с двойным отрицанием! Выберите правильный перевод: «Она не ест ни мяса, ни рыбы».",
+      "translation": "Она не ест ни мяса, ни рыбы.",
+      "options": [
+        "Sie isst nicht weder Fleisch noch Fisch.",
+        "Sie isst weder kein Fleisch noch Fisch.",
+        "Sie isst weder Fleisch noch Fisch.",
+        "Sie isst weder Fleisch oder Fisch."
+      ],
+      "answer": "Sie isst weder Fleisch noch Fisch.",
+      "explanation": "Двойной союз «weder ... noch» уже сам несёт отрицание -> «nicht» и «kein» не добавляются!"
+    },
+    {
+      "type": "build",
+      "translation": "Хотя на улице холодно, я не надеваю шапку.",
+      "words": ["Obwohl", "es", "draußen", "kalt", "ist,", "trage", "ich", "keine", "Mütze."],
+      "answer": "Obwohl es draußen kalt ist, trage ich keine Mütze.",
+      "explanation": "После «Obwohl» глагол «ist» в конце, затем правило «глагол — запятая — глагол» (ist, trage ich)."
+    },
+    {
+      "type": "choice",
+      "question": "Die Wohnung ist sehr ruhig, ___ liegt sie nur fünf Minuten von der U-Bahn entfernt.",
+      "translation": "Квартира очень тихая, кроме того она находится всего в пяти минутах от метро.",
+      "options": ["trotzdem", "sonst", "außerdem", "obwohl"],
+      "answer": "außerdem",
+      "explanation": "Дополнительный плюс («кроме того») + инверсия («liegt sie») -> «außerdem»!"
+    },
+    {
+      "type": "input",
+      "question": "Wir müssen jetzt losgehen, ___ (иначе) verpassen wir den letzten Bus!",
+      "translation": "Нам нужно выходить прямо сейчас, иначе мы опоздаем на последний автобус!",
+      "answer": "sonst",
+      "explanation": "«Иначе / в противном случае» + глагол сразу после него («verpassen wir») -> «sonst»."
+    },
+    {
+      "type": "choice",
+      "question": "Mein Bruder spricht ___ Deutsch ___ Englisch fließend.",
+      "translation": "Мой брат бегло говорит как по-немецки, так и по-английски.",
+      "options": [
+        "weder ... noch",
+        "sowohl ... als auch",
+        "entweder ... oder",
+        "je ... desto"
+      ],
+      "answer": "sowohl ... als auch",
+      "explanation": "«Как ..., так и ...» (оба варианта сразу) — двойной союз «sowohl ... als auch»."
+    },
+    {
+      "type": "choice",
+      "question": "Am Wochenende fahren wir ___ an die Nordsee ___ wir besuchen meine Tante.",
+      "translation": "На выходных мы либо поедем на Северное море, либо навестим мою тётю.",
+      "options": [
+        "weder ... noch",
+        "nicht nur ... sondern auch",
+        "entweder ... oder",
+        "sowohl ... als auch"
+      ],
+      "answer": "entweder ... oder",
+      "explanation": "Выбор из двух взаимоисключающих вариантов («либо ..., либо ...») -> «entweder ... oder»."
+    },
+    {
+      "type": "build",
+      "translation": "У меня не было времени, поэтому я заказал пиццу.",
+      "words": ["Ich", "hatte", "keine", "Zeit,", "deshalb", "habe", "ich", "eine", "Pizza", "bestellt."],
+      "answer": "Ich hatte keine Zeit, deshalb habe ich eine Pizza bestellt.",
+      "explanation": "После «deshalb» (поз. 1) сразу идёт спрягаемый глагол «habe» (поз. 2), затем «ich»!"
+    },
+    {
+      "type": "input",
+      "question": "Dieses Buch ist nicht nur sehr informativ, ___ (но) auch unglaublich spannend.",
+      "translation": "Эта книга не только очень информативна, но и невероятно увлекательна.",
+      "answer": "sondern",
+      "explanation": "Двойной союз «nicht nur ..., sondern auch» (не только ..., но и ...)."
+    },
+    {
+      "type": "choice",
+      "question": "___ du das Haus verlässt, mach bitte alle Lichter aus!",
+      "translation": "Прежде чем ты выйдешь из дома, выключи, пожалуйста, весь свет!",
+      "options": ["Nachdem", "Bevor", "Trotzdem", "Deshalb"],
+      "answer": "Bevor",
+      "explanation": "«Прежде чем / до того как» -> подчинительный союз «Bevor» (глагол «verlässt» в конце)."
+    },
+    {
+      "type": "choice",
+      "question": "Выберите ПРАВИЛЬНЫЙ порядок слов во второй части «je ... desto»:",
+      "translation": "Чем дольше я живу в Германии, тем лучше я понимаю культуру.",
+      "options": [
+        "Je länger ich in Deutschland wohne, desto ich verstehe die Kultur besser.",
+        "Je länger ich in Deutschland wohne, desto besser ich die Kultur verstehe.",
+        "Je länger ich in Deutschland wohne, desto besser verstehe ich die Kultur.",
+        "Je länger wohne ich in Deutschland, desto besser verstehe ich die Kultur."
+      ],
+      "answer": "Je länger ich in Deutschland wohne, desto besser verstehe ich die Kultur.",
+      "explanation": "В 1-й части (je) глагол в КОНЦЕ («wohne»), а во 2-й части (desto + Komp.) глагол СРАЗУ за сравнительной степенью («desto besser verstehe ich»)."
+    },
+    {
+      "type": "input",
+      "question": "___ (После того как) wir gegessen hatten, gingen wir noch ein bisschen spazieren.",
+      "translation": "После того как мы поели, мы ещё немного прогулялись.",
+      "answer": "Nachdem",
+      "explanation": "«После того как» — подчинительный союз «Nachdem» (в первой части время на шаг раньше: Plusquamperfekt «gegessen hatten»)."
+    },
+    {
+      "type": "build",
+      "translation": "Чем раньше мы поедем, тем меньше будет пробок.",
+      "words": ["Je", "früher", "wir", "losfahren,", "desto", "weniger", "Stau", "gibt", "es."],
+      "answer": "Je früher wir losfahren, desto weniger Stau gibt es.",
+      "explanation": "«Je früher ... losfahren» (глагол в конце!), «desto weniger Stau» (блок на 1-м месте) -> сразу глагол «gibt es»!"
+    }
+  ]
+}

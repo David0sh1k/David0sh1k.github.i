@@ -1,0 +1,204 @@
+{
+  "id": "a1_07_separable_verbs",
+  "level": "A1",
+  "order": 7,
+  "title": "Отделяемые и неотделяемые приставки",
+  "shortDesc": "Почему в немецком смысл глагола иногда всплывает только в конце предложения — и как выучить 8 неразлучных приставок",
+  "blocks": {
+    "intro": "В немецком языке глагольные приставки делятся на два лагеря: «отцепляемые вагончики» (отделяемые) и «приваренные намертво» (неотделяемые). Отделяемая приставка ВСЕГДА под ударением и в настоящем времени отрывается от глагола и улетает в САМЫЙ КОНЕЦ предложения: «einkaufen» → «Ich kaufe heute im Supermarkt ein». А неотделяемых приставок всего 8 — выучите их один раз (запоминалка «бе-ге-ер-фер-цер-энт-эмп-мисс»), и вы безошибочно узнаете любой глагол!",
+    "detector": {
+      "title": "Как отличить отделяемую приставку от неотделяемой за 1 секунду",
+      "signals": [
+        {
+          "label": "8 НЕОТДЕЛЯЕМЫХ приставок (никогда не отрываются, всегда БЕЗ ударения!)",
+          "items": ["be- (besuchen, bezahlen)", "ge- (gehören, gefallen)", "er- (erklären, erzählen)", "ver- (verstehen, vergessen)", "zer- (zerstören)", "ent- (entscheiden)", "emp- (empfehlen)", "miss- (missverstehen)"]
+        },
+        {
+          "label": "Популярные ОТДЕЛЯЕМЫЕ приставки (всегда ПОД ударением, улетают в конец!)",
+          "items": ["ab- (abfahren)", "an- (anrufen, anfangen)", "auf- (aufstehen, aufmachen)", "aus- (aussteigen)", "ein- (einkaufen, einladen)", "mit- (mitkommen, mitnehmen)", "vor- (vorstellen, vorschlagen)", "zu- (zumachen, zuhören)", "zurück- (zurückkommen)", "fern- (fernsehen)"]
+        },
+        {
+          "label": "Как приставка ведёт себя с модальным глаголом? НЕ ОТДЕЛЯЕТСЯ!",
+          "items": ["Ich muss heute einkaufen.", "Kannst du mich anrufen?", "Ich will früh aufstehen."]
+        },
+        {
+          "label": "Подсказка про Perfekt (прошедшее время)",
+          "items": ["Отделяемая: ge- ВНУТРИ → eingekauft, angerufen, aufgestanden", "Неотделяемая: БЕЗ ge- → besucht, verstanden, bezahlt!"]
+        }
+      ]
+    },
+    "tables": [
+      {
+        "title": "Сравнение: отделяемая vs неотделяемая приставка",
+        "headers": ["Признак", "Отделяемая (an-, auf-, ein-, mit-...)", "Неотделяемая (be-, ge-, er-, ver-...)"],
+        "rows": [
+          ["Ударение", "На ПРИСТАВКЕ (ÁUfstehen, ÉINkaufen)", "На КОРНЕ (verSTÉHen, beZÁHlen)"],
+          ["Настоящее время (Präsens)", "Улетает в конец: Ich stehe um 7 Uhr auf.", "Остаётся слитно: Ich verstehe das Wort."],
+          ["С модальным глаголом", "Слитно в конце: Ich muss früh aufstehen.", "Слитно в конце: Ich kann das verstehen."],
+          ["Повелительное (Imperativ)", "Улетает в конец: Ruf mich bitte an!", "Остаётся слитно: Erklär mir das bitte!"],
+          ["Partizip II (Perfekt)", "«ge» между приставкой и корнем: aufgestanden", "БЕЗ «ge» вообще: verstanden, besucht"]
+        ]
+      }
+    ],
+    "breakdown": [
+      {
+        "de": "Der Zug kommt um 18:30 Uhr in Frankfurt an.",
+        "ru": "Поезд прибывает во Франкфурт в 18:30.",
+        "steps": "Глагол «ankommen» (прибывать) имеет ударную отделяемую приставку «an-». Корень «kommt» стоит на 2-м месте, а «an» закрывает предложение."
+      },
+      {
+        "de": "Ich rufe dich morgen nach der Arbeit an.",
+        "ru": "Я позвоню тебе завтра после работы.",
+        "steps": "Глагол «anrufen» -> корень «rufe» на 2-м месте, приставка «an» в самом конце. (Заодно помним: anrufen требует Akkusativ -> dich!)"
+      },
+      {
+        "de": "Ich muss am Freitag unbedingt für das Wochenende einkaufen.",
+        "ru": "В пятницу мне обязательно нужно закупиться продуктами на выходные.",
+        "steps": "Здесь есть модальный глагол «muss»! Значит «einkaufen» уходит в конец в начальной форме и НЕ разрывается — остаётся целым словом «einkaufen»."
+      },
+      {
+        "de": "Mein Bruder besucht uns am Wochenende und bezahlt das Abendessen.",
+        "ru": "Мой брат навестит нас на выходных и оплатит ужин.",
+        "steps": "Приставка «be-» входит в восьмёрку неотделяемых (be-, ge-, er-, ver-, zer-, ent-, emp-, miss-). Поэтому «besucht» и «bezahlt» никогда не разрываются!"
+      }
+    ],
+    "traps": [
+      "Не отрывайте приставку, когда в предложении есть модальный глагол! Нельзя «Ich muss auf früh stehen» — правильно: «Ich muss früh aufstehen».",
+      "Не путайте похожие корни с разным смыслом: «stehen» (стоять) vs «aufstehen» (вставать с кровати) vs «verstehen» (понимать)! Именно поэтому немцев важно дослушивать до самого последнего слова.",
+      "В вопросе Да/Нет отделяемая приставка всё равно остаётся в самом конце: «Kommst du heute Abend mit?» (Ты пойдёшь сегодня вечером с нами?).",
+      "Сложные глаголы с «fern-» (fernsehen — смотреть ТВ), «spazieren-» (spazieren gehen) и «kennen-» (kennenlernen — знакомиться) ведут себя как отделяемые: «Er sieht abends gern fern»."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "choice",
+      "question": "Ich stehe jeden Tag um halb sieben ___.",
+      "translation": "Я встаю каждый день в половине седьмого.",
+      "options": ["an", "auf", "ein", "ab"],
+      "answer": "auf",
+      "explanation": "Глагол «aufstehen» (вставать) имеет отделяемую приставку «auf-», которая уходит в самый конец."
+    },
+    {
+      "type": "choice",
+      "question": "Выберите правильное предложение с глаголом «verstehen» (понимать):",
+      "translation": "Я хорошо понимаю это правило.",
+      "options": [
+        "Ich stehe diese Regel gut ver.",
+        "Ich verstehe diese Regel gut.",
+        "Ich ver diese Regel gut stehe.",
+        "Ich stehe ver diese Regel gut."
+      ],
+      "answer": "Ich verstehe diese Regel gut.",
+      "explanation": "Приставка «ver-» входит в 8 неотделяемых приставок (be-, ge-, er-, ver-, zer-, ent-, emp-, miss-) — она никогда не отрывается!"
+    },
+    {
+      "type": "input",
+      "question": "Der Supermarkt ___ (machen) heute schon um 20 Uhr zu.",
+      "translation": "Супермаркет закрывается сегодня уже в 20 часов.",
+      "answer": "macht",
+      "explanation": "Глагол «zumachen» (закрывать): приставка «zu» уже стоит в конце, на 2-м месте спрягается основа «macht» (er/der Supermarkt)."
+    },
+    {
+      "type": "choice",
+      "question": "Wann ___ der Zug nach Köln ab?",
+      "translation": "Когда отправляется поезд в Кёльн?",
+      "options": ["fahrt", "fährt", "abfahrt", "abfährt"],
+      "answer": "fährt",
+      "explanation": "«abfahren» — сильный глагол с отделяемой приставкой «ab-» (уже в конце). Для «der Zug» (er) -> fährt (с умлаутом ä)."
+    },
+    {
+      "type": "build",
+      "translation": "Я сегодня вечером покупаю продукты в супермаркете.",
+      "words": ["Ich", "kaufe", "heute", "Abend", "im", "Supermarkt", "ein."],
+      "answer": "Ich kaufe heute Abend im Supermarkt ein.",
+      "explanation": "«einkaufen» разделяется: «kaufe» на 2-м месте, отделяемая приставка «ein» в конце предложения."
+    },
+    {
+      "type": "choice",
+      "question": "Ich muss heute unbedingt noch für die Party ___.",
+      "translation": "Мне сегодня обязательно нужно ещё закупиться продуктами к вечеринке.",
+      "options": ["kaufe ein", "einkaufen", "ein kaufen", "gekauft"],
+      "answer": "einkaufen",
+      "explanation": "После модального глагола «muss» глагол с отделяемой приставкой стоит в конце в инфинитиве СЛИТНО -> einkaufen."
+    },
+    {
+      "type": "input",
+      "question": "Am Abend ___ (sehen) mein Großvater gern fern.",
+      "translation": "Вечером мой дедушка любит смотреть телевизор.",
+      "answer": "sieht",
+      "explanation": "Глагол «fernsehen» (приставка «fern» уже в конце). Сильный глагол «sehen» в 3-м лице ед.ч. -> sieht."
+    },
+    {
+      "type": "choice",
+      "question": "Какая из этих приставок является НЕОТДЕЛЯЕМОЙ?",
+      "translation": "Выберите неотделяемую приставку",
+      "options": ["auf-", "ein-", "be-", "mit-"],
+      "answer": "be-",
+      "explanation": "«be-» (besuchen, bezahlen, bekommen) — одна из 8 неотделяемых приставок."
+    },
+    {
+      "type": "build",
+      "translation": "Ты пойдёшь с нами сегодня вечером в ресторан?",
+      "words": ["Kommst", "du", "heute", "Abend", "ins", "Restaurant", "mit?"],
+      "answer": "Kommst du heute Abend ins Restaurant mit?",
+      "explanation": "В вопросе Да/Нет «Kommst» стоит на 1-м месте, а отделяемая приставка «mit» — в самом конце."
+    },
+    {
+      "type": "choice",
+      "question": "Sie ___ ihre Freunde zum Geburtstag ___.",
+      "translation": "Она приглашает своих друзей на день рождения.",
+      "options": ["lädt ... ein", "ladet ... ein", "einlädt ... —", "lädt ... an"],
+      "answer": "lädt ... ein",
+      "explanation": "Глагол «einladen» (приглашать): сильный (a → ä: sie lädt) + отделяемая приставка «ein» в конце."
+    },
+    {
+      "type": "input",
+      "question": "Kannst du bitte das Fenster ___ (aufmachen)? Es ist sehr warm hier.",
+      "translation": "Можешь, пожалуйста, открыть окно? Здесь очень жарко.",
+      "answer": "aufmachen",
+      "explanation": "Есть модальный глагол «Kannst», поэтому отделяемый глагол в конце пишется слитно -> aufmachen."
+    },
+    {
+      "type": "choice",
+      "question": "Наш учитель всегда очень понятно объясняет грамматику. (erklären)",
+      "translation": "Наш учитель всегда очень понятно объясняет грамматику.",
+      "options": [
+        "Unser Lehrer klärt die Grammatik immer klar er.",
+        "Unser Lehrer erklärt die Grammatik immer klar.",
+        "Unser Lehrer er die Grammatik immer klar klärt.",
+        "Unser Lehrer klärt er immer klar die Grammatik."
+      ],
+      "answer": "Unser Lehrer erklärt die Grammatik immer klar.",
+      "explanation": "Приставка «er-» — неотделяемая! Глагол «erklärt» остаётся целым на 2-м месте."
+    },
+    {
+      "type": "build",
+      "translation": "Когда начинается твой курс немецкого?",
+      "words": ["Wann", "fängt", "dein", "Deutschkurs", "an?"],
+      "answer": "Wann fängt dein Deutschkurs an?",
+      "explanation": "«anfangen» (начинаться): сильный глагол (fängt) на 2-м месте, отделяемая приставка «an» в конце."
+    },
+    {
+      "type": "choice",
+      "question": "Er ___ seine Mutter jeden Sonntag um 18 Uhr ___.",
+      "translation": "Он звонит своей маме каждое воскресенье в 18 часов.",
+      "options": ["ruft ... an", "anruft ... —", "ruft ... auf", "ruft ... ein"],
+      "answer": "ruft ... an",
+      "explanation": "Глагол «anrufen» (звонить) разделяется: основа «ruft» (для er) на 2-м месте, отделяемая приставка «an» в самом конце."
+    },
+    {
+      "type": "input",
+      "question": "Wir ___ (bezahlen) im Restaurant immer mit Karte.",
+      "translation": "Мы в ресторане всегда платим картой.",
+      "answer": "bezahlen",
+      "explanation": "«be-» — неотделяемая приставка, поэтому глагол для «wir» пишется слитно -> bezahlen."
+    },
+    {
+      "type": "build",
+      "translation": "Пожалуйста, слушай внимательно!",
+      "words": ["Hör", "mir", "bitte", "gut", "zu!"],
+      "answer": "Hör mir bitte gut zu!",
+      "explanation": "Глагол «zuhören» (слушать кого-то) имеет отделяемую приставку «zu-», которая и в повелительном наклонении улетает в конец."
+    }
+  ]
+}

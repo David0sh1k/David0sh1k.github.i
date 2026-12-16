@@ -1,0 +1,221 @@
+{
+  "id": "b1_03_passiv",
+  "level": "B1",
+  "order": 3,
+  "title": "Passiv (Страдательный залог: Präsens и Präteritum)",
+  "shortDesc": "«Дом строится / был построен»: формула werden + Partizip II, разница von vs durch и Passiv с модальными глаголами",
+  "blocks": {
+    "intro": "В обычном (активном) предложении важен исполнитель: «Механик ремонтирует машину». В пассивном залоге (Passiv) исполнитель НЕ важен или неизвестен — в центр выходит сам предмет и процесс: «Машина ремонтируется (сейчас)» или «Машина была отремонтирована (вчера)». Формула в немецком железная и очень простая: вспомогательный глагол «werden» (Präsens: wird / Präteritum: wurde) + Partizip II в самом конце! Запомните: «werden» = процесс, а «sein + Partizip II» = уже готовый результат (Zustandspassiv: «Магазин закрыт» — Das Geschäft ist geschlossen).",
+    "detector": {
+      "title": "Как собрать и узнать Passiv за 3 секунды",
+      "signals": [
+        {
+          "label": "Passiv Präsens (сейчас / обычно делается): werden + Partizip II",
+          "items": ["Das Auto wird repariert.", "Hier wird Deutsch gesprochen.", "Die Pakete werden geliefert."]
+        },
+        {
+          "label": "Passiv Präteritum (делалось / было сделано): wurde + Partizip II",
+          "items": ["Das Haus wurde 1990 gebaut.", "Der Brief wurde gestern geschickt.", "Wir wurden herzlich eingeladen."]
+        },
+        {
+          "label": "Passiv с модальным глаголом: модальный + Partizip II + werden!",
+          "items": ["Das Formular muss ausgefüllt werden.", "Das Auto kann heute repariert werden.", "Hier darf nicht geparkt werden."]
+        },
+        {
+          "label": "Если всё же называем исполнителя: VON (человек/фирма + Dat) vs DURCH (причина/средство + Akk)",
+          "items": ["von dem Arzt (от/кем — человек, Dativ!)", "von einer Firma (организация, Dativ!)", "durch den Sturm (из-за/чем — явление/средство, Akkusativ!)"]
+        }
+      ]
+    },
+    "tables": [
+      {
+        "title": "Спряжение глагола «werden» для Passiv (Präsens и Präteritum)",
+        "headers": ["Лицо", "Passiv Präsens (werden)", "Passiv Präteritum (wurden)", "Пример (einladen — приглашать)"],
+        "rows": [
+          ["ich", "werde", "wurde", "Ich werde / wurde eingeladen."],
+          ["du", "wirst (без d!)", "wurdest", "Du wirst / wurdest eingeladen."],
+          ["er / sie / es", "wird (без d!)", "wurde", "Er wird / wurde eingeladen."],
+          ["wir", "werden", "wurden", "Wir werden / wurden eingeladen."],
+          ["ihr", "werdet", "wurdet", "Ihr werdet / wurdet eingeladen."],
+          ["sie / Sie", "werden", "wurden", "Sie werden / wurden eingeladen."]
+        ]
+      },
+      {
+        "title": "Переводим из Aktiv в Passiv (пошаговая трансформация)",
+        "headers": ["Время", "Aktiv (Кто делает?)", "Passiv (Что происходит с объектом?)"],
+        "rows": [
+          ["Präsens", "Der Mechaniker repariert den Wagen (Akk).", "Der Wagen (Nom!) wird vom Mechaniker repariert."],
+          ["Präteritum", "Man baute diese Brücke im Jahr 1920.", "Diese Brücke wurde im Jahr 1920 gebaut."],
+          ["С модальным", "Man muss die Rechnung bezahlen.", "Die Rechnung muss bezahlt werden."],
+          ["Zustandspassiv (результат!)", "Jemand hat das Fenster geöffnet.", "Das Fenster ist geöffnet. (уже открыто!)"]
+        ]
+      }
+    ],
+    "breakdown": [
+      {
+        "de": "Die neue Straße wird schon seit zwei Monaten gebaut.",
+        "ru": "Новую дорогу строят уже два месяца.",
+        "steps": "Исполнитель не важен -> Passiv Präsens (действие продолжается сейчас). «Die neue Straße» (ед.ч.) -> «wird» на 2-м месте, Partizip II «gebaut» в конце."
+      },
+      {
+        "de": "Der Patient wurde von einem erfahrenen Arzt operiert.",
+        "ru": "Пациент был прооперирован опытным врачом.",
+        "steps": "Прошедшее время -> Passiv Präteritum («wurde» для er/der Patient). Исполнитель — человек (врач) -> предлог «von» + Dativ («einem erfahrenen Arzt»)."
+      },
+      {
+        "de": "Die E-Mail muss noch heute beantwortet werden.",
+        "ru": "На это письмо нужно ответить ещё сегодня (письмо должно быть отвечено).",
+        "steps": "Модальный «muss» на 2-м месте, а в самом конце склеивается хвост из двух слов: «Partizip II + werden» (beantwortet werden)!"
+      },
+      {
+        "de": "Viele Häuser wurden durch das starke Erdbeben zerstört.",
+        "ru": "Многие дома были разрушены сильным землетрясением.",
+        "steps": "Причина разрушения — природное явление (не живой человек) -> используем предлог «durch» + Akkusativ («das starke Erdbeben»)! «Viele Häuser» (мн.ч.) -> «wurden»."
+      }
+    ],
+    "traps": [
+      "В Passiv то, что в активе было дополнением в Akkusativ («Ich repariere DEN Wagen»), становится ПОДЛЕЖАЩИМ в Nominativ («DER Wagen wird repariert»)! Не забудьте поменять «den» на «der»!",
+      "Если в активе было безличное «man» («Man spricht hier Deutsch»), в Passiv слово «man» ПОЛНОСТЬЮ ИСЧЕЗАЕТ! Нельзя писать «von man» -> просто «Hier wird Deutsch gesprochen».",
+      "Не путайте «wurde» (Passiv Präteritum: «был построен») и «würde» (Konjunktiv II: «бы»)! Две точки умлаута полностью меняют смысл!",
+      "Глаголы с Dativ («helfen», «danken», «gratulieren») НЕ меняют Dativ на Nominativ! Нельзя «Ich werde geholfen» — только безличный пассив: «Mir wird geholfen» («Мне помогают»)!"
+    ]
+  },
+  "exercises": [
+    {
+      "type": "choice",
+      "question": "In diesem Restaurant ___ das Essen immer frisch zubereitet.",
+      "translation": "В этом ресторане еда всегда готовится свежей.",
+      "options": ["ist", "wird", "werden", "hat"],
+      "answer": "wird",
+      "explanation": "Регулярный процесс в настоящем времени -> Passiv Präsens. «Das Essen» (ед.ч.) -> wird."
+    },
+    {
+      "type": "choice",
+      "question": "Das Brandenburger Tor ___ im 18. Jahrhundert gebaut.",
+      "translation": "Бранденбургские ворота были построены в 18-м веке.",
+      "options": ["wird", "würde", "wurde", "wurden"],
+      "answer": "wurde",
+      "explanation": "Факт в прошлом -> Passiv Präteritum (БЕЗ умлаута!). «Das Tor» (ед.ч.) -> wurde."
+    },
+    {
+      "type": "input",
+      "question": "Alle Rechnungen ___ (werden, Präsens) am Ende des Monats bezahlt.",
+      "translation": "Все счета оплачиваются в конце месяца.",
+      "answer": "werden",
+      "explanation": "«Alle Rechnungen» — множественное число -> в Passiv Präsens форма «werden»."
+    },
+    {
+      "type": "choice",
+      "question": "Dieser Text muss bis morgen früh übersetzt ___.",
+      "translation": "Этот текст должен быть переведён до завтрашнего утра.",
+      "options": ["wird", "wurde", "werden", "sein"],
+      "answer": "werden",
+      "explanation": "Формула Passiv с модальным глаголом: модальный (muss) ... Partizip II (übersetzt) + инфинитив «werden»!"
+    },
+    {
+      "type": "choice",
+      "question": "Der Verletzte wurde sofort ___ einem Notarzt untersucht.",
+      "translation": "Пострадавший был немедленно осмотрен врачом скорой помощи.",
+      "options": ["durch", "von", "mit", "bei"],
+      "answer": "von",
+      "explanation": "Исполнитель действия — живой человек («ein Notarzt») -> предлог «von» + Dativ."
+    },
+    {
+      "type": "input",
+      "question": "Gestern ___ (werden, Präteritum) wir von unseren Nachbarn zum Abendessen eingeladen.",
+      "translation": "Вчера мы были приглашены нашими соседями на ужин.",
+      "answer": "wurden",
+      "explanation": "Прошедшее время для «wir» -> Passiv Präteritum: wurden."
+    },
+    {
+      "type": "build",
+      "translation": "Здесь говорят по-немецки и по-английски.",
+      "words": ["Hier", "wird", "Deutsch", "und", "Englisch", "gesprochen."],
+      "answer": "Hier wird Deutsch und Englisch gesprochen.",
+      "explanation": "Безличный Passiv Präsens: «Hier» (1) -> «wird» (2) ... Partizip II «gesprochen» в конце."
+    },
+    {
+      "type": "choice",
+      "question": "Die Straße wurde ___ einen umgestürzten Baum blockiert.",
+      "translation": "Дорога была заблокирована упавшим деревом.",
+      "options": ["von", "durch", "vom", "bei"],
+      "answer": "durch",
+      "explanation": "Причина / неодушевлённое явление («ein umgestürzter Baum» в Akkusativ) -> предлог «durch»!"
+    },
+    {
+      "type": "choice",
+      "question": "Переделайте в Passiv: «Der Chef unterschreibt den Vertrag.»",
+      "translation": "Договор подписывается шефом.",
+      "options": [
+        "Den Vertrag wird vom Chef unterschrieben.",
+        "Der Vertrag wird vom Chef unterschrieben.",
+        "Der Vertrag wurde vom Chef unterschrieben.",
+        "Der Vertrag ist vom Chef unterschreibt."
+      ],
+      "answer": "Der Vertrag wird vom Chef unterschrieben.",
+      "explanation": "Объект «den Vertrag» (Akk) становится подлежащим «Der Vertrag» (Nom)! Настоящее время -> wird ... unterschrieben."
+    },
+    {
+      "type": "input",
+      "question": "Das Paket wurde gestern ___ (liefern — Partizip II).",
+      "translation": "Посылка была доставлена вчера.",
+      "answer": "geliefert",
+      "explanation": "Обычный слабый глагол «liefern» -> Partizip II: geliefert."
+    },
+    {
+      "type": "choice",
+      "question": "Ловушка с Dativ! Как правильно сказать в Passiv «Мне здесь помогают»?",
+      "translation": "Мне здесь помогают.",
+      "options": [
+        "Ich werde hier geholfen.",
+        "Mir wird hier geholfen.",
+        "Mich wird hier geholfen.",
+        "Ich bin hier geholfen."
+      ],
+      "answer": "Mir wird hier geholfen.",
+      "explanation": "«helfen» требует Dativ! В Passiv Dativ НЕ превращается в «ich» — остаётся «Mir», а глагол стоит в 3-м лице ед.ч. («wird»)."
+    },
+    {
+      "type": "build",
+      "translation": "Окно должно быть закрыто перед уходом.",
+      "words": ["Das", "Fenster", "muss", "vor", "dem", "Gehen", "geschlossen", "werden."],
+      "answer": "Das Fenster muss vor dem Gehen geschlossen werden.",
+      "explanation": "Passiv с модальным глаголом: «muss» (2) ... «geschlossen werden» в конце."
+    },
+    {
+      "type": "choice",
+      "question": "В чём разница между «Die Tür wird geschlossen» и «Die Tür ist geschlossen»?",
+      "translation": "Процесс vs Состояние",
+      "options": [
+        "wird geschlossen = дверь сейчас закрывают (процесс); ist geschlossen = дверь уже закрыта (результат)",
+        "wird geschlossen = будущее время; ist geschlossen = прошедшее время",
+        "Они означают абсолютно одно и то же",
+        "ist geschlossen — это грамматическая ошибка"
+      ],
+      "answer": "wird geschlossen = дверь сейчас закрывают (процесс); ist geschlossen = дверь уже закрыта (результат)",
+      "explanation": "«werden + Partizip II» описывает сам процесс (Vorgangspassiv), а «sein + Partizip II» — итоговое состояние (Zustandspassiv)."
+    },
+    {
+      "type": "input",
+      "question": "Wann ___ (werden, Präteritum) dieses alte Schloss gebaut?",
+      "translation": "Когда был построен этот старый замок?",
+      "answer": "wurde",
+      "explanation": "«dieses alte Schloss» (ср.р., ед.ч.) в прошедшем времени -> wurde."
+    },
+    {
+      "type": "choice",
+      "question": "In der Bibliothek darf nicht laut ___ werden.",
+      "translation": "В библиотеке нельзя громко разговаривать.",
+      "options": ["sprechen", "sprach", "gesprochen", "gespricht"],
+      "answer": "gesprochen",
+      "explanation": "После модального в Passiv всегда стоит Partizip II + werden: darf nicht ... gesprochen werden."
+    },
+    {
+      "type": "build",
+      "translation": "Письмо было отправлено вчера утром.",
+      "words": ["Der", "Brief", "wurde", "gestern", "Morgen", "abgeschickt."],
+      "answer": "Der Brief wurde gestern Morgen abgeschickt.",
+      "explanation": "Passiv Präteritum: «Der Brief» (Nom) + «wurde» (2) + «abgeschickt» в конце."
+    }
+  ]
+}

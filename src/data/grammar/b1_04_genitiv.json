@@ -1,0 +1,204 @@
+{
+  "id": "b1_04_genitiv",
+  "level": "B1",
+  "order": 4,
+  "title": "Genitiv и его предлоги (wegen, trotz, während)",
+  "shortDesc": "Родительный падеж («чей? кого? чего?»), 4 главных предлога уровня B1 и правило окончания -s/-es у существительных",
+  "blocks": {
+    "intro": "Genitiv — это немецкий родительный падеж («чей? кого? чего?»): «машина МОЕГО ОТЦА» → «das Auto meines Vaters». На уровне B1 он приносит огромные баллы в письмах и на устном экзамене, особенно благодаря 4 крутым предлогам: wegen (из-за), trotz (несмотря на), während (во время) и statt/anstatt (вместо). А запомнить артикли в Genitiv до смешного легко — всего ДВА варианта окончания: у мужского и среднего рода «-s» (des + -s/-es к существительному!), а у женского и множественного числа — «-r» (der)!",
+    "detector": {
+      "title": "Как узнать Genitiv за 2 секунды",
+      "signals": [
+        {
+          "label": "Вопрос",
+          "items": ["Wessen? (Чей? Чья? Чьё? Чьи?)"]
+        },
+        {
+          "label": "4 главных предлога B1 (ВСЕГДА Genitiv!)",
+          "items": ["wegen (из-за)", "trotz (несмотря на)", "während (во время)", "statt / anstatt (вместо)"]
+        },
+        {
+          "label": "Ещё полезные предлоги Genitiv (B1+)",
+          "items": ["außerhalb (за пределами)", "innerhalb (в течение / внутри)", "aufgrund (на основании / из-за)"]
+        },
+        {
+          "label": "Принадлежность: существительное + Genitiv (Чей?)",
+          "items": ["das Auto meines Bruders", "der Schlüssel der Wohnung", "die Meinung meiner Eltern", "Annas Buch (с именами просто +s!)"]
+        }
+      ]
+    },
+    "tables": [
+      {
+        "title": "Артикли и окончания существительных в Genitiv (всего 2 звука: S и R!)",
+        "headers": ["Род", "Определённый", "Неопределённый / притяж.", "Окончание у существительного", "Пример"],
+        "rows": [
+          ["der (м.р.)", "des", "eines / meines", "+ -s или -es!", "wegen des starken Regens / meines Vaters"],
+          ["die (ж.р.)", "der", "einer / meiner", "БЕЗ окончания!", "während der Pause / meiner Mutter"],
+          ["das (ср.р.)", "des", "eines / meines", "+ -s или -es!", "trotz des schlechten Wetters / eines Kindes"],
+          ["die (мн.ч.)", "der", "— / meiner", "БЕЗ окончания!", "trotz der hohen Preise / meiner Freunde"]
+        ]
+      },
+      {
+        "title": "Когда у мужского/среднего рода ставить -es, а когда -s?",
+        "headers": ["Правило", "Окончание", "Примеры"],
+        "rows": [
+          ["Короткие односложные слова (1 слог)", "-es (чаще всего)", "des Tages, des Kindes, des Mannes, des Jahres"],
+          ["Слова на -s, -ß, -x, -z, -tz (обязательно!)", "-es (чтобы прочитать!)", "des Hauses, des Kurses, des Platzes, des Busses"],
+          ["Длинные слова (2+ слога, на -er/-el/-en)", "-s", "des Vaters, des Lehrers, des Wetters, des Computers"],
+          ["Собственные имена (Anna, Berlin)", "Имя + s ПЕРЕД сущ.!", "Annas Tasche, Peters Auto, Berlins Straßen"]
+        ]
+      }
+    ],
+    "breakdown": [
+      {
+        "de": "Wegen des starken Regens bleiben wir heute lieber zu Hause.",
+        "ru": "Из-за сильного дождя мы сегодня лучше останемся дома.",
+        "steps": "Предлог «wegen» -> Genitiv. «der Regen» (м.р.) -> артикль «des», прилагательное в Genitiv ВСЕГДА получает «-en» (starken), а существительное получает «-s» (Regens)!"
+      },
+      {
+        "de": "Während der Mittagspause gehe ich oft kurz spazieren.",
+        "ru": "Во время обеденного перерыва я часто выхожу ненадолго прогуляться.",
+        "steps": "Предлог «während» -> Genitiv. «die Mittagspause» (ж.р.) -> артикль «der», к самому существительному НИЧЕГО не добавляется!"
+      },
+      {
+        "de": "Trotz der hohen Preise sind alle Hotels im Sommer ausgebucht.",
+        "ru": "Несмотря на высокие цены, все отели летом полностью забронированы.",
+        "steps": "Предлог «trotz» -> Genitiv. «die Preise» (мн.ч.) -> артикль «der», прилагательное «hohen» (-en), существительное без изменений."
+      },
+      {
+        "de": "Das ist die Wohnung meiner älteren Schwester.",
+        "ru": "Это квартира моей старшей сестры.",
+        "steps": "Чья квартира? (Wessen Wohnung?) -> «die Schwester» (ж.р.) в Genitiv -> «meiner», прилагательное -> «älteren» (-en)."
+      }
+    ],
+    "traps": [
+      "В устной речи немцы иногда говорят «wegen dem Wetter» (с Dativ), НО на письменном и устном экзамене B1 (Goethe/telc) это считается ошибкой! На экзамене с wegen, trotz, während, statt ВСЕГДА используйте Genitiv!",
+      "Не забывайте про «-s / -es» у существительных мужского и среднего рода (des Wetters, eines Tages), и НИКОГДА не лепите «-s» к женскому роду (нельзя «der FrauS» или «der PauseS»!).",
+      "Собственные имена (Макс, Анна, мама) в немецком ставятся ПЕРЕД предметом БЕЗ апострофа: «Annas Handy» (телефон Анны, НЕ «Anna's Handy»!). Апостроф нужен только если имя уже кончается на s/x/z: «Max' Auto».",
+      "Заметьте, как удобно превращать придаточные в короткие фразы с Genitiv: «Obwohl es stark regnet...» (Хотя идёт сильный дождь) = «Trotz des starken Regens...» (Несмотря на сильный дождь) — экзаменаторы обожают такой стиль!"
+    ]
+  },
+  "exercises": [
+    {
+      "type": "choice",
+      "question": "Wegen ___ starken Staus bin ich zwanzig Minuten zu spät gekommen.",
+      "translation": "Из-за сильной пробки я опоздал на двадцать минут. (der Stau)",
+      "options": ["dem", "den", "des", "der"],
+      "answer": "des",
+      "explanation": "Предлог «wegen» требует Genitiv. Der Stau (м.р.) в Genitiv -> des (+ -s: Staus)."
+    },
+    {
+      "type": "choice",
+      "question": "Während ___ Sommerferien fliegen viele Familien ans Meer.",
+      "translation": "Во время летних каникул многие семьи летят на море. (die Ferien, мн.ч.)",
+      "options": ["die", "den", "der", "des"],
+      "answer": "der",
+      "explanation": "Предлог «während» -> Genitiv. Множественное число (die Sommerferien) в Genitiv -> der."
+    },
+    {
+      "type": "input",
+      "question": "Trotz ___ (das) schlechten Wetters sind wir wandern gegangen.",
+      "translation": "Несмотря на плохую погоду, мы пошли в поход.",
+      "answer": "des",
+      "explanation": "«trotz» требует Genitiv. Das Wetter (ср.р.) -> des (+ -s: Wetters)."
+    },
+    {
+      "type": "choice",
+      "question": "Statt ___ Autos benutzt er jetzt jeden Tag das Fahrrad.",
+      "translation": "Вместо своей машины он теперь каждый день пользуется велосипедом. (das Auto)",
+      "options": ["seinem", "seines", "seinen", "seiner"],
+      "answer": "seines",
+      "explanation": "Предлог «statt» (вместо) требует Genitiv. Das Auto (ср.р.) -> seines Autos."
+    },
+    {
+      "type": "input",
+      "question": "Das ist das neue Fahrrad meines ___ (Bruder).",
+      "translation": "Это новый велосипед моего брата.",
+      "answer": "Bruders",
+      "explanation": "В Genitiv существительные мужского рода (2 слога на -er) получают окончание -s -> Bruders."
+    },
+    {
+      "type": "choice",
+      "question": "Как правильно написать «дома» в Genitiv («die Tür des ___» — das Haus)?",
+      "translation": "дверь этого дома",
+      "options": ["Hauss", "Haus", "Hauses", "Häusen"],
+      "answer": "Hauses",
+      "explanation": "Слова, оканчивающиеся на -s, -ß, -z, -x, обязательно получают «-es» в Genitiv -> des Hauses!"
+    },
+    {
+      "type": "build",
+      "translation": "Во время урока нельзя пользоваться мобильным телефоном.",
+      "words": ["Während", "des", "Unterrichts", "darf", "man", "das", "Handy", "nicht", "benutzen."],
+      "answer": "Während des Unterrichts darf man das Handy nicht benutzen.",
+      "explanation": "«Während» + Genitiv (der Unterricht -> des Unterrichts); инверсия: «darf» (2) + «man» (3)."
+    },
+    {
+      "type": "choice",
+      "question": "Wegen ___ Krankheit konnte Frau Weber nicht an dem Meeting teilnehmen.",
+      "translation": "Из-за своей болезни фрау Вебер не смогла участвовать во встрече. (die Krankheit)",
+      "options": ["ihres", "ihrer", "ihrem", "ihre"],
+      "answer": "ihrer",
+      "explanation": "Die Krankheit (суффикс -keit -> ж.р.) в Genitiv -> ihrer Krankheit (без -s у существительного!)."
+    },
+    {
+      "type": "choice",
+      "question": "Die Eltern wohnen ___ der Stadt in einem ruhigen Dorf.",
+      "translation": "Родители живут за пределами города в тихой деревне.",
+      "options": ["trotz", "außerhalb", "statt", "während"],
+      "answer": "außerhalb",
+      "explanation": "«За пределами» = «außerhalb» (+ Genitiv: die Stadt -> der Stadt)."
+    },
+    {
+      "type": "input",
+      "question": "___ (Чей?) Schlüssel liegt hier auf dem Küchentisch?",
+      "translation": "Чей ключ лежит здесь на кухонном столе?",
+      "answer": "Wessen",
+      "explanation": "Вопросительное слово к Genitiv («Чей? Чья? Чьё?») — «Wessen»."
+    },
+    {
+      "type": "choice",
+      "question": "Выберите правильную запись с именем (без ошибки английского апострофа!):",
+      "translation": "квартира Лизы",
+      "options": ["Lisa's Wohnung", "Lisas Wohnung", "Die Lisa Wohnung", "Wohnung Lisas"],
+      "answer": "Lisas Wohnung",
+      "explanation": "В немецком притяжательное -s к имени пишется СЛИТНО без апострофа: Lisas Wohnung!"
+    },
+    {
+      "type": "build",
+      "translation": "Несмотря на усталость, она доделала презентацию.",
+      "words": ["Trotz", "ihrer", "Müdigkeit", "hat", "sie", "die", "Präsentation", "fertig", "gemacht."],
+      "answer": "Trotz ihrer Müdigkeit hat sie die Präsentation fertig gemacht.",
+      "explanation": "«Trotz» + Genitiv (die Müdigkeit, ж.р. -> ihrer Müdigkeit)."
+    },
+    {
+      "type": "choice",
+      "question": "Die Firma verspricht eine Lieferung ___ einer Woche.",
+      "translation": "Фирма обещает доставку в течение одной недели.",
+      "options": ["innerhalb", "trotz", "statt", "wegen"],
+      "answer": "innerhalb",
+      "explanation": "«В течение (какого-то срока)» = «innerhalb» (+ Genitiv: die Woche -> einer Woche)."
+    },
+    {
+      "type": "input",
+      "question": "Am Ende ___ (der) Tages war ich sehr zufrieden mit dem Ergebnis.",
+      "translation": "В конце дня я был очень доволен результатом.",
+      "answer": "des",
+      "explanation": "Der Tag (м.р.) в Genitiv -> des Tages (Am Ende des Tages — популярное клише!)."
+    },
+    {
+      "type": "choice",
+      "question": "Die Meinung ___ Experten war in dieser Frage sehr wichtig.",
+      "translation": "Мнение опытных экспертов (мн.ч.) было очень важным в этом вопросе.",
+      "options": ["des erfahrenen", "der erfahrenen", "dem erfahrenen", "den erfahrenen"],
+      "answer": "der erfahrenen",
+      "explanation": "Множественное число в Genitiv -> «der» + прилагательное на -en: der erfahrenen Experten."
+    },
+    {
+      "type": "build",
+      "translation": "Из-за сильного ветра мы остались в отеле.",
+      "words": ["Wegen", "des", "starken", "Windes", "sind", "wir", "im", "Hotel", "geblieben."],
+      "answer": "Wegen des starken Windes sind wir im Hotel geblieben.",
+      "explanation": "«Wegen» + Genitiv (der Wind -> des starken Windes) на 1-м месте -> инверсия «sind wir»."
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "id": "a2_04_reflexive",
+  "level": "A2",
+  "order": 4,
+  "title": "Возвратные глаголы (sich)",
+  "shortDesc": "Аналог русского «-ся»: когда «sich» меняется на mich/dich, а когда на mir/dir, и куда ставить его в предложении",
+  "blocks": {
+    "intro": "Русский суффикс «-ся» (умываться, встречаться, радоваться, интересоваться) в немецком отклеился от глагола и превратился в отдельное маленькое слово «sich»! Самая приятная новость: для er, sie, es, sie (они) и Sie (Вы) это слово ВСЕГДА остаётся «sich». А для «я» и «ты» оно меняется на «mich / dich» (Akkusativ) — или на «mir / dir» (Dativ), если у вас в предложении уже есть второй предмет, обычно часть тела или одежда («Я мою СЕБЕ руки» → «Ich wasche mir die Hände»).",
+    "detector": {
+      "title": "Главные возвратные глаголы A2 и правило Akkusativ vs Dativ",
+      "signals": [
+        {
+          "label": "Частые глаголы с sich (Akkusativ — 90% случаев!)",
+          "items": ["sich freuen (радоваться)", "sich interessieren für (интересоваться)", "sich treffen mit (встречаться)", "sich beeilen (торопиться)", "sich ausruhen (отдыхать)", "sich ärgern über (злиться)", "sich erinnern an (вспоминать)", "sich entschuldigen (извиняться)", "sich fühlen (чувствовать себя)"]
+        },
+        {
+          "label": "Когда нужен DATIV (mir / dir) вместо mich / dich?",
+          "items": ["Ich wasche mich. (Akk) → Ich wasche MIR die Hände. (Dat!)", "Du kämmst dich. (Akk) → Du kämmst DIR die Haare. (Dat!)", "Ich putze MIR die Zähne. (Dat!)", "Ich ziehe MIR eine Jacke an. (Dat!)"]
+        },
+        {
+          "label": "Слова, которые возвратные в немецком, но НЕ в русском!",
+          "items": ["sich bedanken (поблагодарить)", "sich setzen (сесть)", "sich beeilen (спешить)", "sich erholen (отдохнуть)", "sich erkälten (простудиться)"]
+        },
+        {
+          "label": "Всегда с «haben» в Perfekt!",
+          "items": ["Ich habe mich sehr gefreut.", "Er hat sich erkältet.", "Wir haben uns um 18 Uhr getroffen."]
+        }
+      ]
+    },
+    "tables": [
+      {
+        "title": "Возвратные местоимения: Akkusativ vs Dativ (разница ТОЛЬКО у ich и du!)",
+        "headers": ["Лицо", "Akkusativ (обычно)", "Dativ (если есть доп. предмет!)", "Пример"],
+        "rows": [
+          ["ich", "mich", "mir", "Ich freue mich. / Ich putze mir die Zähne."],
+          ["du", "dich", "dir", "Beeil dich! / Zieh dir die Jacke an!"],
+          ["er / sie / es", "sich", "sich", "Er wäscht sich. / Er wäscht sich das Gesicht."],
+          ["wir", "uns", "uns", "Wir treffen uns am Samstag."],
+          ["ihr", "euch", "euch", "Fühlt ihr euch gut?"],
+          ["sie / Sie", "sich", "sich", "Interessieren Sie sich für Kunst?"]
+        ]
+      }
+    ],
+    "breakdown": [
+      {
+        "de": "Ich interessiere mich sehr für Geschichte und Musik.",
+        "ru": "Я очень интересуюсь историей и музыкой.",
+        "steps": "Глагол «sich interessieren für» — возвратный в Akkusativ. Для «ich» -> «mich», ставится сразу после спрягаемого глагола «interessiere»."
+      },
+      {
+        "de": "Morgens putze ich mir zuerst die Zähne und dusche mich.",
+        "ru": "Утром я сначала чищу зубы и принимаю душ.",
+        "steps": "В предложении уже есть прямое дополнение в Akkusativ — «die Zähne» (что чищу?). Поэтому возвратное местоимение уходит в Dativ: «mir»! (И заметьте: при инверсии после «Morgens» идёт глагол «putze», потом местоимение «ich», потом «mir»)."
+      },
+      {
+        "de": "Am Wochenende haben wir uns endlich wieder getroffen.",
+        "ru": "На выходных мы наконец-то снова встретились.",
+        "steps": "В Perfekt все возвратные глаголы ВСЕГДА берут «haben» (даже если бы казалось, что есть движение). «uns» стоит сразу за «wir»."
+      },
+      {
+        "de": "Freust du dich auf den Urlaub oder über das Geschenk?",
+        "ru": "Ты ждёшь с радостью отпуск или радуешься подарку?",
+        "steps": "Полезная тонкость A2/B1: «sich freuen AUF + Akk» = предвкушать будущее событие; «sich freuen ÜBER + Akk» = радоваться тому, что уже есть!"
+      }
+    ],
+    "traps": [
+      "В Perfekt возвратные глаголы ВСЕГДА требуют «haben», никогда «sein»: «Ich habe mich gesetzt» (я сел), «Sie hat sich verliebt» (она влюбилась)!",
+      "Обратная ловушка: глаголы «lachen» (смеяться), «beginnen» (начинаться), «enden» (заканчиваться), «lernen» (учиться) в немецком НЕ возвратные! Нельзя говорить «Der Film beginnt sich» — просто «Der Film beginnt»!",
+      "Порядок слов при инверсии: если подлежащее — местоимение (ich, du, er...), то «sich» стоит ПОСЛЕ него («Heute treffe ich mich...»). Если подлежащее — существительное (mein Bruder), то «sich» обычно стоит ПЕРЕД ним («Heute trifft sich mein Bruder...»)!",
+      "Для «wir» и «ihr» (uns / euch) и для всех 3-х лиц (sich) Akkusativ и Dativ выглядят одинаково — думать про mir/dir нужно ТОЛЬКО когда говоришь про «я» (ich) или «ты» (du)!"
+    ]
+  },
+  "exercises": [
+    {
+      "type": "choice",
+      "question": "Ich freue ___ schon riesig auf das Wochenende!",
+      "translation": "Я уже ужасно жду выходных (радуюсь предстоящим выходным)!",
+      "options": ["sich", "mir", "mich", "mein"],
+      "answer": "mich",
+      "explanation": "«sich freuen auf» требует Akkusativ; для «ich» это «mich»."
+    },
+    {
+      "type": "choice",
+      "question": "Du musst ___ jetzt wirklich beeilen, sonst verpassen wir den Zug!",
+      "translation": "Тебе нужно сейчас действительно поторопиться, иначе мы опоздаем на поезд!",
+      "options": ["sich", "dich", "dir", "du"],
+      "answer": "dich",
+      "explanation": "Глагол «sich beeilen» (торопиться) — возвратный в Akkusativ. Для «du» -> dich."
+    },
+    {
+      "type": "input",
+      "question": "Ich wasche ___ (ich) vor dem Essen immer die Hände.",
+      "translation": "Перед едой я всегда мою руки.",
+      "answer": "mir",
+      "explanation": "В предложении уже есть объект в Akkusativ («die Hände»), поэтому возвратное местоимение для «ich» ставится в Dativ -> mir!"
+    },
+    {
+      "type": "choice",
+      "question": "Wir treffen ___ am Samstag um 16 Uhr vor dem Café.",
+      "translation": "Мы встречаемся в субботу в 16 часов перед кафе.",
+      "options": ["sich", "euch", "uns", "wir"],
+      "answer": "uns",
+      "explanation": "Возвратное местоимение для «wir» всегда «uns»."
+    },
+    {
+      "type": "choice",
+      "question": "Im Herbst ___ ich mich leider schnell erkältet.",
+      "translation": "Осенью я, к сожалению, быстро простудился.",
+      "options": ["bin", "habe", "war", "werde"],
+      "answer": "habe",
+      "explanation": "Все возвратные глаголы в Perfekt ВСЕГДА образуются с вспомогательным глаголом «haben»!"
+    },
+    {
+      "type": "input",
+      "question": "Interessierst du ___ (du) für moderne Kunst?",
+      "translation": "Ты интересуешься современным искусством?",
+      "answer": "dich",
+      "explanation": "«sich interessieren für» требует Akkusativ -> для «du» форма «dich»."
+    },
+    {
+      "type": "build",
+      "translation": "По вечерам я люблю отдыхать на диване.",
+      "words": ["Abends", "ruhe", "ich", "mich", "gern", "auf", "dem", "Sofa", "aus."],
+      "answer": "Abends ruhe ich mich gern auf dem Sofa aus.",
+      "explanation": "«sich ausruhen» — возвратный и с отделяемой приставкой «aus-»! При инверсии: ruhe (2) + ich + mich ... aus."
+    },
+    {
+      "type": "choice",
+      "question": "Zieh ___ bitte eine warme Jacke an, draußen ist es kalt!",
+      "translation": "Надень, пожалуйста, тёплую куртку, на улице холодно!",
+      "options": ["dich", "dir", "sich", "du"],
+      "answer": "dir",
+      "explanation": "Есть прямой предмет в Akkusativ («eine warme Jacke»), поэтому «sich anziehen» для «du» берёт Dativ -> dir!"
+    },
+    {
+      "type": "choice",
+      "question": "Ловушка! Выберите правильный перевод: «Фильм начинается в восемь часов».",
+      "translation": "Фильм начинается в восемь часов.",
+      "options": [
+        "Der Film beginnt sich um acht Uhr.",
+        "Der Film beginnt um acht Uhr.",
+        "Der Film fängt sich um acht Uhr an.",
+        "Der Film sich beginnt um acht Uhr."
+      ],
+      "answer": "Der Film beginnt um acht Uhr.",
+      "explanation": "Глагол «beginnen» в немецком НЕ возвратный (в отличие от русского «начинаться»)! «sich» здесь не нужен."
+    },
+    {
+      "type": "input",
+      "question": "Kinder, fühlt ihr ___ (ihr) in der neuen Schule wohl?",
+      "translation": "Дети, вы хорошо чувствуете себя в новой школе?",
+      "answer": "euch",
+      "explanation": "Возвратное местоимение для «ihr» (вы, друзья) -> euch."
+    },
+    {
+      "type": "choice",
+      "question": "Ich möchte ___ herzlich für die Verspätung entschuldigen.",
+      "translation": "Я хотел бы искренне извиниться за опоздание.",
+      "options": ["sich", "mich", "mir", "ich"],
+      "answer": "mich",
+      "explanation": "Глагол «sich entschuldigen für» (извиняться за что-то) — возвратный в Akkusativ -> для «ich» форма «mich»."
+    },
+    {
+      "type": "choice",
+      "question": "Mein Kollege ärgert ___ oft über den langen Stau.",
+      "translation": "Мой коллега часто злится из-за долгой пробки.",
+      "options": ["ihn", "ihm", "sich", "mich"],
+      "answer": "sich",
+      "explanation": "Для 3-го лица ед.ч. (er / mein Kollege) возвратное местоимение всегда «sich»."
+    },
+    {
+      "type": "input",
+      "question": "Ich putze ___ (ich) jeden Morgen und jeden Abend die Zähne.",
+      "translation": "Я чищу зубы каждое утро и каждый вечер.",
+      "answer": "mir",
+      "explanation": "Есть прямой объект («die Zähne» в Akkusativ) -> «sich» переходит в Dativ: mir."
+    },
+    {
+      "type": "build",
+      "translation": "Ты хорошо помнишь наш отпуск в Италии?",
+      "words": ["Erinnerst", "du", "dich", "gut", "an", "unseren", "Urlaub", "in", "Italien?"],
+      "answer": "Erinnerst du dich gut an unseren Urlaub in Italien?",
+      "explanation": "«sich erinnern an + Akk»: вопрос Да/Нет -> глагол (1) + du + dich."
+    },
+    {
+      "type": "choice",
+      "question": "Ich habe ___ sehr über dein schönes Geschenk gefreut!",
+      "translation": "Я очень обрадовался твоему красивому подарку!",
+      "options": ["mir", "mich", "sich", "ich"],
+      "answer": "mich",
+      "explanation": "«sich freuen über» (радоваться тому, что уже получил) -> Akkusativ: mich."
+    },
+    {
+      "type": "build",
+      "translation": "Господин Вебер, чувствуйте себя как дома!",
+      "words": ["Herr", "Weber,", "fühlen", "Sie", "sich", "wie", "zu", "Hause!"],
+      "answer": "Herr Weber, fühlen Sie sich wie zu Hause!",
+      "explanation": "Для вежливого «Sie» возвратное местоимение всегда «sich»."
+    }
+  ]
+}

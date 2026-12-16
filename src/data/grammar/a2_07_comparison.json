@@ -1,0 +1,202 @@
+{
+  "id": "a2_07_comparison",
+  "level": "A2",
+  "order": 7,
+  "title": "Степени сравнения (Komparativ и Superlativ)",
+  "shortDesc": "Быстрее, выше, сильнее: суффиксы -er и am ...-sten, сравнения с wie vs als и 5 главных исключений (gut → besser)",
+  "blocks": {
+    "intro": "Сравнивать вещи по-немецки почти так же просто, как по-английски (-er / -est)! Чтобы получить сравнительную степень («быстрее»), приклеиваем -er: schnell → schneller. Чтобы сказать «самый быстрый» в конце фразы — ставим конструкцию «am ...-sten»: am schnellsten. Главное, на чём чаще всего сыпятся на экзаменах A2/B1: при РАВНОМ сравнении («такой же, как») используется «so ... wie», а при НЕРАВНОМ («быстрее, чем») — строго «als»!",
+    "detector": {
+      "title": "Как безошибочно строить сравнения за 3 секунды",
+      "signals": [
+        {
+          "label": "Равенство (=): so ... wie (такой же ..., как)",
+          "items": ["Max ist so groß wie Paul.", "Mein Handy ist genauso teuer wie deins."]
+        },
+        {
+          "label": "Неравенство (≠): Komparativ (-er) + ALS (чем!)",
+          "items": ["Der Zug ist schneller als der Bus.", "Deutsch ist leichter als ich dachte."]
+        },
+        {
+          "label": "Превосходная степень (в конце фразы): am + ...-sten",
+          "items": ["am schnellsten", "am schönsten", "am ältesten (-esten после -t/-d/-s/-ß/-z!)", "am besten"]
+        },
+        {
+          "label": "5 золотых исключений (выучить наизусть!)",
+          "items": ["gut → besser → am besten", "viel → mehr → am meisten", "gern → lieber → am liebsten", "hoch → höher → am höchsten", "nah → näher → am nächsten"]
+        },
+        {
+          "label": "Односложные с a / o / u часто получают умлаут!",
+          "items": ["alt → älter → am ältesten", "groß → größer → am größten", "jung → jünger → am jüngsten", "kalt → kälter → am kältesten", "warm → wärmer → am wärmsten", "kurz → kürzer → am kürzesten"]
+        }
+      ]
+    },
+    "tables": [
+      {
+        "title": "Все правила образования Komparativ и Superlativ",
+        "headers": ["Тип прилагательного", "Базовая (Positiv)", "Komparativ (-er)", "Superlativ (am ...-sten)", "Перед сущ. (der/die/das)"],
+        "rows": [
+          ["Обычное", "schnell (быстрый)", "schneller", "am schnellsten", "der schnellste Zug"],
+          ["На -el / -er (буква e выпадает в Komp.)", "teuer / dunkel", "teurer / dunkler", "am teuersten / am dunkelsten", "das teuerste Auto"],
+          ["Односложное с a/o/u (умлаут!)", "alt / groß / jung", "älter / größer / jünger", "am ältesten / am größten / am jüngsten", "die älteste Stadt"],
+          ["На -t, -d, -s, -ß, -z (+e в Superlativ)", "kalt / interessant", "kälter / interessanter", "am kältesten / am interessantesten", "der kälteste Tag"],
+          ["Исключение: gut", "gut (хороший)", "besser", "am besten", "der beste Freund"],
+          ["Исключение: viel", "viel (много)", "mehr", "am meisten", "die meisten Leute"],
+          ["Исключение: gern", "gern (охотно)", "lieber", "am liebsten", "— (только наречие!)"],
+          ["Исключение: hoch", "hoch (высокий)", "höher (c исчезла!)", "am höchsten", "der höchste Berg"]
+        ]
+      }
+    ],
+    "breakdown": [
+      {
+        "de": "München ist teurer als Berlin, aber nicht so groß wie Berlin.",
+        "ru": "Мюнхен дороже, чем Берлин, но не такой большой, как Берлин.",
+        "steps": "У «teuer» при добавлении -er выпадает внутренняя «e» -> «teurer». После Komparativ ВСЕГДА идёт «als» (чем). А в «so groß wie» объекты сравниваются на равных -> «wie»!"
+      },
+      {
+        "de": "Ich trinke gern Kaffee, lieber Tee, aber am liebsten Orangensaft.",
+        "ru": "Я люблю пить кофе, ещё больше (охотнее) — чай, но больше всего — апельсиновый сок.",
+        "steps": "Классическая тройка вкусов в немецком: gern (охотно) → lieber (охотнее / лучше) → am liebsten (больше всего)."
+      },
+      {
+        "de": "Im Januar ist es in Deutschland am kältesten.",
+        "ru": "В январе в Германии холоднее всего.",
+        "steps": "«kalt» односложное -> умлаут «ä»; кончается на «-t» -> чтобы произнести -sten, вставляем буферную -e- -> «am kältesten»!"
+      },
+      {
+        "de": "Der Mount Everest ist der höchste Berg der Welt.",
+        "ru": "Эверест — самая высокая гора в мире.",
+        "steps": "Когда превосходная степень стоит ПЕРЕД существительным, используется определённый артикль + окончание прилагательного (вместо «am ...-sten»): der höchste Berg!"
+      }
+    ],
+    "traps": [
+      "ГЛАВНАЯ ОШИБКА: путать «als» и «wie»! После «-er» (больше, быстрее, лучше) ВСЕГДА «als» («größer als» — никогда не «größer wie» в литературном немецком!). После «so» — всегда «wie» («so groß wie»).",
+      "В слове «teuer» и «dunkel» в Komparativ выпадает «e»: «teurer» (не teuerer!), «dunkler» (не dunkeler!). А вот в Superlativ буква «e» возвращается: «am teuersten», «am dunkelsten»!",
+      "У слова «groß» в Superlativ НЕ вставляется -e- (иначе было бы громоздко): «am größten» (не größesten!). А у «hoch» в Komparativ пропадает буква «c»: «höher», а в Superlativ возвращается: «am höchsten»!",
+      "Не все короткие слова с a/o/u получают умлаут! Без умлаута остаются: voll → voller, klar → klarer, laut → lauter, bunt → bunter, schlank → schlanker, froh → froher."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "choice",
+      "question": "Mit dem Zug ist die Reise viel schneller ___ mit dem Bus.",
+      "translation": "На поезде поездка намного быстрее, чем на автобусе.",
+      "options": ["wie", "als", "so", "denn"],
+      "answer": "als",
+      "explanation": "После сравнительной степени (schneller) ВСЕГДА используется слово «als» (чем)!"
+    },
+    {
+      "type": "choice",
+      "question": "Mein kleiner Bruder ist schon fast so groß ___ ich.",
+      "translation": "Мой младший брат уже почти такого же роста, как я.",
+      "options": ["als", "wie", "ob", "dass"],
+      "answer": "wie",
+      "explanation": "При равном сравнении («so ... wie») всегда используется «wie»."
+    },
+    {
+      "type": "input",
+      "question": "Ich spreche Englisch gut, aber Deutsch spreche ich noch ___ (gut).",
+      "translation": "Я говорю по-английски хорошо, но по-немецки я говорю ещё лучше.",
+      "answer": "besser",
+      "explanation": "Исключение: gut → besser → am besten."
+    },
+    {
+      "type": "choice",
+      "question": "Im Sommer esse ich am ___ frisches Erdbeereis.",
+      "translation": "Летом я больше всего люблю есть свежее клубничное мороженое. (gern)",
+      "options": ["gernsten", "lieber", "liebsten", "besten"],
+      "answer": "liebsten",
+      "explanation": "Тройка исключений: gern → lieber → am liebsten."
+    },
+    {
+      "type": "input",
+      "question": "Wohnungen im Zentrum sind leider viel ___ (teuer) als am Stadtrand.",
+      "translation": "Квартиры в центре, к сожалению, намного дороже, чем на окраине.",
+      "answer": "teurer",
+      "explanation": "У «teuer» в Komparativ выпадает внутренняя буква «e» -> teurer (не teuerer!)."
+    },
+    {
+      "type": "choice",
+      "question": "Welcher Berg in Deutschland ist am ___? — Die Zugspitze!",
+      "translation": "Какая гора в Германии выше всех? — Цугшпитце! (hoch)",
+      "options": ["hochten", "höher", "höchsten", "hochsten"],
+      "answer": "höchsten",
+      "explanation": "Исключение «hoch»: hoch → höher → am höchsten."
+    },
+    {
+      "type": "build",
+      "translation": "Моя сестра на два года старше меня.",
+      "words": ["Meine", "Schwester", "ist", "zwei", "Jahre", "älter", "als", "ich."],
+      "answer": "Meine Schwester ist zwei Jahre älter als ich.",
+      "explanation": "«alt» получает умлаут ä -> älter; неравное сравнение требует «als»."
+    },
+    {
+      "type": "choice",
+      "question": "Das Wetter heute ist noch ___ als gestern!",
+      "translation": "Погода сегодня ещё холоднее, чем вчера! (kalt)",
+      "options": ["kalter", "kälter", "kältest", "am kältesten"],
+      "answer": "kälter",
+      "explanation": "Односложное «kalt» получает умлаут ä + суффикс -er -> kälter."
+    },
+    {
+      "type": "input",
+      "question": "Berlin ist viel ___ (groß) als meine Heimatstadt.",
+      "translation": "Берлин намного больше, чем мой родной город.",
+      "answer": "größer",
+      "explanation": "«groß» получает умлаут ö + -er -> größer (с буквой ß!)."
+    },
+    {
+      "type": "choice",
+      "question": "Welche Jahreszeit findest du am ___?",
+      "translation": "Какое время года ты находишь самым интересным? (interessant)",
+      "options": ["interessantsten", "interessantesten", "interessanter", "interessant"],
+      "answer": "interessantesten",
+      "explanation": "Слово кончается на «-t», поэтому в Superlativ добавляется буферная «-e-» -> am interessantesten!"
+    },
+    {
+      "type": "choice",
+      "question": "Er trinkt am ___ Kaffee von allen Kollegen im Büro.",
+      "translation": "Он пьёт больше всего кофе из всех коллег в офисе. (viel)",
+      "options": ["vielsten", "mehrsten", "meisten", "mehr"],
+      "answer": "meisten",
+      "explanation": "Исключение: viel → mehr → am meisten."
+    },
+    {
+      "type": "build",
+      "translation": "Вечером на улице темнее, чем утром.",
+      "words": ["Abends", "ist", "es", "draußen", "dunkler", "als", "morgens."],
+      "answer": "Abends ist es draußen dunkler als morgens.",
+      "explanation": "У «dunkel» в Komparativ выпадает внутренняя «e» -> dunkler + «als»."
+    },
+    {
+      "type": "input",
+      "question": "Heute Abend bleibe ich ___ (gern) zu Hause, als ins Kino zu gehen.",
+      "translation": "Сегодня вечером я охотнее (лучше) останусь дома, чем пойду в кино.",
+      "answer": "lieber",
+      "explanation": "Сравнительная степень от «gern» — исключение «lieber»."
+    },
+    {
+      "type": "choice",
+      "question": "Dieser Fernsehturm ist viel ___ als das Rathaus.",
+      "translation": "Эта телебашня намного выше, чем ратуша. (hoch)",
+      "options": ["hocher", "höcher", "höher", "höchst"],
+      "answer": "höher",
+      "explanation": "В Komparativ у «hoch» буква «c» исчезает и появляется умлаут ö -> höher!"
+    },
+    {
+      "type": "choice",
+      "question": "Das ist der ___ Film, den ich in diesem Jahr gesehen habe!",
+      "translation": "Это самый лучший фильм, который я видел в этом году! (gut)",
+      "options": ["gute", "bessere", "beste", "am besten"],
+      "answer": "beste",
+      "explanation": "Перед существительным с артиклем «der» используется форма без «am»: der beste Film!"
+    },
+    {
+      "type": "build",
+      "translation": "В августе здесь теплее всего.",
+      "words": ["Im", "August", "ist", "es", "hier", "am", "wärmsten."],
+      "answer": "Im August ist es hier am wärmsten.",
+      "explanation": "«warm» получает умлаут ä -> am wärmsten."
+    }
+  ]
+}

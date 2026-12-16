@@ -1,0 +1,204 @@
+{
+  "id": "a2_02_prepositions",
+  "level": "A2",
+  "order": 2,
+  "title": "Предлоги с Akkusativ и Dativ",
+  "shortDesc": "Чёткие списки 100%-ных предлогов, склейки (zum, zur, beim, vom) и разница между nach / zu / in",
+  "blocks": {
+    "intro": "В немецком предлоги — это главные «диктаторы» падежей. Если вы видите предлог из группы Akkusativ (FUDGO) или из группы Dativ, думать над падежом больше НЕ нужно — предлог сам диктует падеж на 100%, независимо от глагола! Кроме того, в A2 важно запомнить три главные ловушки направления («куда?»): с городами и странами без артикля работает «nach», с людьми и зданиями — «zu», а если заходим ВНУТРЬ или едем в страну с артиклем — «in».",
+    "detector": {
+      "title": "Две «железные» команды предлогов (учим раз и навсегда)",
+      "signals": [
+        {
+          "label": "Команда 100% AKKUSATIV (запоминалка F-U-D-G-O + bis)",
+          "items": ["für (для / за)", "um (вокруг / в 8 часов)", "durch (через / сквозь)", "gegen (против / около)", "ohne (без)", "bis (до)"]
+        },
+        {
+          "label": "Команда 100% DATIV (запоминалка: «из-при-с-после-с пор-от-к»)",
+          "items": ["aus (из)", "bei (у / при)", "mit (с)", "nach (после / в город)", "seit (с каких пор / уже)", "von (от / из)", "zu (к / в)", "gegenüber (напротив)", "außer (кроме)"]
+        },
+        {
+          "label": "Обязательные склейки в речи",
+          "items": ["zu + dem = zum", "zu + der = zur", "bei + dem = beim", "von + dem = vom", "für + das = fürs", "durch + das = durchs"]
+        },
+        {
+          "label": "Куда едем/идём? (nach vs zu vs in)",
+          "items": ["nach Berlin / nach Deutschland / nach Hause", "zum Arzt / zu Anna / zur Arbeit / zum Bahnhof", "ins Kino / in die Schule / in die Schweiz / in die Türkei"]
+        }
+      ]
+    },
+    "tables": [
+      {
+        "title": "Склейки и примеры по родам",
+        "headers": ["Род", "с AKK (für / durch / ohne)", "с DAT (mit / aus / von)", "с ZU (к / в)"],
+        "rows": [
+          ["der (м.р.)", "für den Freund", "mit dem Bus / vom Arzt", "zum Bahnhof (zu + dem)"],
+          ["die (ж.р.)", "für die Mutter", "aus der Türkei / von der Arbeit", "zur Schule (zu + der)"],
+          ["das (ср.р.)", "für das Kind (fürs Kind)", "mit dem Auto / beim Essen", "zum Büro (zu + dem)"],
+          ["die (мн.ч.)", "ohne die Kinder", "mit den Freunden (+n)", "zu den Eltern (+n)"]
+        ]
+      },
+      {
+        "title": "Откуда? vs Где? vs Куда? (страны, люди, дом)",
+        "headers": ["Куда / Где", "Куда? (Wohin?)", "Где? (Wo?)", "Откуда? (Woher?)"],
+        "rows": [
+          ["Город / страна (без артикля)", "nach Berlin / nach Polen", "in Berlin / in Polen", "aus Berlin / aus Polen"],
+          ["Страна с артиклем (die Schweiz)", "in die Schweiz (Akk)", "in der Schweiz (Dat)", "aus der Schweiz (Dat)"],
+          ["Человек / врач", "zu Anna / zum Arzt", "bei Anna / beim Arzt", "von Anna / vom Arzt"],
+          ["Дом (свой)", "nach Hause", "zu Hause", "von zu Hause"]
+        ]
+      }
+    ],
+    "breakdown": [
+      {
+        "de": "Nach der Arbeit gehe ich zum Arzt und dann zu meiner Freundin.",
+        "ru": "После работы я иду к врачу, а потом к моей подруге.",
+        "steps": "Все три предлога требуют Dativ! «nach» + die Arbeit -> nach der Arbeit; «zu + dem Arzt» склеивается в «zum Arzt»; «zu» + meine Freundin (ж.р.) -> zu meiner Freundin."
+      },
+      {
+        "de": "Ich komme aus der Türkei, aber ich wohne seit einem Jahr in Deutschland.",
+        "ru": "Я из Турции, но живу уже год в Германии.",
+        "steps": "«aus» (Dat) + die Türkei (страна с женским артиклем!) -> aus der Türkei. «seit» (Dat) + ein Jahr (ср.р.) -> seit einem Jahr."
+      },
+      {
+        "de": "Gegen 18 Uhr fahre ich durch den Tunnel nach Hause.",
+        "ru": "Около 18 часов я еду через тоннель домой.",
+        "steps": "«gegen» со временем = «около». «durch» — 100% Akkusativ -> der Tunnel (м.р.) меняется на «den Tunnel». «Домой» (куда?) — всегда устойчивое «nach Hause»."
+      },
+      {
+        "de": "Gegenüber dem Bahnhof gibt es eine gemütliche Bäckerei.",
+        "ru": "Напротив вокзала есть уютная пекарня.",
+        "steps": "«gegenüber» (напротив) требует Dativ: der Bahnhof -> dem Bahnhof. (Кстати, «gegenüber» может стоять и после слова: «dem Bahnhof gegenüber»)."
+      }
+    ],
+    "traps": [
+      "«Домой» и «дома» — вечная путаница! Куда (домой)? = «nach Hause». Где (дома)? = «zu Hause». Никогда не путайте их!",
+      "Страны с артиклем (die Schweiz, die Türkei, die Ukraine, die USA [мн.ч.], der Iran) НЕ употребляются с «nach»! Нельзя «nach Schweiz» — только «in die Schweiz» (куда) / «in der Schweiz» (где) / «aus der Schweiz» (откуда)!",
+      "«У врача / у друга» (где?) — это «bei» (beim Arzt, bei meiner Oma), а «к врачу / к другу» (куда?) — это «zu» (zum Arzt, zu meiner Oma)!",
+      "Предлог «seit» (уже сколько-то времени) используется с НАСТОЯЩИМ временем (Präsens), если действие всё ещё продолжается: «Ich lerne seit zwei Monaten Deutsch» (Я учу немецкий уже два месяца)."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "choice",
+      "question": "Ich gehe heute Nachmittag ___ Zahnarzt.",
+      "translation": "Сегодня после обеда я иду к стоматологу.",
+      "options": ["beim", "zum", "nach dem", "ins"],
+      "answer": "zum",
+      "explanation": "Направление к человеку/специалисту («куда?») всегда передаётся предлогом «zu» + Dativ: zu + dem = zum."
+    },
+    {
+      "type": "choice",
+      "question": "Meine Schwester war gestern zwei Stunden ___ Arzt.",
+      "translation": "Моя сестра была вчера два часа у врача.",
+      "options": ["zum", "beim", "vom", "mit dem"],
+      "answer": "beim",
+      "explanation": "Нахождение «у» кого-то («где?») — всегда «bei» + Dativ: bei + dem = beim."
+    },
+    {
+      "type": "input",
+      "question": "Wir fahren am Montag mit ___ (das) Auto in den Urlaub.",
+      "translation": "В понедельник мы едем в отпуск на машине.",
+      "answer": "dem",
+      "explanation": "Предлог «mit» всегда требует Dativ. Das Auto (ср.р.) в Dativ -> dem."
+    },
+    {
+      "type": "choice",
+      "question": "Im Sommer fliegen wir ___ Schweiz.",
+      "translation": "Летом мы летим в Швейцарию.",
+      "options": ["nach", "nach der", "in die", "in der"],
+      "answer": "in die",
+      "explanation": "«die Schweiz» — страна с артиклем! Для направления («куда?») используется «in» + Akkusativ -> in die Schweiz."
+    },
+    {
+      "type": "choice",
+      "question": "Ohne ___ Regenschirm solltest du heute nicht rausgehen.",
+      "translation": "Без зонта тебе сегодня не стоит выходить на улицу.",
+      "options": ["einem", "einen", "ein", "einer"],
+      "answer": "einen",
+      "explanation": "«ohne» входит в список 100% Akkusativ (FUDGO). Der Regenschirm (м.р.) -> einen."
+    },
+    {
+      "type": "input",
+      "question": "Er arbeitet schon seit ___ (ein) Woche in dieser Firma.",
+      "translation": "Он работает в этой фирме уже неделю.",
+      "answer": "einer",
+      "explanation": "Предлог «seit» — 100% Dativ. Die Woche (ж.р.) в Dativ -> einer."
+    },
+    {
+      "type": "build",
+      "translation": "После курса я еду сразу домой.",
+      "words": ["Nach", "dem", "Kurs", "fahre", "ich", "direkt", "nach", "Hause."],
+      "answer": "Nach dem Kurs fahre ich direkt nach Hause.",
+      "explanation": "«Nach» + Dativ (der Kurs -> dem Kurs); «домой» (куда?) -> «nach Hause»."
+    },
+    {
+      "type": "choice",
+      "question": "Am Sonntag bleiben wir bei diesem Regen lieber ___ Hause.",
+      "translation": "В воскресенье в такой дождь мы лучше останемся дома.",
+      "options": ["nach", "zu", "bei", "aus"],
+      "answer": "zu",
+      "explanation": "«Дома» (где? статика) — устойчивое выражение «zu Hause» (в отличие от «nach Hause» — «домой»)."
+    },
+    {
+      "type": "choice",
+      "question": "Das Paket kommt direkt ___ meiner Tante aus Hamburg.",
+      "translation": "Посылка пришла прямо от моей тёти из Гамбурга.",
+      "options": ["aus", "von", "zu", "bei"],
+      "answer": "von",
+      "explanation": "«От кого-то» (от человека) — всегда предлог «von» + Dativ (а из города/страны — «aus»)."
+    },
+    {
+      "type": "input",
+      "question": "Dieses Geschenk ist ___ (для) meinen kleinen Bruder.",
+      "translation": "Этот подарок для моего младшего брата.",
+      "answer": "für",
+      "explanation": "«Для» = «für» (с умлаутом ü, всегда требует Akkusativ -> meinen Bruder)."
+    },
+    {
+      "type": "choice",
+      "question": "Die Apotheke liegt direkt gegenüber ___ Supermarkt.",
+      "translation": "Аптека находится прямо напротив супермаркета.",
+      "options": ["den", "dem", "der", "des"],
+      "answer": "dem",
+      "explanation": "Предлог «gegenüber» всегда требует Dativ. Der Supermarkt (м.р.) -> dem."
+    },
+    {
+      "type": "build",
+      "translation": "Мы идём пешком через старый центр города.",
+      "words": ["Wir", "gehen", "zu", "Fuß", "durch", "die", "Altstadt."],
+      "answer": "Wir gehen zu Fuß durch die Altstadt.",
+      "explanation": "«durch» (через) — 100% Akkusativ; die Altstadt (ж.р.) в Akkusativ остаётся «die Altstadt»."
+    },
+    {
+      "type": "choice",
+      "question": "Ich muss noch schnell ___ Post gehen und einen Brief schicken.",
+      "translation": "Мне нужно ещё быстро сходить на почту и отправить письмо.",
+      "options": ["zum", "zur", "bei der", "nach der"],
+      "answer": "zur",
+      "explanation": "Die Post (женский род) + направление «zu» в Dativ: zu + der = zur Post."
+    },
+    {
+      "type": "input",
+      "question": "Unser Unterricht beginnt jeden Tag ___ (в, время) neun Uhr.",
+      "translation": "Наш урок начинается каждый день в девять часов.",
+      "answer": "um",
+      "explanation": "С точным временем на часах всегда используется предлог «um» (um 9 Uhr)."
+    },
+    {
+      "type": "choice",
+      "question": "Heute Abend spielt unsere Mannschaft ___ den Meister.",
+      "translation": "Сегодня вечером наша команда играет против чемпиона.",
+      "options": ["für", "ohne", "gegen", "mit"],
+      "answer": "gegen",
+      "explanation": "«Против» = «gegen» (100% Akkusativ -> den Meister)."
+    },
+    {
+      "type": "build",
+      "translation": "Кроме моего соседа никто ничего не слышал.",
+      "words": ["Außer", "meinem", "Nachbarn", "hat", "niemand", "etwas", "gehört."],
+      "answer": "Außer meinem Nachbarn hat niemand etwas gehört.",
+      "explanation": "Предлог «außer» (кроме) требует Dativ (meinem Nachbarn)."
+    }
+  ]
+}

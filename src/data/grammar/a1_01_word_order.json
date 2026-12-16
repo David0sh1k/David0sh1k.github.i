@@ -1,0 +1,214 @@
+{
+  "id": "a1_01_word_order",
+  "level": "A1",
+  "order": 1,
+  "title": "Порядок слов и глагол на 2-м месте",
+  "shortDesc": "Железный закон немецкого предложения: куда встаёт глагол в утверждении, инверсии и вопросе",
+  "blocks": {
+    "intro": "В русском языке слова можно тасовать почти как угодно («Я завтра иду в кино» / «Завтра я в кино иду»). В немецком повествовательном предложении работает один железный закон: спрягаемый глагол ВСЕГДА стоит строго на 2-м месте. Важно: это не второе слово, а второй смысловой блок! Если вы ставите на 1-е место время или место («Завтра...», «В Берлине...»), подлежащее вежливо уступает и переезжает на 3-е место — сразу за глагол. Это называется инверсией.",
+    "detector": {
+      "title": "Как проверить порядок слов за 3 секунды",
+      "signals": [
+        {
+          "label": "Прямой порядок (Кто → Глагол → Остальное)",
+          "items": ["Ich lerne Deutsch.", "Anna wohnt in Berlin.", "Mein Bruder arbeitet hier."]
+        },
+        {
+          "label": "Инверсия (Когда/Где → Глагол → Кто)",
+          "items": ["Heute lerne ich Deutsch.", "In Berlin wohnt Anna.", "Morgen fahren wir nach Hause."]
+        },
+        {
+          "label": "W-вопрос (W-слово → Глагол на 2-м → Кто)",
+          "items": ["Wo wohnst du?", "Wann beginnt der Kurs?", "Warum lernst du Deutsch?", "Wie heißt du?"]
+        },
+        {
+          "label": "Вопрос Да/Нет (Глагол на 1-м месте!)",
+          "items": ["Kommst du mit?", "Hast du Zeit?", "Sprichst du Deutsch?", "Wohnen Sie in Köln?"]
+        },
+        {
+          "label": "Нулевая позиция (не двигают глагол)",
+          "items": ["und", "aber", "oder", "denn", "sondern"]
+        }
+      ]
+    },
+    "tables": [
+      {
+        "title": "Карта позиций немецкого предложения",
+        "headers": ["Тип предложения", "Позиция 0", "Позиция 1", "Позиция 2 (ГЛАГОЛ)", "Позиция 3", "Хвост"],
+        "rows": [
+          ["Прямой порядок", "—", "Ich", "gehe", "heute", "ins Kino."],
+          ["Инверсия (время/место)", "—", "Heute", "gehe", "ich", "ins Kino."],
+          ["Большой блок в поз. 1", "—", "Am Montag um 8 Uhr", "beginnt", "der Kurs", "in Raum 4."],
+          ["W-вопрос", "—", "Wann", "gehst", "du", "ins Kino?"],
+          ["Да/Нет вопрос", "—", "—", "Gehst (поз. 1!)", "du", "heute ins Kino?"],
+          ["После союзов ADUSO", "aber", "ich", "habe", "leider", "keine Zeit."]
+        ]
+      }
+    ],
+    "breakdown": [
+      {
+        "de": "Am Montag fahre ich mit dem Zug nach München.",
+        "ru": "В понедельник я еду на поезде в Мюнхен.",
+        "steps": "«Am Montag» — один блок времени (позиция 1). Сразу за ним ОБЯЗАН встать глагол «fahre» (позиция 2). Только потом идёт подлежащее «ich» (позиция 3)."
+      },
+      {
+        "de": "Spielst du am Wochenende gern Fußball?",
+        "ru": "Ты любишь играть в футбол на выходных?",
+        "steps": "Вопросительного слова (wer, wo, wann...) нет -> это вопрос «да/нет» -> ставим глагол «Spielst» на самое 1-е место, сразу за ним подлежащее «du»."
+      },
+      {
+        "de": "Meine kleine Schwester lernt schon zwei Jahre Deutsch.",
+        "ru": "Моя младшая сестра учит немецкий уже два года.",
+        "steps": "«Meine kleine Schwester» состоит из трёх слов, но отвечает на один вопрос «кто?» — это целиком позиция 1. Глагол «lernt» стоит сразу после неё на позиции 2."
+      },
+      {
+        "de": "Ich bin müde, aber ich lerne noch zehn Minuten.",
+        "ru": "Я устал, но я поучусь ещё десять минут.",
+        "steps": "Союз «aber» из группы ADUSO (aber, denn, und, sondern, oder) занимает позицию 0. Значит дальше идёт обычный счёт: ich (1) -> lerne (2)."
+      }
+    ],
+    "traps": [
+      "Главная русская ошибка: «Heute ich gehe arbeiten». Нельзя ставить два блока перед глаголом! Правильно: «Heute gehe ich arbeiten».",
+      "Второй элемент — это не второе слово, а второй член предложения: «Der neue Lehrer (1) kommt (2) aus Österreich».",
+      "Союзы und, aber, oder, denn, sondern (запоминалка ADUSO) занимают позицию 0 — после них порядок слов НЕ меняется: «...denn ich habe Zeit».",
+      "Внутри предложения порядок обстоятельств идёт по правилу TeKaMoLo: Когда (Temporal) → Почему (Kausal) → Как (Modal) → Куда/Где (Lokal)."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "choice",
+      "question": "Morgen ___ wir nach Hamburg.",
+      "translation": "Завтра мы едем в Гамбург.",
+      "options": ["wir fahren", "fahren", "fährt", "fahren wir"],
+      "answer": "fahren",
+      "explanation": "Позиция 1 занята словом «Morgen», на 2-м месте стоит глагол «fahren», а подлежащее «wir» уже стоит на 3-м месте."
+    },
+    {
+      "type": "choice",
+      "question": "___ du heute Abend Zeit?",
+      "translation": "У тебя есть сегодня вечером время?",
+      "options": ["Du hast", "Hast", "Hat", "Haben"],
+      "answer": "Hast",
+      "explanation": "В вопросе без вопросительного слова (Да/Нет) спрягаемый глагол «Hast» ставится на 1-е место."
+    },
+    {
+      "type": "input",
+      "question": "Am Wochenende ___ (fahren) mein Vater nach Köln.",
+      "translation": "На выходных мой папа едет в Кёльн.",
+      "answer": "fährt",
+      "explanation": "После блока времени «Am Wochenende» на 2-м месте стоит глагол fahren в 3-м лице ед.ч. -> fährt (с умлаутом ä)."
+    },
+    {
+      "type": "build",
+      "translation": "Сегодня я учу немецкий язык.",
+      "words": ["Heute", "lerne", "ich", "Deutsch."],
+      "answer": "Heute lerne ich Deutsch.",
+      "explanation": "Инверсия: «Heute» (1) -> глагол «lerne» (2) -> подлежащее «ich» (3)."
+    },
+    {
+      "type": "choice",
+      "question": "Выберите грамматически правильное предложение:",
+      "translation": "В Берлине живёт моя сестра.",
+      "options": [
+        "In Berlin meine Schwester wohnt.",
+        "In Berlin wohnt meine Schwester.",
+        "Wohnt in Berlin meine Schwester.",
+        "Meine in Berlin Schwester wohnt."
+      ],
+      "answer": "In Berlin wohnt meine Schwester.",
+      "explanation": "«In Berlin» (поз. 1) -> глагол «wohnt» (поз. 2) -> подлежащее «meine Schwester» (поз. 3)."
+    },
+    {
+      "type": "input",
+      "question": "Wo ___ (wohnen) deine Eltern?",
+      "translation": "Где живут твои родители?",
+      "answer": "wohnen",
+      "explanation": "В W-вопросе на 1-м месте «Wo», на 2-м — глагол для «deine Eltern» (они = sie) -> wohnen."
+    },
+    {
+      "type": "build",
+      "translation": "Ты хорошо говоришь по-немецки?",
+      "words": ["Sprichst", "du", "gut", "Deutsch?"],
+      "answer": "Sprichst du gut Deutsch?",
+      "explanation": "Вопрос Да/Нет начинается сразу с глагола «Sprichst», затем идёт подлежащее «du»."
+    },
+    {
+      "type": "choice",
+      "question": "Ich habe wenig Zeit, aber ___ jeden Tag 20 Minuten.",
+      "translation": "У меня мало времени, но я учусь каждый день по 20 минут.",
+      "options": ["lerne ich", "ich lerne", "ich lernen", "lernen ich"],
+      "answer": "ich lerne",
+      "explanation": "Союз «aber» стоит на нулевой позиции (0), поэтому дальше идёт прямой порядок: ich (1) lerne (2)."
+    },
+    {
+      "type": "choice",
+      "question": "Wann ___ der Deutschkurs?",
+      "translation": "Когда начинается курс немецкого?",
+      "options": ["der Deutschkurs beginnt", "beginnt", "beginnen", "beginnst"],
+      "answer": "beginnt",
+      "explanation": "W-слово «Wann» занимает позицию 1 -> на позиции 2 стоит глагол «beginnt» (для er/der Deutschkurs)."
+    },
+    {
+      "type": "input",
+      "question": "Abends ___ (lesen) ich oft ein Buch.",
+      "translation": "По вечерам я часто читаю книгу.",
+      "answer": "lese",
+      "explanation": "После «Abends» (1) ставим глагол для «ich» на позицию 2 -> lese."
+    },
+    {
+      "type": "choice",
+      "question": "Выберите правильный вариант предложения:",
+      "translation": "Мой лучший друг работает в Мюнхене.",
+      "options": [
+        "Mein bester arbeitet Freund in München.",
+        "Mein arbeitet bester Freund in München.",
+        "Mein bester Freund arbeitet in München.",
+        "Arbeitet mein bester Freund in München."
+      ],
+      "answer": "Mein bester Freund arbeitet in München.",
+      "explanation": "«Mein bester Freund» — цельный блок подлежащего (позиция 1), его нельзя разрывать глаголом."
+    },
+    {
+      "type": "build",
+      "translation": "По субботам мы всегда завтракаем поздно.",
+      "words": ["Am", "Samstag", "frühstücken", "wir", "immer", "spät."],
+      "answer": "Am Samstag frühstücken wir immer spät.",
+      "explanation": "«Am Samstag» (поз. 1) -> глагол «frühstücken» (поз. 2) -> подлежащее «wir» (поз. 3)."
+    },
+    {
+      "type": "choice",
+      "question": "Ich bleibe heute zu Hause, denn ___.",
+      "translation": "Я остаюсь сегодня дома, потому что я болен.",
+      "options": ["ich krank bin", "bin ich krank", "ich bin krank", "krank ich bin"],
+      "answer": "ich bin krank",
+      "explanation": "Союз «denn» относится к группе ADUSO (нулевая позиция) — после него глагол остаётся на 2-м месте: ich (1) bin (2) krank."
+    },
+    {
+      "type": "input",
+      "question": "___ (Trinken) Sie gern Kaffee oder Tee?",
+      "translation": "Вы любите пить кофе или чай?",
+      "answer": "Trinken",
+      "explanation": "Вопрос без W-слова начинается с глагола (с заглавной буквы в начале предложения): Trinken Sie...?"
+    },
+    {
+      "type": "choice",
+      "question": "Выберите правильный порядок обстоятельств (TeKaMoLo):",
+      "translation": "Я еду сегодня на поезде в Берлин.",
+      "options": [
+        "Ich fahre nach Berlin heute mit dem Zug.",
+        "Ich fahre heute mit dem Zug nach Berlin.",
+        "Ich heute fahre mit dem Zug nach Berlin.",
+        "Heute ich fahre mit dem Zug nach Berlin."
+      ],
+      "answer": "Ich fahre heute mit dem Zug nach Berlin.",
+      "explanation": "По правилу TeKaMoLo: Когда (heute) -> Как (mit dem Zug) -> Куда (nach Berlin)."
+    },
+    {
+      "type": "build",
+      "translation": "Откуда родом твоя подруга?",
+      "words": ["Woher", "kommt", "deine", "Freundin?"],
+      "answer": "Woher kommt deine Freundin?",
+      "explanation": "W-вопрос: «Woher» (1) -> глагол «kommt» (2) -> подлежащее «deine Freundin» (3)."
+    }
+  ]
+}

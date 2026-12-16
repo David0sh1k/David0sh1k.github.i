@@ -1,0 +1,196 @@
+{
+  "id": "a1_09_imperativ",
+  "level": "A1",
+  "order": 9,
+  "title": "Повелительное наклонение (Imperativ)",
+  "shortDesc": "Как попросить, посоветовать или дать команду на «ты» (du), «вы» (ihr) и вежливое «Вы» (Sie)",
+  "blocks": {
+    "intro": "Imperativ — это просьбы, советы, рецепты и указания: «Сделай!», «Помогите!», «Подождите, пожалуйста!». В немецком есть 3 основные формы — по тому, к кому вы обращаетесь: к одному другу (du), к группе друзей (ihr) или уважительно на «Вы» (Sie). Вся прелесть в том, что 2 из 3 форм (ihr и Sie) вообще не нужно учить заново — они совпадают с обычным настоящим временем! А в форме «du» просто отрезаем «du» и окончание «-st».",
+    "detector": {
+      "title": "Как образовать все 3 формы Imperativ за 5 секунд",
+      "signals": [
+        {
+          "label": "На «ты» (du): берём форму du, убираем «du» и «-st»! (и убираем умлаут ä → a!)",
+          "items": ["du kommst → Komm!", "du machst → Mach!", "du fährst → Fahr! (без ä!)", "du sprichst → Sprich! (e→i остаётся!)", "du liest → Lies! (e→ie остаётся!)"]
+        },
+        {
+          "label": "На «вы» (ihr, несколько друзей): просто убираем слово «ihr»!",
+          "items": ["ihr kommt → Kommt!", "ihr macht → Macht!", "ihr lest → Lest!", "ihr fahrt → Fahrt!"]
+        },
+        {
+          "label": "На «Вы» (Sie, вежливо): меняем слова местами (глагол + Sie!)",
+          "items": ["Sie kommen → Kommen Sie bitte!", "Sie warten → Warten Sie kurz!", "Sie nehmen → Nehmen Sie Platz!"]
+        },
+        {
+          "label": "Главные исключения (нужно просто запомнить)",
+          "items": ["sein: Sei! / Seid! / Seien Sie!", "haben: Hab! / Habt! / Haben Sie!", "werden: Werde! / Werdet! / Werden Sie!"]
+        }
+      ]
+    },
+    "tables": [
+      {
+        "title": "Сводная таблица Imperativ (все типы глаголов)",
+        "headers": ["Глагол (тип)", "du (на «ты»)", "ihr (на «вы»)", "Sie (на «Вы» — с Sie!)"],
+        "rows": [
+          ["machen (обычный)", "Mach!", "Macht!", "Machen Sie!"],
+          ["arbeiten (основа на -t/-d)", "Arbeite! (+e)", "Arbeitet!", "Arbeiten Sie!"],
+          ["fahren (сильный a → ä)", "Fahr! (БЕЗ ä!)", "Fahrt!", "Fahren Sie!"],
+          ["sprechen (сильный e → i)", "Sprich! (e → i!)", "Sprecht!", "Sprechen Sie!"],
+          ["lesen (сильный e → ie)", "Lies! (e → ie!)", "Lest!", "Lesen Sie!"],
+          ["anrufen (отделяемый)", "Ruf mich an!", "Ruft mich an!", "Rufen Sie mich an!"],
+          ["sein (исключение!)", "Sei ruhig!", "Seid ruhig!", "Seien Sie ruhig!"]
+        ]
+      }
+    ],
+    "breakdown": [
+      {
+        "de": "Sprich bitte etwas langsamer, ich verstehe nicht alles!",
+        "ru": "Говори, пожалуйста, немного медленнее, я не всё понимаю!",
+        "steps": "Обращаемся на «ты» (du). Берём форму «du sprichst», отбрасываем «du» и «-st» -> «Sprich!». Смена гласной e → i сохраняется! Слово «bitte» делает просьбу вежливой."
+      },
+      {
+        "de": "Fahr vorsichtig, es regnet stark!",
+        "ru": "Езжай осторожно, идёт сильный дождь!",
+        "steps": "Ловушка! Хотя в настоящем времени «du fährst» пишется с умлаутом ä, в Imperativ умлаут ВСЕГДА исчезает -> «Fahr!» (не Fähr!)."
+      },
+      {
+        "de": "Rufen Sie mich bitte morgen früh an!",
+        "ru": "Позвоните мне, пожалуйста, завтра утром!",
+        "steps": "Вежливая форма на «Вы» (Sie): глагол на 1-м месте + обязательное «Sie» сразу после него + отделяемая приставка «an» в самом конце!"
+      },
+      {
+        "de": "Seid bitte pünktlich und nehmt eure Ausweise mit!",
+        "ru": "Пожалуйста, будьте пунктуальны и возьмите с собой документы!",
+        "steps": "Обращаемся к группе друзей (ihr): «sein» для ihr -> «Seid!»; «mitnehmen» для ihr -> «nehmt ... mit!» (без «ihr»)."
+      }
+    ],
+    "traps": [
+      "ГЛАВНАЯ ЛОВУШКА с сильными глаголами в форме «du»: замена e → i / ie ОСТАЁТСЯ (Sprich! Iss! Lies! Nimm! Hilf!), а умлаут a → ä ИСЧЕЗАЕТ (Fahr! Schlaf! Lauf! — НЕ Fähr и НЕ Schläf!).",
+      "У глаголов с основой на -t/-d (arbeiten, warten, öffnen, antworten) в форме «du» обязательно добавляется -e в конце: Warte bitte! Öffne das Fenster! Antworte mir!",
+      "В вежливой форме «Sie» местоимение «Sie» НИКОГДА нельзя выбрасывать (иначе получится просто инфинитив): «Kommen Sie bitte!» (а не «Kommen bitte!»). Исключение для «sein»: «Seien Sie!» (с буквой -e-!).",
+      "Чтобы просьба в немецком не звучала как грубый армейский приказ, почти всегда добавляйте «bitte» или «mal» («Schau mal!» — «Глянь-ка!»)."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "choice",
+      "question": "___ bitte das Fenster auf, es ist sehr stickig hier! (к другу на «ты»)",
+      "translation": "Открой, пожалуйста, окно, здесь очень душно!",
+      "options": ["Machst", "Mach", "Macht", "Machen"],
+      "answer": "Mach",
+      "explanation": "Обращение на «du»: убираем «-st» от «machst» -> Mach! (отделяемая приставка «auf» уже в конце)."
+    },
+    {
+      "type": "choice",
+      "question": "___ bitte nicht so schnell, die Straße ist nass! (к другу на «ты» — fahren)",
+      "translation": "Не едь, пожалуйста, так быстро, дорога мокрая!",
+      "options": ["Fähr", "Fährst", "Fahr", "Fahrt"],
+      "answer": "Fahr",
+      "explanation": "В Imperativ (du) умлаут ä у глаголов типа fahren / schlafen всегда исчезает -> Fahr!"
+    },
+    {
+      "type": "input",
+      "question": "___ (sprechen) bitte lauter, ich kann dich nicht hören! (du)",
+      "translation": "Говори, пожалуйста, громче, я тебя не слышу!",
+      "answer": "Sprich",
+      "explanation": "Смена корневой e → i в Imperativ (du) сохраняется: du sprichst -> Sprich!"
+    },
+    {
+      "type": "choice",
+      "question": "Frau Müller, ___ Sie bitte einen Moment hier!",
+      "translation": "Фрау Мюллер, подождите, пожалуйста, минутку здесь!",
+      "options": ["warte", "wartet", "warten", "wartest"],
+      "answer": "warten",
+      "explanation": "Вежливый Imperativ на «Sie» = инфинитив + Sie -> warten Sie!"
+    },
+    {
+      "type": "input",
+      "question": "___ (warten) bitte kurz auf mich, ich bin gleich fertig! (du)",
+      "translation": "Подожди меня, пожалуйста, минутку, я сейчас буду готов!",
+      "answer": "Warte",
+      "explanation": "Основа «wart-» оканчивается на -t, поэтому в форме «du» обязательно сохраняется окончание -e -> Warte!"
+    },
+    {
+      "type": "choice",
+      "question": "Max, ___ bitte nicht so nervös, alles wird gut! (sein — du)",
+      "translation": "Макс, не нервничай так (не будь таким нервным), всё будет хорошо!",
+      "options": ["Bist", "Seid", "Sei", "Sein"],
+      "answer": "Sei",
+      "explanation": "Исключение «sein» в форме Imperativ на «du» -> Sei!"
+    },
+    {
+      "type": "build",
+      "translation": "Помоги мне, пожалуйста, с этой тяжёлой сумкой! (du)",
+      "words": ["Hilf", "mir", "bitte", "mit", "dieser", "schweren", "Tasche!"],
+      "answer": "Hilf mir bitte mit dieser schweren Tasche!",
+      "explanation": "У глагола «helfen» (du hilfst) сохраняется e → i -> Hilf! (и глагол на 1-м месте)."
+    },
+    {
+      "type": "choice",
+      "question": "Kinder, ___ bitte den Text auf Seite 12! (lesen — ihr)",
+      "translation": "Дети, читайте, пожалуйста, текст на странице 12!",
+      "options": ["Lies", "Lest", "Lesen", "Liest"],
+      "answer": "Lest",
+      "explanation": "Обращение к группе «ihr» (дети): просто убираем «ihr» из «ihr lest» -> Lest!"
+    },
+    {
+      "type": "input",
+      "question": "___ (nehmen) bitte noch ein Stück Kuchen! (du)",
+      "translation": "Возьми, пожалуйста, ещё кусочек пирога!",
+      "answer": "Nimm",
+      "explanation": "Сильный глагол «nehmen» (du nimmst) -> убираем -st -> Nimm!"
+    },
+    {
+      "type": "choice",
+      "question": "Herr Weber, ___ Sie bitte so freundlich und unterschreiben Sie hier! (sein)",
+      "translation": "Господин Вебер, будьте так любезны и распишитесь здесь!",
+      "options": ["sind", "seid", "seien", "sei"],
+      "answer": "seien",
+      "explanation": "Особая вежливая форма «sein» в Imperativ (Sie) -> Seien Sie! (НЕ «Sind Sie!»)."
+    },
+    {
+      "type": "build",
+      "translation": "Пожалуйста, садитесь! (вежливо, Sie — Platz nehmen)",
+      "words": ["Nehmen", "Sie", "bitte", "Platz!"],
+      "answer": "Nehmen Sie bitte Platz!",
+      "explanation": "Вежливый Imperativ: глагол на 1-м месте + обязательное «Sie»."
+    },
+    {
+      "type": "input",
+      "question": "___ (lesen) diesen Text bitte noch einmal ganz genau! (du)",
+      "translation": "Прочитай этот текст, пожалуйста, ещё раз очень внимательно!",
+      "answer": "Lies",
+      "explanation": "У сильного глагола «lesen» (du liest) смена e → ie сохраняется -> Lies!"
+    },
+    {
+      "type": "choice",
+      "question": "Leute, ___ morgen früh bitte pünktlich am Bahnhof! (sein — ihr)",
+      "translation": "Ребята, будьте завтра утром, пожалуйста, вовремя на вокзале!",
+      "options": ["sei", "seid", "seien", "seit"],
+      "answer": "seid",
+      "explanation": "Для группы друзей (ihr) форма глагола «sein» в Imperativ -> Seid!"
+    },
+    {
+      "type": "build",
+      "translation": "Позвони мне сегодня вечером! (du — anrufen)",
+      "words": ["Ruf", "mich", "heute", "Abend", "an!"],
+      "answer": "Ruf mich heute Abend an!",
+      "explanation": "В Imperativ глагол стоит на 1-м месте, а отделяемая приставка «an» всё равно уходит в самый конец."
+    },
+    {
+      "type": "choice",
+      "question": "___ gut und träum was Schönes! (schlafen — du)",
+      "translation": "Спи хорошо и пусть тебе приснится что-то хорошее!",
+      "options": ["Schläf", "Schlaf", "Schläfst", "Schlaft"],
+      "answer": "Schlaf",
+      "explanation": "Умлаут ä в Imperativ (du) исчезает: du schläfst -> Schlaf!"
+    },
+    {
+      "type": "build",
+      "translation": "Откройте, пожалуйста, дверь! (вежливо, Sie — aufmachen)",
+      "words": ["Machen", "Sie", "bitte", "die", "Tür", "auf!"],
+      "answer": "Machen Sie bitte die Tür auf!",
+      "explanation": "Вежливая форма «Machen Sie» + отделяемая приставка «auf» в самом конце предложения."
+    }
+  ]
+}

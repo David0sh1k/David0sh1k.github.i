@@ -1,0 +1,578 @@
+[
+  {
+    "id": "speaking_planning_start",
+    "title": "Sprechen Teil 1: Начало диалога и предложения",
+    "examPart": "speaking",
+    "description": "Совместное планирование (поездка, праздник, визит к другу) — старт и выдвижение идей",
+    "phrases": [
+      {
+        "id": "sp1_1",
+        "de": "Hallo [Name], schön, dass wir uns treffen! Wir müssen ja [das Fest / den Ausflug] planen.",
+        "ru": "Привет, [Имя], здорово, что мы встретились! Нам ведь нужно спланировать [праздник / поездку].",
+        "note": "Естественное и дружелюбное начало диалога в Teil 1."
+      },
+      {
+        "id": "sp1_2",
+        "de": "Ich schlage vor, dass wir uns am Samstag um 15 Uhr treffen.",
+        "ru": "Я предлагаю, чтобы мы встретились в субботу в 15 часов.",
+        "note": "После «dass» глагол уходит строго в конец предложения."
+      },
+      {
+        "id": "sp1_3",
+        "de": "Wie wäre es, wenn wir zusammen etwas kochen?",
+        "ru": "Как насчёт того, чтобы нам вместе что-нибудь приготовить?",
+        "note": "Konjunktiv II («Wie wäre es...») — одна из самых ценимых экзаменаторами конструкций B1!"
+      },
+      {
+        "id": "sp1_4",
+        "de": "Wir könnten entweder mit dem Zug fahren oder ein Auto mieten.",
+        "ru": "Мы могли бы либо поехать на поезде, либо арендовать машину.",
+        "note": "Двойной союз «entweder ... oder» + Konjunktiv II сразу дают высокий балл за грамматику."
+      },
+      {
+        "id": "sp1_5",
+        "de": "Was hältst du davon, wenn wir [einen Kuchen backen]?",
+        "ru": "Что ты думаешь о том, чтобы мы [испекли пирог]?",
+        "note": "Отличный вопрос, чтобы вовлечь партнёра в диалог (интерактивность оценивается отдельно!)."
+      },
+      {
+        "id": "sp1_6",
+        "de": "Wann passt es dir am besten? Hast du am Wochenende Zeit?",
+        "ru": "Когда тебе подходит лучше всего? У тебя есть время на выходных?",
+        "note": "Глагол «passen» требует Dativ -> dir."
+      },
+      {
+        "id": "sp1_7",
+        "de": "Ich kann mich gern um [die Getränke / die Musik] kümmern.",
+        "ru": "Я могу с радостью взять на себя [напитки / музыку].",
+        "note": "«sich kümmern um + Akk» — идеальная фраза для распределения обязанностей."
+      }
+    ]
+  },
+  {
+    "id": "speaking_planning_react",
+    "title": "Sprechen Teil 1: Согласие, возражение и договорённость",
+    "examPart": "speaking",
+    "description": "Как живо реагировать на идеи партнёра, находить компромисс и красиво закрывать диалог",
+    "phrases": [
+      {
+        "id": "sp2_1",
+        "de": "Das ist eine großartige Idee! Da bin ich sofort dabei.",
+        "ru": "Это потрясающая идея! Я сразу за.",
+        "note": "Живая естественная реакция — звучит гораздо лучше сухого «Ja, gut»."
+      },
+      {
+        "id": "sp2_2",
+        "de": "Da stimme ich dir voll und ganz zu!",
+        "ru": "Здесь я с тобой полностью согласен!",
+        "note": "Отделяемый глагол «zustimmen» + Dativ (dir)."
+      },
+      {
+        "id": "sp2_3",
+        "de": "Im Prinzip finde ich die Idee gut, aber ich habe ein kleines Problem damit, weil ...",
+        "ru": "В принципе идея мне нравится, но у меня есть с ней небольшая проблема, потому что ...",
+        "note": "Вежливое несогласие в немецком стиле: сначала мягкий плюс, потом аргумент с «aber»."
+      },
+      {
+        "id": "sp2_4",
+        "de": "Leider kann ich am Freitag nicht, weil ich lange arbeiten muss. Geht es auch am Samstag?",
+        "ru": "К сожалению, в пятницу я не могу, потому что мне нужно долго работать. А в субботу подойдёт?",
+        "note": "Всегда предлагайте встречный вариант, если отказываете партнёру!"
+      },
+      {
+        "id": "sp2_5",
+        "de": "Lass uns einen Kompromiss finden: Du machst [A] und ich übernehme [B].",
+        "ru": "Давай найдём компромисс: ты сделаешь [А], а я возьму на себя [Б].",
+        "note": "Помогает быстро и логично завершить спорный пункт."
+      },
+      {
+        "id": "sp2_6",
+        "de": "Super, dann fasse ich noch einmal kurz zusammen: Wir treffen uns um ...",
+        "ru": "Супер, тогда я ещё раз коротко подведу итог: мы встречаемся в ...",
+        "note": "Краткое резюме всех договорённостей в конце Teil 1 гарантирует максимальный балл за структуру!"
+      },
+      {
+        "id": "sp2_7",
+        "de": "Abgemacht! Dann machen wir das so. Bis Samstag!",
+        "ru": "Договорились! Тогда так и сделаем. До субботы!",
+        "note": "Уверенная и естественная точка в конце диалога."
+      }
+    ]
+  },
+  {
+    "id": "presentation_intro",
+    "title": "Sprechen Teil 2: Вступление и структура презентации",
+    "examPart": "speaking",
+    "description": "Чёткий старт 3-минутного выступления (Слайд 1 — тема и план рассказа)",
+    "phrases": [
+      {
+        "id": "pr1_1",
+        "de": "Guten Tag! Heute möchte ich eine kurze Präsentation zum Thema «[Тема]» halten.",
+        "ru": "Добрый день! Сегодня я хотел бы провести короткую презентацию на тему «[Тема]».",
+        "note": "Глагол «eine Präsentation halten» (проводить презентацию) — правильная коллокация!"
+      },
+      {
+        "id": "pr1_2",
+        "de": "Ich habe dieses Thema gewählt, weil es heute im Alltag sehr aktuell ist.",
+        "ru": "Я выбрал эту тему, потому что она сегодня очень актуальна в повседневной жизни.",
+        "note": "Отличная подводка, объясняющая важность темы."
+      },
+      {
+        "id": "pr1_3",
+        "de": "Zuerst erzähle ich von meinen persönlichen Erfahrungen, dann spreche ich über die Situation in meinem Heimatland.",
+        "ru": "Сначала я расскажу о своём личном опыте, затем поговорю о ситуации в моей родной стране.",
+        "note": "Оглашение структуры сразу показывает уровень B1."
+      },
+      {
+        "id": "pr1_4",
+        "de": "Danach nenne ich einige Vor- und Nachteile und komme schließlich zu meiner eigenen Meinung.",
+        "ru": "После этого я назову несколько плюсов и минусов и в заключение перейду к своему собственному мнению.",
+        "note": "Закрывает вторую половину вступительного плана."
+      },
+      {
+        "id": "pr1_5",
+        "de": "Mein Vortrag besteht aus vier Teilen.",
+        "ru": "Моё выступление состоит из четырёх частей.",
+        "note": "Короткая и чёткая фраза для старта."
+      }
+    ]
+  },
+  {
+    "id": "presentation_experience",
+    "title": "Sprechen Teil 2: Личный опыт и родная страна",
+    "examPart": "speaking",
+    "description": "Обязательные слайды презентации B1 — рассказ о себе и сравнение со своей страной",
+    "phrases": [
+      {
+        "id": "pr2_1",
+        "de": "Was meine eigenen Erfahrungen betrifft, habe ich schon oft erlebt, dass ...",
+        "ru": "Что касается моего собственного опыта, я уже часто сталкивался с тем, что ...",
+        "note": "Красивый переход к личному блоку (после «Was ... betrifft» идёт глагол!)."
+      },
+      {
+        "id": "pr2_2",
+        "de": "Persönlich habe ich die Erfahrung gemacht, dass ...",
+        "ru": "Лично у меня был опыт, что ...",
+        "note": "Универсальная формула — подходит к любой теме презентации."
+      },
+      {
+        "id": "pr2_3",
+        "de": "In meinem Alltag spielt [das Thema] eine sehr große / eher kleine Rolle.",
+        "ru": "В моей повседневной жизни [эта тема] играет очень большую / скорее небольшую роль.",
+        "note": "Легко адаптируется под любую тему (спорт, смартфоны, транспорт, еда)."
+      },
+      {
+        "id": "pr2_4",
+        "de": "Nun komme ich zur Situation in meinem Heimatland.",
+        "ru": "Теперь я перехожу к ситуации в моей родной стране.",
+        "note": "Чёткий переход к следующему слайду презентации."
+      },
+      {
+        "id": "pr2_5",
+        "de": "Bei uns in [Страна] ist es üblich / ganz normal, dass ...",
+        "ru": "У нас в [Стране] принято / вполне нормально, что ...",
+        "note": "Звучит очень естественно; после «dass» глагол в конец."
+      },
+      {
+        "id": "pr2_6",
+        "de": "Im Vergleich zu Deutschland gibt es bei uns allerdings einen wichtigen Unterschied: ...",
+        "ru": "По сравнению с Германией у нас, правда, есть одно важное отличие: ...",
+        "note": "Сравнение с Германией особенно нравится экзаменаторам Goethe/telc!"
+      },
+      {
+        "id": "pr2_7",
+        "de": "In den letzten Jahren hat sich in meinem Heimatland viel verändert, denn ...",
+        "ru": "За последние годы в моей родной стране многое изменилось, так как ...",
+        "note": "После «denn» сохраняется прямой порядок слов (глагол на 2-м месте)."
+      }
+    ]
+  },
+  {
+    "id": "presentation_pros_cons",
+    "title": "Плюсы, минусы и аргументация (Sprechen + Schreiben)",
+    "examPart": "both",
+    "description": "Взвешенное сравнение преимуществ и недостатков в презентации и на форуме",
+    "phrases": [
+      {
+        "id": "pc_1",
+        "de": "Jetzt möchte ich auf die Vor- und Nachteile eingehen.",
+        "ru": "Теперь я хотел бы подробнее остановиться на плюсах и минусах.",
+        "note": "Глагол «eingehen auf + Akk» — сильная лексика уровня B1."
+      },
+      {
+        "id": "pc_2",
+        "de": "Ein großer Vorteil ist, dass man dadurch viel Zeit und Geld spart.",
+        "ru": "Большое преимущество в том, что благодаря этому экономится много времени и денег.",
+        "note": "Универсальный аргумент для тем про интернет, покупки, транспорт, учёбу."
+      },
+      {
+        "id": "pc_3",
+        "de": "Für [das Thema] spricht außerdem, dass ...",
+        "ru": "В пользу [этой темы] кроме того говорит то, что ...",
+        "note": "Конструкция «etwas spricht für / gegen ...» выглядит очень взросло и грамотно."
+      },
+      {
+        "id": "pc_4",
+        "de": "Auf der anderen Seite gibt es aber auch einige Nachteile.",
+        "ru": "С другой стороны, есть, однако, и некоторые недостатки.",
+        "note": "Классический мост к контраргументам."
+      },
+      {
+        "id": "pc_5",
+        "de": "Einerseits ist es sehr praktisch, andererseits darf man nicht vergessen, dass ...",
+        "ru": "С одной стороны, это очень практично, а с другой — нельзя забывать, что ...",
+        "note": "После «Einerseits» и «andererseits» сразу идёт глагол (инверсия)!"
+      },
+      {
+        "id": "pc_6",
+        "de": "Als größten Nachteil sehe ich, dass ...",
+        "ru": "Самым большим недостатком я считаю то, что ...",
+        "note": "«Als größten Nachteil» на 1-м месте -> сразу глагол «sehe ich»."
+      },
+      {
+        "id": "pc_7",
+        "de": "Ein gutes Beispiel dafür ist ...",
+        "ru": "Хорошим примером этого является ...",
+        "note": "Всегда подкрепляйте аргумент конкретным жизненным примером!"
+      }
+    ]
+  },
+  {
+    "id": "presentation_outro",
+    "title": "Sprechen Teil 2–3: Финал, благодарность и вопросы",
+    "examPart": "speaking",
+    "description": "Завершение своей презентации и обязательная обратная связь + вопросы партнёру (Teil 3)",
+    "phrases": [
+      {
+        "id": "pr3_1",
+        "de": "Zusammenfassend kann man sagen, dass die Vorteile klar überwiegen.",
+        "ru": "Подводя итог, можно сказать, что преимущества явно перевешивают.",
+        "note": "Сильное заключение презентации на уровне B1."
+      },
+      {
+        "id": "pr3_2",
+        "de": "Damit bin ich am Ende meiner Präsentation. Vielen Dank für Ihre Aufmerksamkeit!",
+        "ru": "На этом я заканчиваю свою презентацию. Большое спасибо за Ваше внимание!",
+        "note": "Обязательная красивая концовка презентации (с «aufmerksam» -> Aufmerksamkeit)."
+      },
+      {
+        "id": "pr3_3",
+        "de": "Wenn Sie noch Fragen haben, beantworte ich sie sehr gern!",
+        "ru": "Если у Вас ещё есть вопросы, я с радостью на них отвечу!",
+        "note": "Плавный мостик к 3-й части экзамена (вопросы от партнёра и экзаменатора)."
+      },
+      {
+        "id": "pr3_4",
+        "de": "Vielen Dank für deine interessante Präsentation! Besonders gut hat mir gefallen, dass ...",
+        "ru": "Большое спасибо за твою интересную презентацию! Особенно мне понравилось, что ...",
+        "note": "Обязательная обратная связь партнёру в Teil 3: сначала похвала, потом вопрос!"
+      },
+      {
+        "id": "pr3_5",
+        "de": "Ich habe noch eine kurze Frage dazu: Wie siehst du das persönlich?",
+        "ru": "У меня есть ещё короткий вопрос к этому: как ты лично на это смотришь?",
+        "note": "Универсальный уточняющий вопрос после презентации партнёра."
+      },
+      {
+        "id": "pr3_6",
+        "de": "Das ist eine wirklich gute Frage! Ich denke, dass ...",
+        "ru": "Это действительно хороший вопрос! Я думаю, что ...",
+        "note": "Отличная «выигрывающая 2 секунды на подумать» фраза при ответе на неожиданный вопрос!"
+      }
+    ]
+  },
+  {
+    "id": "opinion_general",
+    "title": "Выразить своё мнение и оценку",
+    "examPart": "both",
+    "description": "Разнообразные способы сказать «я думаю» без повторения одного и того же «Ich denke»",
+    "phrases": [
+      {
+        "id": "op_1",
+        "de": "Meiner Meinung nach ist [das Thema] sehr wichtig.",
+        "ru": "По моему мнению, [эта тема] очень важна.",
+        "note": "Сразу после «Meiner Meinung nach» идёт глагол (инверсия)!"
+      },
+      {
+        "id": "op_2",
+        "de": "Ich bin der Meinung / der Ansicht, dass ...",
+        "ru": "Я придерживаюсь мнения / точки зрения, что ...",
+        "note": "После «dass» глагол уходит строго в самый конец."
+      },
+      {
+        "id": "op_3",
+        "de": "Ich bin fest davon überzeugt, dass ...",
+        "ru": "Я твёрдо убеждён в том, что ...",
+        "note": "Сильная, уверенная формулировка позиции."
+      },
+      {
+        "id": "op_4",
+        "de": "Ich finde es absolut sinnvoll / problematisch, dass ...",
+        "ru": "Я считаю абсолютно разумным / проблематичным, что ...",
+        "note": "Позволяет сразу дать точную оценку явлению."
+      },
+      {
+        "id": "op_5",
+        "de": "Für mich persönlich ist es entscheidend, dass ...",
+        "ru": "Лично для меня решающее значение имеет то, что ...",
+        "note": "Хорошо звучит как в монологе, так и в посте на форуме."
+      },
+      {
+        "id": "op_6",
+        "de": "Ich stehe diesem Thema eher kritisch / positiv gegenüber.",
+        "ru": "Я отношусь к этой теме скорее критически / позитивно.",
+        "note": "Глагол «gegenüberstehen + Dat» — уровень уверенного B1."
+      },
+      {
+        "id": "op_7",
+        "de": "Das hängt meiner Ansicht nach stark von der jeweiligen Situation ab.",
+        "ru": "На мой взгляд, это сильно зависит от конкретной ситуации.",
+        "note": "Идеально, если вопрос неоднозначный и не хочется отвечать слишком категорично."
+      }
+    ]
+  },
+  {
+    "id": "connectors_speech",
+    "title": "Связки, переходы и усиление речи (B1 Boost)",
+    "examPart": "both",
+    "description": "Соединители, которые делают речь и текст связными, логичными и естественными",
+    "phrases": [
+      {
+        "id": "cn_1",
+        "de": "Erstens ..., zweitens ... und drittens ...",
+        "ru": "Во-первых ..., во-вторых ... и в-третьих ...",
+        "note": "Чёткое перечисление аргументов; сразу после каждого стоит глагол (инверсия!)."
+      },
+      {
+        "id": "cn_2",
+        "de": "Außerdem möchte ich noch betonen, dass ...",
+        "ru": "Кроме того, я хотел бы ещё подчеркнуть, что ...",
+        "note": "«Außerdem» занимает 1-ю позицию -> сразу глагол «möchte»."
+      },
+      {
+        "id": "cn_3",
+        "de": "Trotzdem darf man nicht übersehen, dass ...",
+        "ru": "Тем не менее нельзя упускать из виду, что ...",
+        "note": "Красивый переход к оговорке или противопоставлению."
+      },
+      {
+        "id": "cn_4",
+        "de": "Deshalb bin ich dafür / dagegen, ...",
+        "ru": "Поэтому я за / против того, чтобы ...",
+        "note": "Логический вывод из предыдущего аргумента."
+      },
+      {
+        "id": "cn_5",
+        "de": "Nicht nur [A], sondern auch [B] spielt hier eine wichtige Rolle.",
+        "ru": "Не только [А], но и [Б] играет здесь важную роль.",
+        "note": "Двойной союз уровня B1 — обязательная запятая перед «sondern»."
+      },
+      {
+        "id": "cn_6",
+        "de": "Je mehr man darüber nachdenkt, desto klarer wird es, dass ...",
+        "ru": "Чем больше об этом думаешь, тем яснее становится, что ...",
+        "note": "Конструкция «je ... desto» производит сильное впечатление на проверяющих!"
+      },
+      {
+        "id": "cn_7",
+        "de": "Kurz gesagt: [главная мысль одним предложением].",
+        "ru": "Короче говоря: [главная мысль].",
+        "note": "Отлично для подведения чёткой черты в конце абзаца или выступления."
+      }
+    ]
+  },
+  {
+    "id": "email_informal",
+    "title": "Schreiben Teil 1: Личное письмо (структура и рамка)",
+    "examPart": "writing",
+    "description": "Письмо другу (около 80 слов): приветствие, повод, рассказ о событии, приглашение и концовка",
+    "phrases": [
+      {
+        "id": "em1_1",
+        "de": "Liebe Anna, / Lieber Max, vielen Dank für deine nette E-Mail! Wie geht es dir?",
+        "ru": "Дорогая Анна / Дорогой Макс, большое спасибо за твоё милое письмо! Как у тебя дела?",
+        "note": "Помните правило: после запятой в обращении следующее слово пишется с МАЛЕНЬКОЙ буквы («vielen Dank...»)."
+      },
+      {
+        "id": "em1_2",
+        "de": "Es tut mir leid, dass ich mich so lange nicht gemeldet habe, aber ich hatte viel um die Ohren.",
+        "ru": "Мне жаль, что я так долго не выходил на связь, но у меня было очень много дел.",
+        "note": "Идиома «viel um die Ohren haben» (быть по уши в делах) звучит супер-естественно!"
+      },
+      {
+        "id": "em1_3",
+        "de": "Ich schreibe dir heute, weil ich dir unbedingt von [dem Konzert / meiner neuen Wohnung] erzählen möchte.",
+        "ru": "Я пишу тебе сегодня, потому что обязательно хочу рассказать тебе о [концерте / новой квартире].",
+        "note": "Чёткое обозначение цели письма в первом абзаце."
+      },
+      {
+        "id": "em1_4",
+        "de": "Stell dir vor: Letztes Wochenende war ich ...",
+        "ru": "Представь себе: на прошлых выходных я был ...",
+        "note": "Живая разговорная связка для перехода к описанию события."
+      },
+      {
+        "id": "em1_5",
+        "de": "Hast du Lust, nächste Woche zusammen einen Kaffee zu trinken?",
+        "ru": "У тебя есть желание на следующей неделе выпить вместе кофе?",
+        "note": "Отличный вариант для пункта «предложить встречу» в личном письме."
+      },
+      {
+        "id": "em1_6",
+        "de": "Sag mir bitte kurz Bescheid, ob dir Samstag um 16 Uhr passt.",
+        "ru": "Дай мне, пожалуйста, коротко знать, подходит ли тебе суббота в 16 часов.",
+        "note": "«Bescheid sagen» (сообщить / дать знать) — хит немецких писем."
+      },
+      {
+        "id": "em1_7",
+        "de": "Ich freue mich schon sehr auf deine Antwort! Liebe Grüße [Имя]",
+        "ru": "Я уже очень жду твоего ответа! С теплом / С наилучшими пожеланиями, [Имя]",
+        "note": "После «Liebe Grüße» запятая в современном немецком НЕ ставится (имя с новой строки)."
+      }
+    ]
+  },
+  {
+    "id": "email_advice_decline",
+    "title": "Schreiben Teil 1: Советы, благодарность и отказ другу",
+    "examPart": "writing",
+    "description": "Частые задания в личном письме B1: дать совет, объяснить причину, вежливо отказаться",
+    "phrases": [
+      {
+        "id": "em2_1",
+        "de": "An deiner Stelle würde ich zuerst ... und danach ...",
+        "ru": "На твоём месте я бы сначала ... а потом ...",
+        "note": "Лучшая формула для пункта «дать совет другу»."
+      },
+      {
+        "id": "em2_2",
+        "de": "Ich kann dir wirklich empfehlen, [einen Kurs zu besuchen / dorthin zu fahren].",
+        "ru": "Я могу тебе действительно порекомендовать [посетить курс / съездить туда].",
+        "note": "Инфинитивный оборот с «zu» показывает владение грамматикой B1."
+      },
+      {
+        "id": "em2_3",
+        "de": "Es wäre bestimmt am besten, wenn du vorher kurz anrufst.",
+        "ru": "Наверняка было бы лучше всего, если бы ты заранее коротко позвонил.",
+        "note": "Мягкий, ненавязчивый совет через Konjunktiv II."
+      },
+      {
+        "id": "em2_4",
+        "de": "Vielen lieben Dank für deine Einladung! Ich habe mich riesig darüber gefreut.",
+        "ru": "Огромное спасибо за твоё приглашение! Я безумно ему обрадовался.",
+        "note": "Обязательно поблагодарите перед тем, как отказывать!"
+      },
+      {
+        "id": "em2_5",
+        "de": "Leider muss ich dir diesmal absagen, weil ich genau an diesem Tag ...",
+        "ru": "К сожалению, в этот раз я вынужден тебе отказать, потому что именно в этот день я ...",
+        "note": "Вежливый отказ + чёткое объяснение причины с «weil»."
+      },
+      {
+        "id": "em2_6",
+        "de": "Lass uns das aber unbedingt bald nachholen! Wie sieht es bei dir nächstes Wochenende aus?",
+        "ru": "Но давай обязательно наверстаем это в ближайшее время! Как у тебя со следующими выходными?",
+        "note": "Глагол «nachholen» (наверстать) — естественный немецкий оборот после отказа."
+      }
+    ]
+  },
+  {
+    "id": "forum_post",
+    "title": "Schreiben Teil 2: Пост на форуме / в блоге (80 слов)",
+    "examPart": "writing",
+    "description": "Выражение мнения в интернет-дискуссии (Goethe B1 Schreiben Teil 2)",
+    "phrases": [
+      {
+        "id": "fm_1",
+        "de": "Ich habe gerade den interessanten Beitrag von [Имя] zum Thema «[Тема]» gelesen und möchte auch meine Meinung dazu schreiben.",
+        "ru": "Я только что прочитал интересный пост [Имя] на тему «[Тема]» и тоже хочу написать своё мнение по этому поводу.",
+        "note": "Идеальный первый абзац для Schreiben Teil 2 — сразу отсылка к исходному комментарию!"
+      },
+      {
+        "id": "fm_2",
+        "de": "Ich finde dieses Thema sehr spannend, weil es heute fast jeden betrifft.",
+        "ru": "Я считаю эту тему очень интересной, потому что сегодня она касается почти каждого.",
+        "note": "Глагол «betreffen + Akk» (касаться кого-то) отлично подходит для форума."
+      },
+      {
+        "id": "fm_3",
+        "de": "In manchen Punkten stimme ich [Имя] zu, aber ich sehe das insgesamt etwas anders.",
+        "ru": "В некоторых пунктах я согласен с [Имя], но в целом я смотрю на это немного иначе.",
+        "note": "Показывает умение вести цивилизованную дискуссию."
+      },
+      {
+        "id": "fm_4",
+        "de": "Aus eigener Erfahrung weiß ich, wie schwierig / hilfreich es ist, wenn ...",
+        "ru": "По собственному опыту я знаю, насколько трудно / полезно, когда ...",
+        "note": "Личный пример делает пост на форуме живым и убедительным."
+      },
+      {
+        "id": "fm_5",
+        "de": "Meiner Ansicht nach sollte man statt [A] lieber [B] machen.",
+        "ru": "На мой взгляд, вместо [А] стоило бы лучше делать [Б].",
+        "note": "Сочетание «sollte» + «statt» даёт отличную грамматическую плотность."
+      },
+      {
+        "id": "fm_6",
+        "de": "Mich würde interessieren, wie andere Leserinnen und Leser darüber denken!",
+        "ru": "Мне было бы интересно узнать, что об этом думают другие читатели!",
+        "note": "Сильная концовка именно для формата онлайн-форума."
+      }
+    ]
+  },
+  {
+    "id": "email_formal",
+    "title": "Schreiben Teil 3: Официальное и деловое письмо",
+    "examPart": "writing",
+    "description": "Письмо учителю, арендодателю, фирме или врачу (извинение, перенос встречи, запрос, жалоба)",
+    "phrases": [
+      {
+        "id": "ef_1",
+        "de": "Sehr geehrte Frau [Фамилия], / Sehr geehrter Herr [Фамилия],",
+        "ru": "Уважаемая госпожа [Фамилия], / Уважаемый господин [Фамилия],",
+        "note": "Всегда используйте «Sie» / «Ihnen» / «Ihr» с ЗАГЛАВНОЙ буквы! Если имя неизвестно: «Sehr geehrte Damen und Herren,»."
+      },
+      {
+        "id": "ef_2",
+        "de": "ich schreibe Ihnen, weil ich leider unseren Termin am [Дата] nicht wahrnehmen kann.",
+        "ru": "я пишу Вам, потому что, к сожалению, не смогу прийти на нашу встречу [Дата].",
+        "note": "«einen Termin wahrnehmen» (явиться на встречу) — высший пилотаж делового стиля! После запятой обращения «ich» с маленькой буквы."
+      },
+      {
+        "id": "ef_3",
+        "de": "Ich möchte mich vielmals dafür entschuldigen und um Ihr Verständnis bitten.",
+        "ru": "Я хотел бы искренне извиниться за это и попросить Вас о понимании.",
+        "note": "Классическая формула вежливого извинения в Teil 3 (извинение за пропуск / опоздание)."
+      },
+      {
+        "id": "ef_4",
+        "de": "Wäre es möglich, den Termin auf nächste Woche zu verschieben?",
+        "ru": "Было бы возможно перенести встречу на следующую неделю?",
+        "note": "Konjunktiv II + инфинитивный оборот с «zu»."
+      },
+      {
+        "id": "ef_5",
+        "de": "Könnten Sie mir bitte mitteilen, welche Unterlagen ich mitbringen soll?",
+        "ru": "Не могли бы Вы мне, пожалуйста, сообщить, какие документы мне следует принести с собой?",
+        "note": "Универсальный официальный запрос информации («mitteilen» = сообщить)."
+      },
+      {
+        "id": "ef_6",
+        "de": "Leider muss ich mich bei Ihnen beschweren, da [die Heizung seit Montag nicht funktioniert].",
+        "ru": "К сожалению, я вынужден обратиться к Вам с жалобой, так как [отопление не работает с понедельника].",
+        "note": "Для письма-жалобы арендодателю или в фирму; союз «da» = формальный синоним «weil»."
+      },
+      {
+        "id": "ef_7",
+        "de": "Ich bitte Sie, dieses Problem so schnell wie möglich zu beheben.",
+        "ru": "Я прошу Вас устранить эту проблему как можно быстрее.",
+        "note": "Вежливое, но чёткое требование решения проблемы."
+      },
+      {
+        "id": "ef_8",
+        "de": "Vielen Dank im Voraus für Ihre Mühe! Mit freundlichen Grüßen [Имя Фамилия]",
+        "ru": "Заранее большое спасибо за Ваши усилия! С уважением, [Имя Фамилия]",
+        "note": "В официальных письмах подписывайтесь ПОЛНЫМ именем и фамилией (без запятой после «Mit freundlichen Grüßen»)."
+      }
+    ]
+  }
+]

@@ -1,0 +1,208 @@
+{
+  "id": "a1_02_praesens",
+  "level": "A1",
+  "order": 2,
+  "title": "Настоящее время (Präsens), sein и haben",
+  "shortDesc": "Спряжение глаголов по правилу E-ST-T-EN-T-EN, сильные глаголы с заменой гласной и главная парочка sein/haben",
+  "blocks": {
+    "intro": "В немецком нет разницы между «я делаю сейчас» и «я делаю вообще» — для всего этого работает одно время Präsens (как и в русском!). Чтобы проспрягать обычный глагол, отрежьте окончание -en (machen → mach-) и приклейте личное окончание по простой считалочке: -e, -st, -t, -en, -t, -en. А два самых важных глагола языка — sein («быть») и haben («иметь») — нужно знать на уровне рефлекса: без «sein» в немецком нельзя сказать даже «Я дома» (нужно «Я ЕСТЬ дома» — Ich bin zu Hause).",
+    "detector": {
+      "title": "Как быстро выбрать правильное окончание глагола",
+      "signals": [
+        {
+          "label": "Окончания обычных глаголов (запоминалка: e - st - t - en - t - en)",
+          "items": ["ich mache", "du machst", "er/sie/es macht", "wir machen", "ihr macht", "sie/Sie machen"]
+        },
+        {
+          "label": "Вставка -e- после основы на -t / -d (чтобы не сломать язык)",
+          "items": ["du arbeitest", "er arbeitet", "ihr arbeitet", "du findest", "er antwortet"]
+        },
+        {
+          "label": "Сильные глаголы (меняют гласную ТОЛЬКО у du и er/sie/es!)",
+          "items": ["fahren → fährst / fährt", "schlafen → schläfst / schläft", "sprechen → sprichst / spricht", "lesen → liest / liest", "sehen → siehst / sieht"]
+        },
+        {
+          "label": "Основа на -s, -ß, -z (у du только -t, без лишней s)",
+          "items": ["heißen → du heißt", "tanzen → du tanzt", "sitzen → du sitzt", "reisen → du reist"]
+        }
+      ]
+    },
+    "tables": [
+      {
+        "title": "Спряжение обычного глагола, sein и haben",
+        "headers": ["Местоимение", "machen (делать)", "arbeiten (-t/-d)", "sein (быть)", "haben (иметь)"],
+        "rows": [
+          ["ich (я)", "mache", "arbeite", "bin", "habe"],
+          ["du (ты)", "machst", "arbeitest", "bist", "hast"],
+          ["er / sie / es (он/она/оно)", "macht", "arbeitet", "ist", "hat"],
+          ["wir (мы)", "machen", "arbeiten", "sind", "haben"],
+          ["ihr (вы, друзья)", "macht", "arbeitet", "seid", "habt"],
+          ["sie / Sie (они / Вы)", "machen", "arbeiten", "sind", "haben"]
+        ]
+      },
+      {
+        "title": "Главные сильные глаголы с изменением гласной (только du и er/sie/es)",
+        "headers": ["Инфинитив", "Перевод", "du", "er / sie / es", "wir / ihr"],
+        "rows": [
+          ["fahren (a → ä)", "ехать", "fährst", "fährt", "fahren / fahrt"],
+          ["schlafen (a → ä)", "спать", "schläfst", "schläft", "schlafen / schlaft"],
+          ["sprechen (e → i)", "говорить", "sprichst", "spricht", "sprechen / sprecht"],
+          ["essen (e → i)", "есть (кушать)", "isst", "isst", "essen / esst"],
+          ["nehmen (e → i)", "брать", "nimmst", "nimmt", "nehmen / nehmt"],
+          ["lesen (e → ie)", "читать", "liest", "liest", "lesen / lest"],
+          ["sehen (e → ie)", "видеть", "siehst", "sieht", "sehen / seht"]
+        ]
+      }
+    ],
+    "breakdown": [
+      {
+        "de": "Er ist Ingenieur und arbeitet in Stuttgart.",
+        "ru": "Он инженер и работает в Штутгарте.",
+        "steps": "В русском глагол «быть» пропущен, а в немецком обязателен: er -> ist. У «arbeiten» основа кончается на -t (arbeit-), поэтому для «er» вставляем буферную -e- -> arbeitet."
+      },
+      {
+        "de": "Sprichst du Englisch oder fährst du oft ins Ausland?",
+        "ru": "Ты говоришь по-английски или часто ездишь за границу?",
+        "steps": "Оба глагола сильные и стоят с «du»: sprechen меняет e → i (sprichst), а fahren получает умлаут a → ä (fährst)."
+      },
+      {
+        "de": "Ihr habt heute keine Schule und seid schon zu Hause.",
+        "ru": "У вас (ребят) сегодня нет уроков, и вы уже дома.",
+        "steps": "«ihr» — дружеское множественное «вы». Для него: haben -> habt, sein -> seid (не путать с «seit» — предлогом времени!)."
+      },
+      {
+        "de": "Wie heißt dein Bruder und was liest er gern?",
+        "ru": "Как зовут твоего брата и что он любит читать?",
+        "steps": "У «heißen» основа заканчивается на -ß, поэтому для er -> heißt. У «lesen» гласная e → ie и основа на -s -> liest (одинаково для du и er!)."
+      }
+    ],
+    "traps": [
+      "В немецком НЕЛЬЗЯ опускать глагол «sein»! Не «Ich Arzt», а «Ich bin Arzt»; не «Das gut», а «Das ist gut».",
+      "У сильных глаголов гласная меняется ТОЛЬКО в 2-м и 3-м лице ед. числа (du и er/sie/es). С «ihr» (вы) гласная НЕ меняется: ihr fahrt, ihr sprecht, ihr lest!",
+      "У глагола «haben» в формах du и er/sie/es исчезает буква «b»: du hast (не habst!), er hat (не habt!). А вот «ihr habt» сохраняет «b».",
+      "Не путайте три «sie»: sie (она) + глагол на -t (sie kommt); sie (они) + глагол на -en (sie kommen); Sie (Вы, всегда с большой буквы) + глагол на -en (Sie kommen)."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "choice",
+      "question": "Ich ___ 28 Jahre alt und komme aus Kiew.",
+      "translation": "Мне 28 лет, и я родом из Киева.",
+      "options": ["habe", "bin", "ist", "bist"],
+      "answer": "bin",
+      "explanation": "Возраст в немецком всегда выражается через глагол «sein» (не haben!): Ich bin 28 Jahre alt."
+    },
+    {
+      "type": "choice",
+      "question": "___ du heute Nachmittag Zeit?",
+      "translation": "У тебя есть сегодня после обеда время?",
+      "options": ["Habst", "Hat", "Hast", "Bist"],
+      "answer": "Hast",
+      "explanation": "У глагола «haben» в форме «du» выпадает буква b -> du hast."
+    },
+    {
+      "type": "input",
+      "question": "Mein Bruder ___ (arbeiten) in einer großen Firma.",
+      "translation": "Мой брат работает в большой фирме.",
+      "answer": "arbeitet",
+      "explanation": "Основа «arbeit-» оканчивается на -t -> для 3-го лица ед.ч. (er) добавляем буферную -e- и -t -> arbeitet."
+    },
+    {
+      "type": "choice",
+      "question": "Wie ___ du mit Vornamen?",
+      "translation": "Как тебя зовут (по имени)?",
+      "options": ["heißst", "heißt", "heißen", "heiße"],
+      "answer": "heißt",
+      "explanation": "Основа «heiß-» уже кончается на -ß, поэтому для «du» добавляется просто -t -> heißt."
+    },
+    {
+      "type": "input",
+      "question": "Wann ___ (fahren) der nächste Bus zum Flughafen?",
+      "translation": "Когда идёт следующий автобус в аэропорт?",
+      "answer": "fährt",
+      "explanation": "Сильный глагол «fahren» у er/sie/es (der Bus) получает умлаут a → ä -> fährt."
+    },
+    {
+      "type": "choice",
+      "question": "Anna und Tom, ___ ihr heute Abend zu Hause?",
+      "translation": "Анна и Том, вы сегодня вечером дома?",
+      "options": ["sind", "bist", "seid", "seit"],
+      "answer": "seid",
+      "explanation": "Для дружеского множественного «ihr» форма глагола sein -> seid (с буквой d на конце)."
+    },
+    {
+      "type": "input",
+      "question": "Was ___ (essen) du morgens zum Frühstück?",
+      "translation": "Что ты ешь утром на завтрак?",
+      "answer": "isst",
+      "explanation": "Сильный глагол «essen» меняет e → i и теряет лишнюю s -> du isst."
+    },
+    {
+      "type": "build",
+      "translation": "Моя мама очень хорошо говорит по-немецки.",
+      "words": ["Meine", "Mutter", "spricht", "sehr", "gut", "Deutsch."],
+      "answer": "Meine Mutter spricht sehr gut Deutsch.",
+      "explanation": "Глагол «sprechen» в 3-м лице ед.ч. (sie) меняет корневую e → i -> spricht."
+    },
+    {
+      "type": "choice",
+      "question": "Ihr ___ am Sonntag bestimmt lange, oder?",
+      "translation": "Вы в воскресенье наверняка долго спите, да?",
+      "options": ["schläft", "schlaft", "schlafen", "schläfst"],
+      "answer": "schlaft",
+      "explanation": "Ловушка! У сильных глаголов умлаут появляется ТОЛЬКО у du и er/sie/es. С «ihr» умлаута нет: ihr schlaft."
+    },
+    {
+      "type": "input",
+      "question": "Er ___ (lesen) jeden Abend eine Zeitung.",
+      "translation": "Он каждый вечер читает газету.",
+      "answer": "liest",
+      "explanation": "Сильный глагол «lesen» меняет e → ie -> er liest."
+    },
+    {
+      "type": "choice",
+      "question": "Entschuldigung, ___ Sie hier in der Nähe?",
+      "translation": "Извините, Вы живёте здесь поблизости?",
+      "options": ["wohnst", "wohnt", "wohnen", "wohne"],
+      "answer": "wohnen",
+      "explanation": "Вежливое «Sie» (с заглавной буквы) всегда требует форму как в инфинитиве (-en) -> wohnen."
+    },
+    {
+      "type": "build",
+      "translation": "У нас в субботу нет времени.",
+      "words": ["Wir", "haben", "am", "Samstag", "keine", "Zeit."],
+      "answer": "Wir haben am Samstag keine Zeit.",
+      "explanation": "Для «wir» форма глагола haben -> haben (на 2-м месте)."
+    },
+    {
+      "type": "choice",
+      "question": "Paul ___ immer einen großen Kaffee mit Milch.",
+      "translation": "Пауль всегда берёт большой кофе с молоком.",
+      "options": ["nehmt", "nimmt", "nimst", "nehme"],
+      "answer": "nimmt",
+      "explanation": "Глагол «nehmen» в 3-м лице ед.ч. меняет основу на nimm- -> er nimmt."
+    },
+    {
+      "type": "input",
+      "question": "Wie ___ (finden) du meine neue Wohnung?",
+      "translation": "Как тебе моя новая квартира?",
+      "answer": "findest",
+      "explanation": "Основа «find-» заканчивается на -d, поэтому перед -st вставляется -e- -> findest."
+    },
+    {
+      "type": "build",
+      "translation": "Вы (ребята) часто смотрите немецкие фильмы?",
+      "words": ["Seht", "ihr", "oft", "deutsche", "Filme?"],
+      "answer": "Seht ihr oft deutsche Filme?",
+      "explanation": "Вопрос Да/Нет начинается с глагола. У «ihr» корневая гласная в «sehen» НЕ меняется -> Seht ihr...?"
+    },
+    {
+      "type": "choice",
+      "question": "Meine Eltern ___ Lehrer und ___ zwei Hunde.",
+      "translation": "Мои родители — учителя, и у них две собаки.",
+      "options": ["ist / hat", "sind / haben", "seid / habt", "sind / hat"],
+      "answer": "sind / haben",
+      "explanation": "«Meine Eltern» — множественное число (= sie, они) -> sind и haben."
+    }
+  ]
+}

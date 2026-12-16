@@ -1,0 +1,209 @@
+{
+  "id": "a1_05_akkusativ",
+  "level": "A1",
+  "order": 5,
+  "title": "Akkusativ (Винительный падеж)",
+  "shortDesc": "Самый простой падеж немецкого: меняется ТОЛЬКО мужской род (der → den, ein → einen)!",
+  "blocks": {
+    "intro": "Если падежи в немецком вас пугали — выдохните! В Akkusativ (винительный падеж: «кого? что?») работает чудесное правило одного изменения: женский род (die), средний род (das) и множественное число (die) ВООБЩЕ НЕ МЕНЯЮТСЯ! Меняется ТОЛЬКО мужской род: везде появляется окончание -n (der → den, ein → einen, mein → meinen, kein → keinen). То есть 75% слов остаются точно такими же, как в словаре!",
+    "detector": {
+      "title": "Как узнать Akkusativ в предложении за 3 секунды",
+      "signals": [
+        {
+          "label": "Вопросы",
+          "items": ["Wen? (Кого?)", "Was? (Что?)", "Wohin? (Куда? — с предлогами движения)"]
+        },
+        {
+          "label": "Предлоги-маркеры (100% Akkusativ — запоминалка F-U-D-G-O)",
+          "items": ["für (для)", "um (вокруг / в время)", "durch (через)", "gegen (против)", "ohne (без)", "bis (до)"]
+        },
+        {
+          "label": "Самые частые глаголы с Akkusativ",
+          "items": ["haben", "brauchen", "kaufen", "suchen", "sehen", "essen", "trinken", "lesen", "nehmen", "kennen", "lieben", "fragen", "es gibt"]
+        }
+      ]
+    },
+    "tables": [
+      {
+        "title": "Изменение артиклей в Akkusativ (меняется ТОЛЬКО der!)",
+        "headers": ["Род", "Nominativ", "Akkusativ (опред.)", "Akkusativ (неопред.)", "Akkusativ (kein / mein)"],
+        "rows": [
+          ["der (м.р.)", "der", "den", "einen", "keinen / meinen"],
+          ["die (ж.р.)", "die", "die", "eine", "keine / meine"],
+          ["das (ср.р.)", "das", "das", "ein", "kein / mein"],
+          ["die (мн.ч.)", "die", "die", "—", "keine / meine"]
+        ]
+      },
+      {
+        "title": "Личные местоимения в Akkusativ",
+        "headers": ["Nominativ (Кто?)", "Akkusativ (Кого? Что?)", "Перевод"],
+        "rows": [
+          ["ich", "mich", "меня"],
+          ["du", "dich", "тебя"],
+          ["er", "ihn", "его"],
+          ["sie (она)", "sie", "её"],
+          ["es", "es", "его / оно"],
+          ["wir", "uns", "нас"],
+          ["ihr (вы)", "euch", "вас"],
+          ["sie / Sie", "sie / Sie", "их / Вас"]
+        ]
+      }
+    ],
+    "breakdown": [
+      {
+        "de": "Ich kaufe einen neuen Kühlschrank für die Küche.",
+        "ru": "Я покупаю новый холодильник для кухни.",
+        "steps": "Глагол «kaufen» требует Akkusativ -> «der Kühlschrank» (мужской род!) -> «ein» меняется на «einen»! А после предлога «für» (тоже 100% Akkusativ) стоит «die Küche» (женский род) -> не меняется: die Küche."
+      },
+      {
+        "de": "Gibt es hier in der Nähe einen Supermarkt?",
+        "ru": "Здесь поблизости есть супермаркет?",
+        "steps": "Конструкция «es gibt» («имеется / есть») ВСЕГДА требует Akkusativ! «der Supermarkt» (м.р.) -> einen Supermarkt."
+      },
+      {
+        "de": "Ohne meinen Schlüssel komme ich nicht in die Wohnung.",
+        "ru": "Без моего ключа я не попаду в квартиру.",
+        "steps": "Предлог «ohne» входит в пятёрку FUDGO (100% Akkusativ). «der Schlüssel» (м.р.) -> mein меняется на meinen."
+      },
+      {
+        "de": "Ich rufe dich heute Abend an und frage den Lehrer.",
+        "ru": "Я позвоню тебе сегодня вечером и спрошу учителя.",
+        "steps": "Оба глагола — русские ловушки! «anrufen» (звонить кому) и «fragen» (спрашивать кого) в немецком требуют Akkusativ: du → dich, der Lehrer → den Lehrer."
+      }
+    ],
+    "traps": [
+      "Конструкция «es gibt» (есть, имеется) ВСЕГДА требует Akkusativ, хотя по-русски звучит как именительный падеж: «Hier gibt es einen Park» (не «ein Park»!).",
+      "Глагол «anrufen» (звонить) в немецком требует Akkusativ, а не Dativ: «Ich rufe dich an» (не «dir»!), «Ich rufe meinen Chef an».",
+      "После глагола «sein» (быть) и «werden» (становиться) НИКОГДА не бывает Akkusativ — всегда только Nominativ: «Er ist ein guter Arzt» (не «einen»!).",
+      "Глагол «haben» всегда требует Akkusativ: «Ich habe einen Bruder» (не «ein Bruder»!)."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "choice",
+      "question": "Ich habe ___ Bruder und zwei Schwestern.",
+      "translation": "У меня есть брат и две сестры.",
+      "options": ["ein", "einen", "einem", "eine"],
+      "answer": "einen",
+      "explanation": "Глагол «haben» требует Akkusativ. Der Bruder (мужской род) -> einen."
+    },
+    {
+      "type": "choice",
+      "question": "Das Geschenk ist für ___ Vater.",
+      "translation": "Этот подарок для моего папы.",
+      "options": ["mein", "meine", "meinen", "meinem"],
+      "answer": "meinen",
+      "explanation": "Предлог «für» всегда требует Akkusativ. Der Vater (м.р.) -> meinen."
+    },
+    {
+      "type": "input",
+      "question": "Ich brauche ___ (ein) neuen Laptop für das Studium.",
+      "translation": "Мне нужен новый ноутбук для учёбы.",
+      "answer": "einen",
+      "explanation": "Глагол «brauchen» требует Akkusativ. Der Laptop (м.р.) -> einen."
+    },
+    {
+      "type": "choice",
+      "question": "In unserer Straße gibt es ___ großen Park.",
+      "translation": "На нашей улице есть большой парк.",
+      "options": ["ein", "einen", "einem", "der"],
+      "answer": "einen",
+      "explanation": "Конструкция «es gibt» всегда требует Akkusativ! Der Park (м.р.) -> einen."
+    },
+    {
+      "type": "input",
+      "question": "Ohne ___ (der) Schlüssel können wir die Tür nicht öffnen.",
+      "translation": "Без ключа мы не сможем открыть дверь.",
+      "answer": "den",
+      "explanation": "Предлог «ohne» — 100% Akkusativ. Der Schlüssel (м.р.) -> den."
+    },
+    {
+      "type": "choice",
+      "question": "Sie sucht ___ Wohnung im Zentrum.",
+      "translation": "Она ищет квартиру в центре.",
+      "options": ["einen", "eine", "ein", "einer"],
+      "answer": "eine",
+      "explanation": "Die Wohnung — женский род, а женский род в Akkusativ НЕ меняется -> eine."
+    },
+    {
+      "type": "build",
+      "translation": "Я покупаю свежее яблоко и бутылку воды.",
+      "words": ["Ich", "kaufe", "einen", "Apfel", "und", "eine", "Flasche", "Wasser."],
+      "answer": "Ich kaufe einen Apfel und eine Flasche Wasser.",
+      "explanation": "Der Apfel (м.р.) в Akkusativ -> einen Apfel; die Flasche (ж.р.) остаётся eine Flasche."
+    },
+    {
+      "type": "choice",
+      "question": "Ich liebe ___ sehr!",
+      "translation": "Я тебя очень люблю!",
+      "options": ["du", "dir", "dich", "dein"],
+      "answer": "dich",
+      "explanation": "Глагол «lieben» требует Akkusativ (кого?): du -> dich."
+    },
+    {
+      "type": "choice",
+      "question": "Ловушка! Выберите правильный вариант:",
+      "translation": "Он очень хороший учитель.",
+      "options": [
+        "Er ist einen sehr guten Lehrer.",
+        "Er ist ein sehr guter Lehrer.",
+        "Er ist den sehr guten Lehrer.",
+        "Er ist einem sehr guten Lehrer."
+      ],
+      "answer": "Er ist ein sehr guter Lehrer.",
+      "explanation": "После глагола «sein» всегда стоит Nominativ (именительный падеж), а не Akkusativ!"
+    },
+    {
+      "type": "input",
+      "question": "Ich rufe ___ (er) heute Abend nach der Arbeit an.",
+      "translation": "Я позвоню ему сегодня вечером после работы.",
+      "answer": "ihn",
+      "explanation": "Глагол «anrufen» требует Akkusativ (а не Dativ!). Местоимение «er» в Akkusativ -> ihn."
+    },
+    {
+      "type": "choice",
+      "question": "Wir gehen am Sonntag durch ___ Stadtpark spazieren.",
+      "translation": "В воскресенье мы гуляем через городской парк.",
+      "options": ["der", "dem", "den", "das"],
+      "answer": "den",
+      "explanation": "Предлог «durch» (из списка FUDGO) всегда требует Akkusativ. Der Stadtpark (м.р.) -> den."
+    },
+    {
+      "type": "build",
+      "translation": "У тебя есть сегодня время на прогулку?",
+      "words": ["Hast", "du", "heute", "Zeit", "für", "einen", "Spaziergang?"],
+      "answer": "Hast du heute Zeit für einen Spaziergang?",
+      "explanation": "Предлог «für» требует Akkusativ: der Spaziergang (м.р.) -> einen Spaziergang."
+    },
+    {
+      "type": "choice",
+      "question": "Kennst du ___ neuen Film mit diesem Schauspieler?",
+      "translation": "Ты знаешь новый фильм с этим актёром?",
+      "options": ["der", "den", "das", "die"],
+      "answer": "den",
+      "explanation": "Глагол «kennen» требует Akkusativ. Der Film (м.р.) -> den."
+    },
+    {
+      "type": "input",
+      "question": "Sie liest gerade ___ (ein) interessantes Buch.",
+      "translation": "Она как раз читает интересную книгу.",
+      "answer": "ein",
+      "explanation": "Das Buch — средний род, а средний род в Akkusativ НЕ меняется -> ein."
+    },
+    {
+      "type": "choice",
+      "question": "Warum fragst du ___ Chef nicht direkt?",
+      "translation": "Почему ты не спросишь шефа напрямую?",
+      "options": ["dem", "der", "den", "das"],
+      "answer": "den",
+      "explanation": "Глагол «fragen» требует Akkusativ. Der Chef (м.р.) -> den."
+    },
+    {
+      "type": "build",
+      "translation": "Без моего словаря я не понимаю этот текст.",
+      "words": ["Ohne", "mein", "Wörterbuch", "verstehe", "ich", "diesen", "Text", "nicht."],
+      "answer": "Ohne mein Wörterbuch verstehe ich diesen Text nicht.",
+      "explanation": "Das Wörterbuch (ср.р.) -> «mein» не меняется; der Text (м.р.) в Akkusativ -> «diesen Text»."
+    }
+  ]
+}

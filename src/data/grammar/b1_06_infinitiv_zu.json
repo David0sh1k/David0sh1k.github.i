@@ -1,0 +1,203 @@
+{
+  "id": "b1_06_infinitiv_zu",
+  "level": "B1",
+  "order": 6,
+  "title": "Инфинитивные обороты (zu, um...zu, ohne...zu, statt...zu)",
+  "shortDesc": "Когда перед вторым глаголом нужна частица «zu», куда она прячется в отделяемых глаголах и «чтобы» (um...zu vs damit)",
+  "blocks": {
+    "intro": "В русском мы легко склеиваем два глагола напрямую: «Я забыл купить хлеб», «У меня нет времени читать». В немецком для такой склейки нужен специальный «клей» — частица «zu» прямо перед инфинитивом в самом конце предложения: «Ich habe vergessen, Brot ZU kaufen». А если добавить к «zu» три волшебных слова, получаются три важнейших оборота уровня B1: «um ... zu» (чтобы), «ohne ... zu» (не сделав / без того чтобы) и «(an)statt ... zu» (вместо того чтобы)!",
+    "detector": {
+      "title": "Когда ставим «zu», а когда «zu» СТРОГО ЗАПРЕЩЕНО!",
+      "signals": [
+        {
+          "label": "ВСЕГДА с «zu»: глаголы желания/планов/действий + прилагательные с «es ist...» + существительные (Zeit, Lust, Angst)",
+          "items": ["versuchen, ... zu + Inf.", "vergessen, ... zu + Inf.", "anfangen, ... zu + Inf.", "hoffen, ... zu + Inf.", "Es ist wichtig, ... zu + Inf.", "Ich habe keine Zeit / Lust, ... zu + Inf."]
+        },
+        {
+          "label": "ЗАПРЕЩЕНО ставить «zu»! (работают без «zu»)",
+          "items": ["Модальные глаголы: Ich kann schwimmen.", "Будущее (werden): Ich werde kommen.", "Движение (gehen, fahren, kommen): Ich gehe einkaufen.", "Восприятие и «lassen»: Ich höre ihn singen. / Ich lasse mein Auto reparieren."]
+        },
+        {
+          "label": "3 золотых оборота B1 (ВСЕГДА с запятой!)",
+          "items": ["um ... zu (чтобы — цель)", "ohne ... zu (не делая / без того чтобы)", "statt / anstatt ... zu (вместо того чтобы)"]
+        },
+        {
+          "label": "Где стоит «zu» у ОТДЕЛЯЕМОГО глагола? ВНУТРИ СЛИТНО!",
+          "items": ["aufstehen → aufzustehen", "einkaufen → einzukaufen", "anrufen → anzurufen", "fernsehen → fernzusehen"]
+        }
+      ]
+    },
+    "tables": [
+      {
+        "title": "Три инфинитивных оборота B1 (одно подлежащее!) vs придаточное (два разных подлежащих!)",
+        "headers": ["Смысл", "ОДНО подлежащее (Инфинитив + zu)", "РАЗНЫЕ подлежащие (Придаточное!)"],
+        "rows": [
+          ["Цель («чтобы»)", "Ich lerne Deutsch, um in Berlin zu arbeiten.", "Ich spreche langsam, damit du mich verstehst."],
+          ["«Не делая / без...»", "Er ging weg, ohne ein Wort zu sagen.", "Er ging weg, ohne dass ich es bemerkte."],
+          ["«Вместо того чтобы»", "Statt fernzusehen, lese ich ein Buch.", "Er kocht, statt dass sie kocht (редко)."]
+        ]
+      }
+    ],
+    "breakdown": [
+      {
+        "de": "Ich habe leider vergessen, die Fenster vor dem Regen zuzumachen.",
+        "ru": "Я, к сожалению, забыл закрыть окна перед дождём.",
+        "steps": "После «vergessen» требуется «zu». Глагол «zumachen» имеет отделяемую приставку «zu-», поэтому частица «zu» встаёт МЕЖДУ приставкой и корнем слитно: zu-zu-machen!"
+      },
+      {
+        "de": "Ich lerne jeden Tag Vokabeln, um die B1-Prüfung gut zu bestehen.",
+        "ru": "Я учу слова каждый день, чтобы хорошо сдать экзамен B1.",
+        "steps": "В обеих частях действует один и тот же человек («ich» учит и «ich» сдаст) -> идеально подходит короткий оборот «um ... zu bestehen»! (У «bestehen» приставка «be-» неотделяемая, значит «zu» стоит отдельно ПЕРЕД ним)."
+      },
+      {
+        "de": "Der Lehrer erklärt die Regel noch einmal, damit alle Studenten sie verstehen.",
+        "ru": "Учитель объясняет правило ещё раз, чтобы все студенты его поняли.",
+        "steps": "Ловушка B1! Здесь ДВА разных субъекта: объясняет «учитель», а понимают «студенты»! Значит «um ... zu» ЗАПРЕЩЕНО — ставим союз «damit» + глагол в конец!"
+      },
+      {
+        "de": "Sie ist aus dem Haus gegangen, ohne sich zu verabschieden.",
+        "ru": "Она вышла из дома, не попрощавшись.",
+        "steps": "Русское деепричастие «не сделав чего-то» идеально переводится через «ohne ... zu»! Возвратное «sich» стоит перед «zu + инфинитив»."
+      }
+    ],
+    "traps": [
+      "ГЛАВНАЯ ЛОВУШКА B1: «um ... zu» можно использовать ТОЛЬКО если в обеих частях ОДНО И ТО ЖЕ подлежащее! Как только субъекты разные («Я даю тебе ключ, чтобы ТЫ открыл дверь») — обязательно «damit»: «Ich gebe dir den Schlüssel, damit du die Tür öffnest»!",
+      "После «ohne ... zu» НИКОГДА не ставьте второе «nicht»! Слово «ohne» уже содержит отрицание: «ohne zu fragen» = «не спрашивая» (НЕ «ohne nicht zu fragen»!).",
+      "С отделяемой приставкой «zu» вклеивается ВНУТРЬ ОДНИМ СЛОВОМ (einzukaufen, aufzuräumen, mitzukommen), а с неотделяемой (be-, ver-, er-...) стоит ОТДЕЛЬНО перед глаголом (zu verstehen, zu besuchen)!",
+      "В инфинитивном обороте НЕТ подлежащего! Нельзя говорить «um ich zu finden» — правильно просто «um eine Arbeit zu finden»."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "choice",
+      "question": "Ich habe heute keine Lust, das ganze Haus ___.",
+      "translation": "У меня сегодня нет желания убирать весь дом. (aufräumen — отделяемый!)",
+      "options": ["zu aufräumen", "aufräumen", "aufzuräumen", "aufgeräumt"],
+      "answer": "aufzuräumen",
+      "explanation": "После «keine Lust haben» нужна частица «zu». «aufräumen» — отделяемый глагол -> «zu» встаёт внутрь слитно: aufzuräumen!"
+    },
+    {
+      "type": "choice",
+      "question": "Ich spare Geld, ___ im Sommer nach Japan ___ fliegen.",
+      "translation": "Я коплю деньги, чтобы летом полететь в Японию.",
+      "options": ["damit ... zu", "um ... zu", "ohne ... zu", "statt ... zu"],
+      "answer": "um ... zu",
+      "explanation": "Цель («чтобы») + одно и то же подлежащее («ich») -> оборот «um ... zu»."
+    },
+    {
+      "type": "input",
+      "question": "Ich spreche sehr deutlich, ___ (чтобы) mein Großvater mich gut versteht.",
+      "translation": "Я говорю очень чётко, чтобы мой дедушка меня хорошо понимал.",
+      "answer": "damit",
+      "explanation": "Разные подлежащие («ich» говорю, «mein Großvater» понимает) -> вместо «um...zu» обязательно ставим союз «damit»!"
+    },
+    {
+      "type": "choice",
+      "question": "Er hat die Wohnung verlassen, ___ das Licht auszumachen.",
+      "translation": "Он ушёл из квартиры, не выключив свет.",
+      "options": ["um", "statt", "ohne", "damit"],
+      "answer": "ohne",
+      "explanation": "«Не сделав чего-то» = «ohne ... zu» (без лишнего «nicht»!)."
+    },
+    {
+      "type": "build",
+      "translation": "Вместо того чтобы смотреть телевизор, я лучше пойду гулять.",
+      "words": ["Statt", "fernzusehen,", "gehe", "ich", "lieber", "spazieren."],
+      "answer": "Statt fernzusehen, gehe ich lieber spazieren.",
+      "explanation": "«fernsehen» — отделяемый глагол -> «fernzusehen»; после «gehen» (глагол движения) перед «spazieren» частица «zu» НЕ ставится!"
+    },
+    {
+      "type": "choice",
+      "question": "Ловушка! В каком предложении частица «zu» ЛИШНЯЯ (грамматическая ошибка)?",
+      "translation": "Найдите предложение с ошибкой",
+      "options": [
+        "Ich versuche, jeden Tag zwanzig neue Wörter zu lernen.",
+        "Es ist sehr wichtig, regelmäßig Sport zu treiben.",
+        "Ich muss morgen früh zum Bahnhof zu fahren.",
+        "Sie hat vor, im Herbst in Wien zu studieren."
+      ],
+      "answer": "Ich muss morgen früh zum Bahnhof zu fahren.",
+      "explanation": "После модальных глаголов («muss») частица «zu» СТРОГО ЗАПРЕЩЕНА! Правильно: «...zum Bahnhof fahren»."
+    },
+    {
+      "type": "input",
+      "question": "Vergiss bitte nicht, morgen früh deine Mutter ___ (anrufen — с zu)!",
+      "translation": "Не забудь, пожалуйста, завтра утром позвонить своей маме!",
+      "answer": "anzurufen",
+      "explanation": "«anrufen» имеет отделяемую приставку «an-» -> «zu» вставляется внутрь слитно: anzurufen."
+    },
+    {
+      "type": "choice",
+      "question": "Es ist mir sehr wichtig, diese komplizierte Regel wirklich ___.",
+      "translation": "Мне очень важно действительно понять это сложное правило. (verstehen)",
+      "options": ["verzustellen", "verzu stehen", "zu verstehen", "verstehen"],
+      "answer": "zu verstehen",
+      "explanation": "Приставка «ver-» неотделяемая -> «zu» пишется отдельно ПЕРЕД глаголом: zu verstehen."
+    },
+    {
+      "type": "choice",
+      "question": "Ich gehe jetzt schnell in den Supermarkt ___.",
+      "translation": "Я сейчас быстро схожу в супермаркет за покупками. (einkaufen)",
+      "options": ["einzukaufen", "zu einkaufen", "einkaufen", "eingekauft"],
+      "answer": "einkaufen",
+      "explanation": "После глагола движения «gehen» второй глагол стоит БЕЗ частицы «zu» -> Ich gehe ... einkaufen!"
+    },
+    {
+      "type": "build",
+      "translation": "Я учу немецкий, чтобы найти хорошую работу в Германии.",
+      "words": ["Ich", "lerne", "Deutsch,", "um", "eine", "gute", "Arbeit", "in", "Deutschland", "zu", "finden."],
+      "answer": "Ich lerne Deutsch, um eine gute Arbeit in Deutschland zu finden.",
+      "explanation": "Классический оборот цели «um ... zu finden» при одном подлежащем («ich»)."
+    },
+    {
+      "type": "input",
+      "question": "Sie hat die ganze Prüfung bestanden, ___ (не / без того чтобы) einmal nervös zu werden.",
+      "translation": "Она сдала весь экзамен, ни разу не занервничав.",
+      "answer": "ohne",
+      "explanation": "«Не сделав / без того чтобы» передаётся оборотом «ohne ... zu»."
+    },
+    {
+      "type": "choice",
+      "question": "___ den ganzen Abend am Handy zu sitzen, sollten wir lieber ein Spiel spielen!",
+      "translation": "Вместо того чтобы весь вечер сидеть в телефоне, нам лучше сыграть в игру!",
+      "options": ["Um", "Ohne", "Statt", "Damit"],
+      "answer": "Statt",
+      "explanation": "«Вместо того чтобы» = «Statt / Anstatt ... zu»."
+    },
+    {
+      "type": "choice",
+      "question": "Моя мама попросила меня купить свежего хлеба. (bitten + zu)",
+      "translation": "Моя мама попросила меня купить свежего хлеба.",
+      "options": [
+        "Meine Mutter hat mich gebeten, frisches Brot kaufen.",
+        "Meine Mutter hat mich gebeten, frisches Brot zu kaufen.",
+        "Meine Mutter hat mich gebeten, zu frisches Brot kaufen.",
+        "Meine Mutter hat mich gebeten, um frisches Brot zu kaufen."
+      ],
+      "answer": "Meine Mutter hat mich gebeten, frisches Brot zu kaufen.",
+      "explanation": "После глагола «bitten» (просить) ставится обычный инфинитив с «zu» (без «um»): ..., frisches Brot zu kaufen."
+    },
+    {
+      "type": "input",
+      "question": "Hast du morgen Nachmittag Zeit, mit uns ins Museum ___ (mitkommen — с zu)?",
+      "translation": "У тебя есть завтра после обеда время пойти с нами в музей?",
+      "answer": "mitzukommen",
+      "explanation": "Отделяемая приставка «mit-» + «zu» внутри слитно -> mitzukommen."
+    },
+    {
+      "type": "choice",
+      "question": "Ich schicke dir die Adresse per WhatsApp, ___ du das Restaurant sofort findest.",
+      "translation": "Я пришлю тебе адрес по WhatsApp, чтобы ты сразу нашёл ресторан.",
+      "options": ["um", "damit", "ohne", "statt"],
+      "answer": "damit",
+      "explanation": "Разные подлежащие («ich» пришлю, «du» найдёшь) -> только «damit»!"
+    },
+    {
+      "type": "build",
+      "translation": "У меня нет времени сейчас долго разговаривать по телефону.",
+      "words": ["Ich", "habe", "keine", "Zeit,", "jetzt", "lange", "zu", "telefonieren."],
+      "answer": "Ich habe keine Zeit, jetzt lange zu telefonieren.",
+      "explanation": "После «Zeit haben» ставится запятая и инфинитив с «zu» в конце."
+    }
+  ]
+}

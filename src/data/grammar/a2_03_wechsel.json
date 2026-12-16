@@ -1,0 +1,204 @@
+{
+  "id": "a2_03_wechsel",
+  "level": "A2",
+  "order": 3,
+  "title": "Wechselpräpositionen (Wo? vs Wohin?)",
+  "shortDesc": "9 предлогов-хамелеонов: как мгновенно отличить статику (Dativ) от движения (Akkusativ) и пары stehen/stellen",
+  "blocks": {
+    "intro": "В немецком есть 9 пространственных предлогов-хамелеонов (in, an, auf, über, unter, vor, hinter, neben, zwischen). Они умеют работать и с Dativ, и с Akkusativ! Но правило выбора гениально простое: задайте вопрос к глаголу. Если объект УЖЕ НАХОДИТСЯ на месте (вопрос «Wo?» — ГДЕ?, статика) — ставим Dativ. Если объект ПЕРЕМЕЩАЕТСЯ куда-то (вопрос «Wohin?» — КУДА?, движение к цели) — ставим Akkusativ! Плюс в немецком есть 4 знаменитые пары глаголов: liegen/legen, stehen/stellen, sitzen/setzen, hängen/hängen.",
+    "detector": {
+      "title": "Как выбрать падеж для 9 предлогов-хамелеонов за 2 секунды",
+      "signals": [
+        {
+          "label": "Все 9 Wechselpräpositionen (пространственные)",
+          "items": ["in (в)", "an (у / на вертик.)", "auf (на горизонт.)", "über (над)", "unter (под)", "vor (перед)", "hinter (за)", "neben (рядом)", "zwischen (между)"]
+        },
+        {
+          "label": "Маркеры ВОПРОСА WO? (Где? Статика → 100% DATIV!)",
+          "items": ["sein (быть)", "liegen (лежать)", "stehen (стоять)", "sitzen (сидеть)", "hängen (висеть)", "wohnen (жить)", "arbeiten (работать)", "bleiben (оставаться)"]
+        },
+        {
+          "label": "Маркеры ВОПРОСА WOHIN? (Куда? Движение → 100% AKKUSATIV!)",
+          "items": ["gehen (идти)", "fahren (ехать)", "legen (класть)", "stellen (ставить)", "setzen (сажать)", "hängen (вешать)", "fliegen (лететь)", "springen (прыгать)"]
+        },
+        {
+          "label": "Частые склейки (Wo? vs Wohin?)",
+          "items": ["in + dem = im (где)", "in + das = ins (куда)", "an + dem = am (где)", "an + das = ans (куда)", "auf + das = aufs (куда)"]
+        }
+      ]
+    },
+    "tables": [
+      {
+        "title": "4 пары глаголов: Статика (Wo? + Dativ) vs Действие (Wohin? + Akkusativ)",
+        "headers": ["Статика (Wo? → DATIV)", "Perfekt (статика)", "Действие (Wohin? → AKKUSATIV)", "Perfekt (действие)"],
+        "rows": [
+          ["stehen (стоять)", "hat gestanden", "stellen (ставить)", "hat gestellt"],
+          ["liegen (лежать)", "hat gelegen", "legen (класть)", "hat gelegt"],
+          ["sitzen (сидеть)", "hat gesessen", "setzen (сажать / sich setzen)", "hat gesetzt"],
+          ["hängen (висеть — сильный!)", "hat gehangen", "hängen (вешать — слабый!)", "hat gehängt"]
+        ]
+      },
+      {
+        "title": "Артикли в Wechselpräpositionen (сравнение по родам)",
+        "headers": ["Род", "Wo? (Где? — DATIV)", "Wohin? (Куда? — AKKUSATIV)"],
+        "rows": [
+          ["der (м.р.)", "auf dem Tisch (на столе)", "auf den Tisch (на стол)"],
+          ["die (ж.р.)", "in der Küche (на кухне)", "in die Küche (на кухню)"],
+          ["das (ср.р.)", "unter dem Bett (под кроватью)", "unter das Bett (под кровать)"],
+          ["die (мн.ч.)", "zwischen den Stühlen (+n)", "zwischen die Stühle"]
+        ]
+      }
+    ],
+    "breakdown": [
+      {
+        "de": "Die Vase steht auf dem Tisch. Ich stelle die Vase auf den Tisch.",
+        "ru": "Ваза стоит на столе. Я ставлю вазу на стол.",
+        "steps": "В 1-м предложении «steht» (где? Wo?) -> Dativ: auf dem Tisch. Во 2-м «stelle» (куда? Wohin?) -> Akkusativ: auf den Tisch."
+      },
+      {
+        "de": "Das Bild hängt an der Wand. Er hängt das Bild an die Wand.",
+        "ru": "Картина висит на стене. Он вешает картину на стену.",
+        "steps": "Для вертикальной поверхности (стена, окно, доска) используется предлог «an» (а НЕ «auf»!). Висит где? -> an der Wand (Dat). Вешает куда? -> an die Wand (Akk)."
+      },
+      {
+        "de": "Wir sitzen im Café, und später gehen wir ins Kino.",
+        "ru": "Мы сидим в кафе, а позже пойдём в кино.",
+        "steps": "Сидим где? -> in + dem Café = im Café (Dat). Идём куда? -> in + das Kino = ins Kino (Akk)."
+      },
+      {
+        "de": "Ich setze mich neben meinen Bruder auf das Sofa.",
+        "ru": "Я сажусь рядом со своим братом на диван.",
+        "steps": "«sich setzen» (садиться — процесс перемещения, куда? Wohin?) -> оба предлога требуют Akkusativ: neben meinen Bruder (м.р.), auf das Sofa (ср.р.)."
+      }
+    ],
+    "traps": [
+      "«auf» — для ГОРИЗОНТАЛЬНОЙ поверхности (auf dem Tisch — на столе), а «an» — для ВЕРТИКАЛЬНОЙ поверхности и кромки воды (an der Wand — на стене, am Meer — на море, am Fenster — у окна)!",
+      "Если движение происходит ВНУТРИ одного места без смены локации (например, «Дети бегают В парке» — где?), это всё равно ВОПРОС WO? → Dativ: «Die Kinder laufen im Park»! А «Дети бегут в парк (забегают туда)» → Akkusativ: «in den Park».",
+      "Не путайте глаголы «stellen» (ставить вертикально) и «legen» (класть горизонтально)! Книга может и лежать (liegen/legen), и стоять на полке (stehen/stellen), а вот тарелка и стол всегда стоят (stehen/stellen).",
+      "В Perfekt глаголы «stehen, liegen, sitzen» в стандартном немецком Германии берут «haben» (hat gestanden, hat gelegen, hat gesessen), а в Австрии и южной Германии часто встречается «sein»."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "choice",
+      "question": "Mein Handy liegt schon den ganzen Morgen auf ___ Schreibtisch.",
+      "translation": "Мой телефон лежит всё утро на письменном столе.",
+      "options": ["den", "dem", "der", "das"],
+      "answer": "dem",
+      "explanation": "Глагол «liegen» отвечает на вопрос «Wo?» (где? статика) -> Dativ. Der Schreibtisch (м.р.) -> dem."
+    },
+    {
+      "type": "choice",
+      "question": "Ich lege mein Handy auf ___ Schreibtisch.",
+      "translation": "Я кладу свой телефон на письменный стол.",
+      "options": ["dem", "den", "der", "das"],
+      "answer": "den",
+      "explanation": "Глагол «legen» отвечает на вопрос «Wohin?» (куда? движение) -> Akkusativ. Der Schreibtisch (м.р.) -> den."
+    },
+    {
+      "type": "input",
+      "question": "Das Foto hängt an ___ (die) Wand über dem Sofa.",
+      "translation": "Фотография висит на стене над диваном.",
+      "answer": "der",
+      "explanation": "«hängt» здесь = висит (где? Wo?) -> Dativ. Die Wand (ж.р.) в Dativ -> der."
+    },
+    {
+      "type": "choice",
+      "question": "Am Wochenende fahren wir endlich ___ Meer!",
+      "translation": "На выходных мы наконец-то едем на море!",
+      "options": ["am", "ans", "aufs", "im"],
+      "answer": "ans",
+      "explanation": "С морем и озером используется предлог «an»! Едем куда (Wohin?) -> an + das Meer = ans Meer."
+    },
+    {
+      "type": "choice",
+      "question": "Bitte ___ die Milch wieder in den Kühlschrank!",
+      "translation": "Пожалуйста, поставь молоко обратно в холодильник!",
+      "options": ["steh", "stell", "lieg", "sitz"],
+      "answer": "stell",
+      "explanation": "«Поставить» (куда? in den Kühlschrank — Akkusativ) — это активный глагол «stellen» -> Imperativ: stell!"
+    },
+    {
+      "type": "input",
+      "question": "Die Katze schläft ruhig unter ___ (das) Bett.",
+      "translation": "Кошка спокойно спит под кроватью.",
+      "answer": "dem",
+      "explanation": "Спит где? (Wo? статика) -> Dativ. Das Bett (ср.р.) -> dem."
+    },
+    {
+      "type": "build",
+      "translation": "Вечером мы идём с друзьями в кино.",
+      "words": ["Am", "Abend", "gehen", "wir", "mit", "Freunden", "ins", "Kino."],
+      "answer": "Am Abend gehen wir mit Freunden ins Kino.",
+      "explanation": "Идём куда? (Wohin?) -> in + das Kino = ins Kino (Akkusativ)."
+    },
+    {
+      "type": "choice",
+      "question": "Der kleine Junge versteckt sich hinter ___ großen Baum.",
+      "translation": "Маленький мальчик прячется за большим деревом. (прячется = уже там, Wo?)",
+      "options": ["den", "dem", "der", "das"],
+      "answer": "dem",
+      "explanation": "Здесь статика (Wo? — где прячется?) -> Dativ. Der Baum (м.р.) -> dem."
+    },
+    {
+      "type": "choice",
+      "question": "Ich hänge meinen Mantel in ___ Schrank.",
+      "translation": "Я вешаю своё пальто в шкаф.",
+      "options": ["dem", "den", "der", "das"],
+      "answer": "den",
+      "explanation": "Вешаю куда? (Wohin? — перемещение) -> Akkusativ. Der Schrank (м.р.) -> den."
+    },
+    {
+      "type": "input",
+      "question": "Wir treffen uns um 17 Uhr vor ___ (der) Bahnhof.",
+      "translation": "Мы встречаемся в 17 часов перед вокзалом.",
+      "answer": "dem",
+      "explanation": "Встречаемся где? (Wo?) -> Dativ. Der Bahnhof (м.р.) -> dem."
+    },
+    {
+      "type": "choice",
+      "question": "Выберите правильный глагол: «Die Bücher ___ ordentlich im Regal.»",
+      "translation": "Книги аккуратно стоят на полке.",
+      "options": ["stellen", "stehen", "legen", "setzen"],
+      "answer": "stehen",
+      "explanation": "«im Regal» (in + dem = Dativ, Wo?) подсказывает статичный глагол -> stehen (стоят)."
+    },
+    {
+      "type": "build",
+      "translation": "Я сажусь рядом со своей подругой.",
+      "words": ["Ich", "setze", "mich", "neben", "meine", "Freundin."],
+      "answer": "Ich setze mich neben meine Freundin.",
+      "explanation": "«sich setzen» (садиться — куда?) требует Akkusativ: die Freundin -> meine Freundin."
+    },
+    {
+      "type": "choice",
+      "question": "Die Lampe hängt direkt über ___ Esstisch.",
+      "translation": "Лампа висит прямо над обеденным столом.",
+      "options": ["den", "dem", "der", "das"],
+      "answer": "dem",
+      "explanation": "Висит где? (Wo? — статика) -> Dativ. Der Esstisch (м.р.) -> dem."
+    },
+    {
+      "type": "input",
+      "question": "Die Kinder spielen fröhlich zwischen ___ (die) Bäumen.",
+      "translation": "Дети весело играют между деревьями.",
+      "answer": "den",
+      "explanation": "Играют где? (Wo?) -> Dativ множественного числа (die Bäume) -> den (+n: Bäumen)."
+    },
+    {
+      "type": "choice",
+      "question": "Mein Bruder ___ sich müde aufs Bett.",
+      "translation": "Мой брат устало ложится на кровать.",
+      "options": ["liegt", "legt", "steht", "sitzt"],
+      "answer": "legt",
+      "explanation": "«aufs Bett» (auf + das = Akkusativ, куда?) + возвратное «sich» -> «sich legen» (ложиться): er legt sich."
+    },
+    {
+      "type": "build",
+      "translation": "На выходных мы были у озера и купались.",
+      "words": ["Am", "Wochenende", "waren", "wir", "am", "See", "und", "haben", "gebadet."],
+      "answer": "Am Wochenende waren wir am See und haben gebadet.",
+      "explanation": "Были где? (Wo?) у озера -> an + dem See = am See (Dativ)."
+    }
+  ]
+}

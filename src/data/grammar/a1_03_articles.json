@@ -1,0 +1,207 @@
+{
+  "id": "a1_03_articles",
+  "level": "A1",
+  "order": 3,
+  "title": "Артикли: der/die/das, ein/eine и притяжательные",
+  "shortDesc": "Как выбирать между определённым и неопределённым артиклем, угадывать род по суффиксу и не путать mein/meine",
+  "blocks": {
+    "intro": "В немецком почти перед каждым существительным стоит «охранник» — артикль. Он сразу сообщает род слова и падеж. Главное правило выбора простое: если предмет упоминается ВПЕРВЫЕ («какой-то один стол») — берём неопределённый артикль ein / eine. Если мы уже знаем, о каком конкретно предмете речь («тот самый стол») — берём определённый der / die / das. А притяжательные слова (mein, dein, sein, ihr, unser...) работают точно так же, как ein / eine!",
+    "detector": {
+      "title": "Как угадать род существительного по концовке (супер-шпаргалка)",
+      "signals": [
+        {
+          "label": "100% мужской род (der): -er (профессии/приборы), -ling, дни/месяцы/времена года",
+          "items": ["der Lehrer", "der Computer", "der Frühling", "der Montag", "der Alkohol"]
+        },
+        {
+          "label": "100% женский род (die): -ung, -heit, -keit, -schaft, -ei, -tion, -tät и ~90% на -e",
+          "items": ["die Wohnung", "die Gesundheit", "die Möglichkeit", "die Bäckerei", "die Information", "die Lampe"]
+        },
+        {
+          "label": "100% средний род (das): -chen, -lein, -ment, -um, глаголы-существительные",
+          "items": ["das Mädchen", "das Brötchen", "das Dokument", "das Studium", "das Essen"]
+        },
+        {
+          "label": "Правило сложного слова: род всегда по ПОСЛЕДНЕЙ части!",
+          "items": ["der Kühl + der Schrank = der Kühlschrank", "das Wort + das Buch = das Wörterbuch", "der Kaffee + die Tasse = die Kaffeetasse"]
+        }
+      ]
+    },
+    "tables": [
+      {
+        "title": "Определённый, неопределённый и притяжательный артикль (Nominativ)",
+        "headers": ["Род", "Определённый", "Неопределённый", "Отрицание (kein)", "Притяжательный (mein)"],
+        "rows": [
+          ["der (м.р.)", "der Tisch", "ein Tisch", "kein Tisch", "mein Tisch"],
+          ["die (ж.р.)", "die Lampe", "eine Lampe", "keine Lampe", "meine Lampe"],
+          ["das (ср.р.)", "das Buch", "ein Buch", "kein Buch", "mein Buch"],
+          ["die (мн.ч.)", "die Bücher", "— (нет ein!)", "keine Bücher", "meine Bücher"]
+        ]
+      },
+      {
+        "title": "Все притяжательные местоимения (в Nominativ)",
+        "headers": ["Кто владелец?", "Основа (der / das)", "С женским родом / мн.ч. (+e)", "Пример"],
+        "rows": [
+          ["ich (я)", "mein", "meine", "mein Bruder / meine Schwester"],
+          ["du (ты)", "dein", "deine", "dein Auto / deine Wohnung"],
+          ["er / es (он / оно)", "sein", "seine", "sein Schlüssel / seine Tasche"],
+          ["sie (она)", "ihr", "ihre", "ihr Mann / ihre Kinder"],
+          ["wir (мы)", "unser", "unsere", "unser Haus / unsere Freunde"],
+          ["ihr (вы, друзья)", "euer", "eure (буква e выпадает!)", "euer Lehrer / eure Stadt"],
+          ["sie / Sie (они / Вы)", "ihr / Ihr", "ihre / Ihre", "Ihr Pass / Ihre Adresse"]
+        ]
+      }
+    ],
+    "breakdown": [
+      {
+        "de": "Hier steht ein Tisch. Der Tisch ist sehr groß.",
+        "ru": "Здесь стоит (какой-то) стол. (Этот) стол очень большой.",
+        "steps": "В первом предложении стол упоминается впервые -> неопределённый «ein Tisch» (м.р.). Во втором мы уже знаем, о каком столе речь -> определённый «Der Tisch»."
+      },
+      {
+        "de": "Das ist meine neue Wohnung. Die Wohnung hat drei Zimmer.",
+        "ru": "Это моя новая квартира. В квартире три комнаты.",
+        "steps": "Суффикс «-ung» подсказывает женский род -> die Wohnung. Значит у притяжательного «mein» появляется окончание -e -> meine Wohnung."
+      },
+      {
+        "de": "Ist das euer Auto oder eure Tasche?",
+        "ru": "Это ваша машина или ваша сумка?",
+        "steps": "Das Auto (ср.р.) -> просто «euer» без окончания. Die Tasche (ж.р.) -> нужно добавить -e, и при этом внутренняя «e» у euer выпадает -> eure Tasche!"
+      },
+      {
+        "de": "Er ist Arzt, sie ist Studentin. Wir trinken gern Kaffee.",
+        "ru": "Он врач, она студентка. Мы любим пить кофе.",
+        "steps": "Нулевой артикль (без артикля): перед профессиями с глаголом sein, перед веществами/напитками в общем смысле (Kaffee, Wasser) и во множественном числе неопределённых предметов."
+      }
+    ],
+    "traps": [
+      "Род в немецком часто НЕ совпадает с русским: das Mädchen (девочка — ср.р. из-за -chen!), der Schlüssel (ключ — м.р.), die Sonne (солнце — ж.р.), der Mond (луна — м.р.). Учите каждое слово сразу с артиклем!",
+      "Во множественном числе неопределённого артикля «ein» НЕ существует! Нельзя сказать «eine Bücher» — просто «Bücher» (или «keine Bücher» / «meine Bücher»).",
+      "Окончание притяжательного местоимения (mein vs meine) зависит от рода ПРЕДМЕТА, а сама основа (sein vs ihr) — от того, КТО владелец: «Анна и её брат» = ihr (владелец она) Bruder (м.р., без -e)!",
+      "Перед «euer» + окончание -e средняя буква «e» исчезает: euer Haus, НО eure Wohnung (не euere!)."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "choice",
+      "question": "Das ist ___ Übung aus dem Lehrbuch.",
+      "translation": "Это упражнение из учебника.",
+      "options": ["ein", "eine", "der", "das"],
+      "answer": "eine",
+      "explanation": "Суффикс «-ung» — всегда женский род (die Übung). Первое упоминание -> неопределённый артикль «eine»."
+    },
+    {
+      "type": "choice",
+      "question": "___ Mädchen dort spricht schon sehr gut Deutsch.",
+      "translation": "Та девочка там уже очень хорошо говорит по-немецки.",
+      "options": ["Die", "Der", "Das", "Eine"],
+      "answer": "Das",
+      "explanation": "Суффикс «-chen» делает ЛЮБОЕ слово среднего рода -> das Mädchen!"
+    },
+    {
+      "type": "input",
+      "question": "Hier liegt ein Buch. ___ Buch ist sehr interessant.",
+      "translation": "Здесь лежит книга. Эта книга очень интересная.",
+      "answer": "Das",
+      "explanation": "При повторном упоминании ставим определённый артикль. Das Buch (ср.р.) -> Das."
+    },
+    {
+      "type": "choice",
+      "question": "Das ist Anna und das ist ___ Bruder Max.",
+      "translation": "Это Анна, а это её брат Макс.",
+      "options": ["ihre", "ihr", "sein", "seine"],
+      "answer": "ihr",
+      "explanation": "Владелец — Анна (она -> ihr). Предмет/человек — der Bruder (мужской род -> без -e). Итог: ihr Bruder."
+    },
+    {
+      "type": "choice",
+      "question": "Das ist Max und das ist ___ Schwester Lisa.",
+      "translation": "Это Макс, а это его сестра Лиза.",
+      "options": ["sein", "seine", "ihr", "ihre"],
+      "answer": "seine",
+      "explanation": "Владелец — Макс (он -> sein). Сестра — die Schwester (женский род -> добавляем -e) -> seine Schwester."
+    },
+    {
+      "type": "input",
+      "question": "Kinder, wo ist ___ (euer) Mutter?",
+      "translation": "Дети, где ваша мама?",
+      "answer": "eure",
+      "explanation": "Die Mutter (ж.р.) требует окончание -e, при этом внутренняя «e» у euer выпадает -> eure."
+    },
+    {
+      "type": "build",
+      "translation": "Здесь стоит холодильник. Холодильник новый.",
+      "words": ["Hier", "steht", "ein", "Kühlschrank.", "Der", "Kühlschrank", "ist", "neu."],
+      "answer": "Hier steht ein Kühlschrank. Der Kühlschrank ist neu.",
+      "explanation": "Последняя часть сложного слова — der Schrank (м.р.). Сначала «ein», при повторе — «Der»."
+    },
+    {
+      "type": "choice",
+      "question": "Auf dem Tisch liegen ___ Äpfel.",
+      "translation": "На столе лежат яблоки.",
+      "options": ["ein", "eine", "— (артикль не нужен)", "der"],
+      "answer": "— (артикль не нужен)",
+      "explanation": "«Äpfel» — множественное число в неопределённом значении («какие-то яблоки»). У «ein» нет множественного числа -> нулевой артикль."
+    },
+    {
+      "type": "input",
+      "question": "Guten Tag, Frau Weber! Ist das ___ (Ihr) Koffer?",
+      "translation": "Добрый день, фрау Вебер! Это Ваш чемодан?",
+      "answer": "Ihr",
+      "explanation": "Вежливое «Ваш» всегда пишется с заглавной буквы. Der Koffer (м.р.) -> без -e -> Ihr."
+    },
+    {
+      "type": "choice",
+      "question": "Какой артикль у слова «Kaffeetasse» (der Kaffee + die Tasse)?",
+      "translation": "Кофейная чашка",
+      "options": ["der", "die", "das", "ein"],
+      "answer": "die",
+      "explanation": "В сложных существительных род ВСЕГДА определяется последним словом: die Tasse -> die Kaffeetasse."
+    },
+    {
+      "type": "build",
+      "translation": "Наш учитель родом из Австрии.",
+      "words": ["Unser", "Lehrer", "kommt", "aus", "Österreich."],
+      "answer": "Unser Lehrer kommt aus Österreich.",
+      "explanation": "Der Lehrer (мужской род) -> «Unser» без окончания -e."
+    },
+    {
+      "type": "choice",
+      "question": "___ Gesundheit ist wichtiger als Geld.",
+      "translation": "Здоровье важнее денег.",
+      "options": ["Der", "Die", "Das", "Ein"],
+      "answer": "Die",
+      "explanation": "Суффикс «-heit» — 100% женский род -> die Gesundheit."
+    },
+    {
+      "type": "input",
+      "question": "Das sind ___ (mein) Freunde aus Berlin.",
+      "translation": "Это мои друзья из Берлина.",
+      "answer": "meine",
+      "explanation": "«Freunde» — множественное число -> к притяжательному «mein» всегда добавляется -e -> meine."
+    },
+    {
+      "type": "choice",
+      "question": "Mein Onkel ist ___ Architekt.",
+      "translation": "Мой дядя — архитектор.",
+      "options": ["ein", "der", "— (артикль не нужен)", "eine"],
+      "answer": "— (артикль не нужен)",
+      "explanation": "Перед названием профессии после глагола «sein» (если нет прилагательного) артикль обычно НЕ ставится: Er ist Architekt."
+    },
+    {
+      "type": "build",
+      "translation": "Твоя квартира очень светлая и уютная.",
+      "words": ["Deine", "Wohnung", "ist", "sehr", "hell", "und", "gemütlich."],
+      "answer": "Deine Wohnung ist sehr hell und gemütlich.",
+      "explanation": "Die Wohnung (суффикс -ung -> ж.р.) -> притяжательное с окончанием -e -> Deine Wohnung."
+    },
+    {
+      "type": "choice",
+      "question": "___ Studium an der Universität dauert drei Jahre.",
+      "translation": "Учёба в университете длится три года.",
+      "options": ["Der", "Die", "Das", "Eine"],
+      "answer": "Das",
+      "explanation": "Заимствованные слова на «-um» (Studium, Museum, Zentrum) — всегда среднего рода (das)."
+    }
+  ]
+}

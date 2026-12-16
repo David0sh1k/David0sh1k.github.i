@@ -1,0 +1,214 @@
+{
+  "id": "a1_04_negation",
+  "level": "A1",
+  "order": 4,
+  "title": "Отрицание: nicht vs kein",
+  "shortDesc": "Когда ставить kein, когда nicht и куда именно в предложении приземляется частица nicht",
+  "blocks": {
+    "intro": "В русском языке на всё хватает одного слова «не» или «нет». В немецком отрицания два: kein и nicht. Разница на пальцах предельно простая: «kein» — это отрицательный артикль, он «прилипает» ТОЛЬКО к существительным, перед которыми стоит «ein / eine» или вообще нет артикля (как в «Ich habe Zeit → Ich habe keine Zeit»). Во ВСЕХ остальных случаях (глаголы, прилагательные, имена, фразы с предлогами, существительные с «der/die/das» или «mein/dein») работает «nicht»!",
+    "detector": {
+      "title": "Алгоритм выбора за 2 секунды: kein или nicht?",
+      "signals": [
+        {
+          "label": "Всегда KEIN: существительное с ein/eine или БЕЗ артикля",
+          "items": ["ein Auto → kein Auto", "eine Wohnung → keine Wohnung", "Zeit → keine Zeit", "Kinder → keine Kinder", "Hunger → kein Hunger"]
+        },
+        {
+          "label": "Всегда NICHT: глаголы и прилагательные",
+          "items": ["Ich arbeite nicht.", "Er kommt heute nicht.", "Das Buch ist nicht teuer.", "Ich bin nicht müde."]
+        },
+        {
+          "label": "Всегда NICHT: перед der/die/das, mein/dein и именами",
+          "items": ["Das ist nicht mein Schlüssel.", "Ich kenne den Mann nicht.", "Das ist nicht Berlin.", "Er heißt nicht Paul."]
+        },
+        {
+          "label": "Всегда NICHT: перед предлогами (in, aus, mit, nach...)",
+          "items": ["Ich wohne nicht in München.", "Sie kommt nicht aus Spanien.", "Wir fahren nicht mit dem Auto."]
+        }
+      ]
+    },
+    "tables": [
+      {
+        "title": "Формы kein (в Nominativ и Akkusativ)",
+        "headers": ["Род", "Nominativ (Кто? Что?)", "Akkusativ (Кого? Что?)", "Пример"],
+        "rows": [
+          ["der (м.р.)", "kein", "keinen", "Das ist kein Tisch. / Ich habe keinen Tisch."],
+          ["die (ж.р.)", "keine", "keine", "Das ist keine Lampe. / Ich habe keine Zeit."],
+          ["das (ср.р.)", "kein", "kein", "Das ist kein Problem. / Ich habe kein Auto."],
+          ["die (мн.ч.)", "keine", "keine", "Das sind keine Bücher. / Ich habe keine Kinder."]
+        ]
+      },
+      {
+        "title": "Куда ставить NICHT в предложении?",
+        "headers": ["Что отрицаем?", "Где стоит nicht?", "Пример"],
+        "rows": [
+          ["Весь глагол (действие целиком)", "В самом конце предложения", "Ich schlafe heute nicht."],
+          ["Прилагательное / наречие", "ПЕРЕД прилагательным", "Der Kaffee ist nicht heiß."],
+          ["Предложную группу (где/куда)", "ПЕРЕД предлогом", "Er wohnt nicht in Berlin."],
+          ["Определённый объект (der/mein)", "ПОСЛЕ него (в конце)", "Ich kaufe das Auto nicht."],
+          ["Конкретное слово (противопоставление)", "ПЕРЕД этим словом", "Nicht ich fahre, sondern mein Bruder."]
+        ]
+      }
+    ],
+    "breakdown": [
+      {
+        "de": "Ich habe heute leider keine Zeit.",
+        "ru": "У меня сегодня, к сожалению, нет времени.",
+        "steps": "«Zeit» (die Zeit, ж.р.) — существительное без артикля. Отрицаем его с помощью «kein» в женском роде -> keine Zeit."
+      },
+      {
+        "de": "Das ist nicht mein Schlüssel, sondern deiner.",
+        "ru": "Это не мой ключ, а твой.",
+        "steps": "Перед «Schlüssel» уже стоит притяжательный артикль «mein» — два артикля рядом стоять не могут! Поэтому используем «nicht» прямо перед «mein Schlüssel»."
+      },
+      {
+        "de": "Wir wohnen nicht in Hamburg, wir wohnen in Bremen.",
+        "ru": "Мы живём не в Гамбурге, мы живём в Бремене.",
+        "steps": "Отрицаем место с предлогом «in Hamburg» -> ставим «nicht» строго ПЕРЕД предлогом «in»."
+      },
+      {
+        "de": "Ich verstehe diese Aufgabe nicht.",
+        "ru": "Я не понимаю это задание.",
+        "steps": "Отрицаем глагол «verstehe», при этом «diese Aufgabe» имеет указательный артикль -> «nicht» уходит в самый конец предложения."
+      }
+    ],
+    "traps": [
+      "В немецком НЕТ двойного отрицания (как русское «Я ничего не знаю»)! В предложении может быть только ОДНО отрицательное слово: «Ich weiß nichts» (не «Ich weiß nicht nichts»!), «Niemand kommt» (не «Niemand kommt nicht»!).",
+      "Никогда не ставьте «kein» рядом с «mein/dein/der/die/das»: нельзя сказать «kein mein Auto» — только «nicht mein Auto»!",
+      "На отрицательный вопрос («Hast du keine Zeit?» — «У тебя нет времени?») для опровержения («Да нет же, ЕСТЬ!») отвечают словом «Doch!», а не «Ja!».",
+      "В конструкциях с двумя глаголами (модальный глагол, Perfekt, отделяемая приставка) «nicht» стоит ПЕРЕД вторым глаголом / приставкой в конце: «Ich kann heute nicht kommen»."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "choice",
+      "question": "Ich trinke ___ Kaffee, lieber Tee.",
+      "translation": "Я не пью кофе, лучше чай.",
+      "options": ["nicht", "keinen", "keine", "kein"],
+      "answer": "keinen",
+      "explanation": "«der Kaffee» — существительное без артикля в Akkusativ (пью кого? что?) -> нужен отрицательный артикль мужского рода в Akkusativ: keinen."
+    },
+    {
+      "type": "choice",
+      "question": "Die Wohnung ist ___ groß, aber sehr gemütlich.",
+      "translation": "Квартира небольшая, но очень уютная.",
+      "options": ["kein", "keine", "nicht", "keinen"],
+      "answer": "nicht",
+      "explanation": "Отрицаем прилагательное «groß» -> всегда ставим «nicht» прямо перед ним."
+    },
+    {
+      "type": "input",
+      "question": "Tut mir leid, ich habe heute ___ (kein) Zeit.",
+      "translation": "Прости, у меня сегодня нет времени.",
+      "answer": "keine",
+      "explanation": "Die Zeit (женский род) без артикля -> отрицаем с «keine»."
+    },
+    {
+      "type": "choice",
+      "question": "Das ist ___ meine Tasche.",
+      "translation": "Это не моя сумка.",
+      "options": ["keine", "kein", "nicht", "keinen"],
+      "answer": "nicht",
+      "explanation": "Перед «Tasche» уже стоит «meine» -> два артикля вместе невозможны, поэтому только «nicht»!"
+    },
+    {
+      "type": "build",
+      "translation": "Я сегодня не работаю.",
+      "words": ["Ich", "arbeite", "heute", "nicht."],
+      "answer": "Ich arbeite heute nicht.",
+      "explanation": "Когда отрицается само действие (глагол), частица «nicht» стоит в самом конце предложения."
+    },
+    {
+      "type": "input",
+      "question": "Wir haben ___ (kein) Auto, wir fahren immer mit dem Bus.",
+      "translation": "У нас нет машины, мы всегда ездим на автобусе.",
+      "answer": "kein",
+      "explanation": "Das Auto (средний род) в Akkusativ -> kein."
+    },
+    {
+      "type": "choice",
+      "question": "Выберите правильный порядок слов:",
+      "translation": "Она родом не из Германии.",
+      "options": [
+        "Sie kommt aus Deutschland nicht.",
+        "Sie kommt nicht aus Deutschland.",
+        "Sie nicht kommt aus Deutschland.",
+        "Sie kommt keine aus Deutschland."
+      ],
+      "answer": "Sie kommt nicht aus Deutschland.",
+      "explanation": "Частица «nicht» всегда ставится ПЕРЕД предложной группой («aus Deutschland»)."
+    },
+    {
+      "type": "choice",
+      "question": "Hast du keine Geschwister? — ___, ich habe einen Bruder!",
+      "translation": "У тебя нет братьев и сестёр? — Нет же (напротив), у меня есть брат!",
+      "options": ["Ja", "Nein", "Doch", "Nicht"],
+      "answer": "Doch",
+      "explanation": "На вопрос с отрицанием («keine / nicht») для положительного возражения в немецком ВСЕГДА используется слово «Doch!»."
+    },
+    {
+      "type": "input",
+      "question": "Ich kenne diesen Mann ___.",
+      "translation": "Я не знаю этого мужчину.",
+      "answer": "nicht",
+      "explanation": "У существительного «diesen Mann» уже есть указательное слово «diesen» -> отрицаем глагол частицей «nicht» в конце."
+    },
+    {
+      "type": "build",
+      "translation": "У меня, к сожалению, нет братьев и сестёр.",
+      "words": ["Ich", "habe", "leider", "keine", "Geschwister."],
+      "answer": "Ich habe leider keine Geschwister.",
+      "explanation": "«Geschwister» — множественное число без артикля -> отрицается формой «keine»."
+    },
+    {
+      "type": "choice",
+      "question": "Я ничего не вижу. (Выберите правильный перевод без двойного отрицания):",
+      "translation": "Я ничего не вижу.",
+      "options": [
+        "Ich sehe nicht nichts.",
+        "Ich sehe kein nichts.",
+        "Ich sehe nichts.",
+        "Ich nicht sehe nichts."
+      ],
+      "answer": "Ich sehe nichts.",
+      "explanation": "В немецком запрещено двойное отрицание! Одного слова «nichts» (ничего) полностью достаточно."
+    },
+    {
+      "type": "choice",
+      "question": "Er hat ___ Hunger, weil er gerade gegessen hat.",
+      "translation": "Он не голоден (у него нет голода), потому что он только что поел.",
+      "options": ["nicht", "keinen", "keine", "kein"],
+      "answer": "keinen",
+      "explanation": "«der Hunger» (м.р.) в Akkusativ после «haben» -> keinen Hunger."
+    },
+    {
+      "type": "input",
+      "question": "Der Film war ___ (nicht/kein) besonders spannend.",
+      "translation": "Фильм был не особенно захватывающим.",
+      "answer": "nicht",
+      "explanation": "Отрицаем прилагательное «spannend» (с наречием besonders) -> только «nicht»."
+    },
+    {
+      "type": "build",
+      "translation": "Мы не едем завтра в Мюнхен.",
+      "words": ["Wir", "fahren", "morgen", "nicht", "nach", "München."],
+      "answer": "Wir fahren morgen nicht nach München.",
+      "explanation": "«nicht» встаёт перед предложной группой направления «nach München»."
+    },
+    {
+      "type": "choice",
+      "question": "Das ist ___ Problem, ich helfe dir gern!",
+      "translation": "Это не проблема, я с радостью тебе помогу!",
+      "options": ["nicht", "keine", "kein", "keinen"],
+      "answer": "kein",
+      "explanation": "Das Problem (средний род) с глаголом «sein» -> kein Problem."
+    },
+    {
+      "type": "build",
+      "translation": "Сегодня я не могу прийти на вечеринку.",
+      "words": ["Heute", "kann", "ich", "nicht", "zur", "Party", "kommen."],
+      "answer": "Heute kann ich nicht zur Party kommen.",
+      "explanation": "С модальным глаголом «nicht» ставится перед предложной группой/вторым глаголом в конце предложения."
+    }
+  ]
+}

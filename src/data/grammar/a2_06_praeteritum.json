@@ -1,0 +1,212 @@
+{
+  "id": "a2_06_praeteritum",
+  "level": "A2",
+  "order": 6,
+  "title": "Präteritum (sein, haben, модальные и основные глаголы)",
+  "shortDesc": "Второе прошедшее время: что говорят вживую (war, hatte, konnte, musste) и что читают в книгах и новостях",
+  "blocks": {
+    "intro": "В немецком есть два прошедших времени: Perfekt (составное: ich habe gemacht) и Präteritum (простое, в ОДНО слово: ich machte / ich ging). Как они поделили работу? Всё просто! В устной речи почти для всех глаголов используют Perfekt, КРОМЕ «святой восьмёрки» — глаголов sein (war), haben (hatte) и всех 6 модальных глаголов (konnte, musste, wollte, durfte, sollte, mochte): их в Präteritum говорят ВСЕ и ВСЕГДА, потому что так короче и естественнее! А для остальных глаголов Präteritum — главный язык книг, статей, новостей и рассказов.",
+    "detector": {
+      "title": "Как устроен Präteritum (правило «ich = er/sie/es»!)",
+      "signals": [
+        {
+          "label": "Золотое правило окончаний в Präteritum (у ВСЕХ глаголов!)",
+          "items": ["ich и er/sie/es ВСЕГДА одинаковые! (БЕЗ окончания -t у er!)", "ich war = er war", "ich hatte = er hatte", "ich konnte = er konnte", "ich machte = er machte", "ich ging = er ging"]
+        },
+        {
+          "label": "Слабые глаголы: основа + -te (-te, -test, -te, -ten, -tet, -ten)",
+          "items": ["machen → machte", "kaufen → kaufte", "wohnen → wohnte", "arbeiten → arbeitete (-ete после -t/-d!)"]
+        },
+        {
+          "label": "Модальные глаголы в Präteritum: ВСЕ теряют умлаут + суффикс -te!",
+          "items": ["können → konnte", "müssen → musste", "dürfen → durfte", "wollen → wollte", "sollen → sollte", "mögen → mochte"]
+        },
+        {
+          "label": "Топ сильных глаголов Präteritum (2-я форма из таблицы глаголов!)",
+          "items": ["gehen → ging", "kommen → kam", "fahren → fuhr", "sehen → sah", "geben → gab", "finden → fand", "bleiben → blieb", "wissen → wusste"]
+        }
+      ]
+    },
+    "tables": [
+      {
+        "title": "Главные разговорные глаголы в Präteritum (учим до автоматизма!)",
+        "headers": ["Лицо", "sein (был)", "haben (имел)", "können (мог)", "müssen (должен был)", "wollen (хотел)"],
+        "rows": [
+          ["ich", "war", "hatte", "konnte", "musste", "wollte"],
+          ["du", "warst", "hattest", "konntest", "musstest", "wolltest"],
+          ["er / sie / es", "war", "hatte", "konnte", "musste", "wollte"],
+          ["wir", "waren", "hatten", "konnten", "mussten", "wollten"],
+          ["ihr", "wart", "hattet", "konntet", "musstet", "wolltet"],
+          ["sie / Sie", "waren", "hatten", "konnten", "mussten", "wollten"]
+        ]
+      },
+      {
+        "title": "Обычные слабые vs сильные глаголы в Präteritum",
+        "headers": ["Лицо", "lernen (слабый: +te)", "arbeiten (-t/-d: +ete)", "gehen (сильный)", "es gibt (было)"],
+        "rows": [
+          ["ich", "lernte", "arbeitete", "ging", "—"],
+          ["du", "lerntest", "arbeitetest", "gingst", "—"],
+          ["er / sie / es", "lernte", "arbeitete", "ging", "es gab"],
+          ["wir", "lernten", "arbeiteten", "gingen", "—"],
+          ["ihr", "lerntet", "arbeitetet", "gingt", "—"],
+          ["sie / Sie", "lernten", "arbeiteten", "gingen", "—"]
+        ]
+      }
+    ],
+    "breakdown": [
+      {
+        "de": "Gestern war ich sehr müde und hatte leider keine Zeit.",
+        "ru": "Вчера я был очень уставшим и, к сожалению, не имел времени.",
+        "steps": "Вместо громоздкого «Ich bin müde gewesen und habe keine Zeit gehabt» носители почти всегда говорят коротко в Präteritum: «war» и «hatte»."
+      },
+      {
+        "de": "Am Montag musste ich lange arbeiten, deshalb konnte ich nicht kommen.",
+        "ru": "В понедельник мне пришлось долго работать, поэтому я не смог прийти.",
+        "steps": "Модальные глаголы в прошлом почти всегда ставят в Präteritum (БЕЗ умлаутов!): musste, konnte. Инфинитив остаётся в конце («arbeiten», «kommen»)."
+      },
+      {
+        "de": "Früher gab es in unserer Stadt noch keine U-Bahn.",
+        "ru": "Раньше в нашем городе ещё не было метро.",
+        "steps": "Выражение «es gibt» в прошлом почти всегда звучит в Präteritum: «es gab» (не забываем: после него всё равно Akkusativ!)."
+      },
+      {
+        "de": "Als Kind wohnte er in Hamburg und ging jeden Tag zum Hafen.",
+        "ru": "В детстве он жил в Гамбурге и каждый день ходил в порт.",
+        "steps": "В рассказах и биографиях используют Präteritum для всех глаголов: слабый «wohnen» -> wohnte; сильный «gehen» -> ging (и у обоих для «er» нет -t на конце!)."
+      }
+    ],
+    "traps": [
+      "В Präteritum у всех модальных глаголов ПОЛНОСТЬЮ ИСЧЕЗАЕТ УМЛАУТ! Правильно: konnte, musste, durfte, mochte (а «könnte» с умлаутом — это уже совсем другая форма, вежливый Konjunktiv II «мог бы»!).",
+      "У 3-го лица ед. числа (er/sie/es) в Präteritum НИКОГДА нет окончания -t: «er ging» (не gingt!), «er kam» (не kamt!), «er war» (не wart — «wart» это для ihr!).",
+      "У глаголов с основой на -t/-d (arbeiten, warten, finden) в слабом Präteritum вставляется буферная -e-: «er arbeitete», «sie warteten».",
+      "«wollen» в прошлом = «wollte» (хотел), а «möchten» своего Präteritum не имеет — вместо него тоже используют «wollte» (Я хотел бы вчера поехать -> Ich wollte gestern fahren)!"
+    ]
+  },
+  "exercises": [
+    {
+      "type": "choice",
+      "question": "Gestern ___ das Wetter wunderbar, also ___ wir im Park.",
+      "translation": "Вчера погода была чудесной, поэтому мы были в парке.",
+      "options": ["war / waren", "wart / waren", "war / wart", "waren / war"],
+      "answer": "war / waren",
+      "explanation": "Das Wetter (es) -> war; wir -> waren."
+    },
+    {
+      "type": "choice",
+      "question": "Tut mir leid, ich ___ gestern leider nicht anrufen, mein Akku war leer.",
+      "translation": "Прости, я вчера, к сожалению, не смог позвонить, моя батарея разрядилась.",
+      "options": ["könnte", "konnte", "kann", "konntet"],
+      "answer": "konnte",
+      "explanation": "В Präteritum у модальных глаголов НЕТ умлаута! «können» в прошлом -> konnte (а «könnte» — это «мог бы»)."
+    },
+    {
+      "type": "input",
+      "question": "Letzte Woche ___ (haben) ich sehr viel Stress bei der Arbeit.",
+      "translation": "На прошлой неделе у меня было очень много стресса на работе.",
+      "answer": "hatte",
+      "explanation": "Глагол «haben» в Präteritum для «ich» -> hatte."
+    },
+    {
+      "type": "choice",
+      "question": "Früher ___ man in Restaurants noch rauchen, heute ist es verboten.",
+      "translation": "Раньше в ресторанах ещё можно было курить, сегодня это запрещено.",
+      "options": ["dürfte", "durfte", "darfte", "durften"],
+      "answer": "durfte",
+      "explanation": "«dürfen» (можно) в Präteritum теряет умлаут -> durfte (для man = 3-е лицо ед.ч.)."
+    },
+    {
+      "type": "build",
+      "translation": "Вчера я должен был остаться дома, потому что был болен.",
+      "words": ["Gestern", "musste", "ich", "zu", "Hause", "bleiben,", "weil", "ich", "krank", "war."],
+      "answer": "Gestern musste ich zu Hause bleiben, weil ich krank war.",
+      "explanation": "«musste» (без умлаута!) на 2-м месте, «bleiben» перед запятой, «war» в конце придаточного с «weil»."
+    },
+    {
+      "type": "input",
+      "question": "Vor zehn Jahren ___ (geben) es hier noch keinen Supermarkt.",
+      "translation": "Десять лет назад здесь ещё не было супермаркета.",
+      "answer": "gab",
+      "explanation": "Устойчивое выражение «es gibt» в Präteritum -> es gab."
+    },
+    {
+      "type": "choice",
+      "question": "Paul und Lisa, wo ___ ihr gestern Abend?",
+      "translation": "Пауль и Лиза, где вы были вчера вечером?",
+      "options": ["waren", "warst", "wart", "seid"],
+      "answer": "wart",
+      "explanation": "Для дружеского множественного «ihr» форма «sein» в Präteritum -> wart."
+    },
+    {
+      "type": "choice",
+      "question": "Als Kind ___ ich überhaupt keinen Spinat!",
+      "translation": "В детстве я вообще не любил шпинат! (mögen)",
+      "options": ["möchte", "magte", "mochte", "möchtete"],
+      "answer": "mochte",
+      "explanation": "Глагол «mögen» в Präteritum теряет умлаут и меняет g → ch -> mochte."
+    },
+    {
+      "type": "input",
+      "question": "Im Jahr 2020 ___ (arbeiten) mein Vater noch in einer kleinen Firma.",
+      "translation": "В 2020 году мой папа ещё работал в небольшой фирме.",
+      "answer": "arbeitete",
+      "explanation": "Основа «arbeit-» оканчивается на -t -> в Präteritum добавляем буферную -e- перед -te -> arbeitete."
+    },
+    {
+      "type": "choice",
+      "question": "Er ___ am Sonntag nach München und ___ dort seine Schwester.",
+      "translation": "В воскресенье он поехал в Мюнхен и навестил там свою сестру. (fahren / besuchen)",
+      "options": [
+        "fuhr / besuchte",
+        "fuhrt / besuchte",
+        "fährte / besuchte",
+        "fuhr / besucht"
+      ],
+      "answer": "fuhr / besuchte",
+      "explanation": "«fahren» — сильный глагол (er fuhr, без -t!); «besuchen» — слабый (er besuchte)."
+    },
+    {
+      "type": "build",
+      "translation": "Когда мы были в отпуске, у нас была отличная погода.",
+      "words": ["Als", "wir", "im", "Urlaub", "waren,", "hatten", "wir", "tolles", "Wetter."],
+      "answer": "Als wir im Urlaub waren, hatten wir tolles Wetter.",
+      "explanation": "«Als» (однократно в прошлом) + правило «глагол — запятая — глагол» (waren, hatten)."
+    },
+    {
+      "type": "input",
+      "question": "Wir ___ (wollen) eigentlich ins Kino gehen, aber alle Karten waren ausverkauft.",
+      "translation": "Мы вообще-то хотели пойти в кино, но все билеты были распроданы.",
+      "answer": "wollten",
+      "explanation": "«wollen» в Präteritum для «wir» -> wollten."
+    },
+    {
+      "type": "choice",
+      "question": "Ich ___ die Antwort auf diese Frage leider nicht.",
+      "translation": "Я, к сожалению, не знал ответа на этот вопрос. (wissen)",
+      "options": ["weisste", "wusste", "wisste", "wüsste"],
+      "answer": "wusste",
+      "explanation": "Смешанный глагол «wissen» в Präteritum -> wusste (а «wüsste» с умлаутом — это Konjunktiv II «знал бы»)."
+    },
+    {
+      "type": "choice",
+      "question": "Die Tür ___ auf und ein kleiner Hund ___ ins Zimmer.",
+      "translation": "Дверь открылась, и маленькая собака зашла в комнату. (gehen / kommen)",
+      "options": ["ging / kam", "gingt / kamt", "gehte / kommte", "ging / kommt"],
+      "answer": "ging / kam",
+      "explanation": "Сильные глаголы в Präteritum (3-е лицо ед.ч. без -t): gehen -> ging, kommen -> kam."
+    },
+    {
+      "type": "input",
+      "question": "___ (Müssen) du gestern wirklich bis 21 Uhr im Büro bleiben?",
+      "translation": "Тебе вчера действительно пришлось оставаться в офисе до 21 часа?",
+      "answer": "Musstest",
+      "explanation": "«müssen» в Präteritum для «du» (без умлаута!) -> Musstest."
+    },
+    {
+      "type": "build",
+      "translation": "В прошлом году мы жили в маленькой квартире.",
+      "words": ["Letztes", "Jahr", "wohnten", "wir", "in", "einer", "kleinen", "Wohnung."],
+      "answer": "Letztes Jahr wohnten wir in einer kleinen Wohnung.",
+      "explanation": "Слабый глагол «wohnen» в Präteritum для «wir» -> wohnten (на 2-м месте после «Letztes Jahr»)."
+    }
+  ]
+}

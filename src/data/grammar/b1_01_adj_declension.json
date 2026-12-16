@@ -1,0 +1,222 @@
+{
+  "id": "b1_01_adj_declension",
+  "level": "B1",
+  "order": 1,
+  "title": "Окончания прилагательных (Adjektivdeklination)",
+  "shortDesc": "Как не зубрить 48 ячеек, а за 3 секунды выбрать -e / -en / -er / -es по правилу «кто показывает род?»",
+  "blocks": {
+    "intro": "Окончания прилагательных — главный «страх» уровня B1, который на самом деле сводится к ОДНОМУ принципу «передачи эстафеты»: в немецком КТО-ТО перед существительным должен показать его род и падеж. Если артикль уже чётко показал род (der, die, das, dem, den, einen...), прилагательное расслабляется и ставит простенькое -e (в знаменитых 5 клетках «пистолетика») или -en (во всех остальных случаях!). А если артикль «слабый» и род не показывает (ein, kein, mein в Nom/Akk или вообще БЕЗ артикля), прилагательное берёт работу на себя и надевает последнюю букву артикля: der → -er (ein guter Mann), das → -es (ein gutes Buch)!",
+    "detector": {
+      "title": "Алгоритм выбора окончания за 3 секунды (вместо зубрёжки!)",
+      "signals": [
+        {
+          "label": "Шаг 1: В DATIV и GENITIV с любым артиклем (der/ein/mein) — ВСЕГДА -en!",
+          "items": ["mit dem neuen Auto", "in einer großen Stadt", "trotz des schlechten Wetters", "mit meinen alten Freunden"]
+        },
+        {
+          "label": "Шаг 2: В AKKUSATIV мужского рода (den/einen/meinen) — ВСЕГДА -en!",
+          "items": ["Ich sehe den neuen Film.", "Ich kaufe einen warmen Mantel.", "Ich suche meinen alten Schlüssel."]
+        },
+        {
+          "label": "Шаг 3: Во МНОЖЕСТВЕННОМ числе с артиклем (die/meine/keine/alle) — ВСЕГДА -en!",
+          "items": ["die schönen Tage", "meine neuen Schuhe", "keine großen Probleme", "alle jungen Leute"]
+        },
+        {
+          "label": "Шаг 4: С определённым артиклем (der/die/das) в 5 клетках «пистолетика» — просто -e!",
+          "items": ["Nom: der alte Tisch, die neue Lampe, das gute Buch", "Akk (только ж.р. и ср.р.): die neue Lampe, das gute Buch"]
+        },
+        {
+          "label": "Шаг 5: После ein/kein/mein (где нет окончания) — прилагательное берёт букву артикля!",
+          "items": ["ein guter Freund (deR → -er)", "ein neues Auto (daS → -es)", "eine nette Frau (diE → -e)"]
+        },
+        {
+          "label": "Шаг 6: ВООБЩЕ БЕЗ артикля — прилагательное само становится артиклем!",
+          "items": ["kalter Kaffee (der → -er)", "frische Milch (die → -e)", "kaltes Wasser (das → -es)", "mit heißem Tee (dem → -em)", "gute Freunde (мн.ч. → -e)"]
+        }
+      ]
+    },
+    "tables": [
+      {
+        "title": "1. После определённого артикля (der/die/das, dieser, jeder, welcher)",
+        "headers": ["Род", "Nominativ", "Akkusativ", "Dativ", "Genitiv"],
+        "rows": [
+          ["der (м.р.)", "der neue Tisch (-e)", "den neuen Tisch (-en)", "dem neuen Tisch (-en)", "des neuen Tisches (-en)"],
+          ["die (ж.р.)", "die neue Lampe (-e)", "die neue Lampe (-e)", "der neuen Lampe (-en)", "der neuen Lampe (-en)"],
+          ["das (ср.р.)", "das neue Buch (-e)", "das neue Buch (-e)", "dem neuen Buch (-en)", "des neuen Buches (-en)"],
+          ["die (мн.ч.)", "die neuen Bücher (-en)", "die neuen Bücher (-en)", "den neuen Büchern (-en)", "der neuen Bücher (-en)"]
+        ]
+      },
+      {
+        "title": "2. После неопределённого / притяжательного артикля (ein, kein, mein...)",
+        "headers": ["Род", "Nominativ", "Akkusativ", "Dativ", "Genitiv"],
+        "rows": [
+          ["der (м.р.)", "ein neuer Tisch (-er!)", "einen neuen Tisch (-en)", "einem neuen Tisch (-en)", "eines neuen Tisches (-en)"],
+          ["die (ж.р.)", "eine neue Lampe (-e)", "eine neue Lampe (-e)", "einer neuen Lampe (-en)", "einer neuen Lampe (-en)"],
+          ["das (ср.р.)", "ein neues Buch (-es!)", "ein neues Buch (-es!)", "einem neuen Buch (-en)", "eines neuen Buches (-en)"],
+          ["die (мн.ч.)", "meine neuen Bücher (-en)", "meine neuen Bücher (-en)", "meinen neuen Büchern (-en)", "meiner neuen Bücher (-en)"]
+        ]
+      },
+      {
+        "title": "3. БЕЗ артикля (нулевой артикль: напитки, вещества, мн. число)",
+        "headers": ["Род", "Nominativ", "Akkusativ", "Dativ", "Genitiv"],
+        "rows": [
+          ["der (м.р.)", "kalter Kaffee (-er)", "kalten Kaffee (-en)", "kaltem Kaffee (-em)", "kalten Kaffees (-en!)"],
+          ["die (ж.р.)", "frische Milch (-e)", "frische Milch (-e)", "frischer Milch (-er)", "frischer Milch (-er)"],
+          ["das (ср.р.)", "kaltes Wasser (-es)", "kaltes Wasser (-es)", "kaltem Wasser (-em)", "kalten Wassers (-en!)"],
+          ["die (мн.ч.)", "gute Freunde (-e)", "gute Freunde (-e)", "guten Freunden (-en)", "guter Freunde (-er)"]
+        ]
+      }
+    ],
+    "breakdown": [
+      {
+        "de": "Ich wohne in einer kleinen, aber sehr hellen Wohnung.",
+        "ru": "Я живу в маленькой, но очень светлой квартире.",
+        "steps": "Предлог «in» (где? Wo?) -> Dativ. С любым артиклем («einer») в Dativ все прилагательные получают -en! Даже если их два подряд -> kleinen, hellen."
+      },
+      {
+        "de": "Das ist ein interessanter Film, aber ich habe kein neues Buch dabei.",
+        "ru": "Это интересный фильм, но у меня нет с собой новой книги.",
+        "steps": "«ein» не показывает мужской род у «der Film» -> прилагательное берёт -er («interessanter»). «kein» не показывает средний род у «das Buch» -> берёт -es («neues»)."
+      },
+      {
+        "de": "Zum Frühstück trinke ich gern schwarzen Kaffee mit heißer Milch.",
+        "ru": "На завтрак я люблю пить чёрный кофе с горячим молоком.",
+        "steps": "Оба слова БЕЗ артикля! «der Kaffee» в Akkusativ (den) -> schwarzen; «die Milch» после «mit» (Dativ -> der) -> heißer Milch!"
+      },
+      {
+        "de": "Viele junge Leute kaufen heute gebrauchte Möbel.",
+        "ru": "Многие молодые люди покупают сегодня подержанную мебель.",
+        "steps": "Ловушка! После слов «viele, einige, wenige, mehrere» и чисел (zwei, drei...) прилагательное склоняется КАК БЕЗ АРТИКЛЯ -> мн. число в Nom/Akk получает -e: viele junge Leute!"
+      }
+    ],
+    "traps": [
+      "Если прилагательное стоит ПОСЛЕ глагола (не перед существительным), оно ВООБЩЕ НЕ получает никаких окончаний! «Das Auto ist neu» (НЕ neues!). Окончания есть ТОЛЬКО перед существительным: «ein neues Auto».",
+      "Осторожно со словами «viele, einige, wenige, mehrere, zwei, drei»: они НЕ артикли! После них во мн. числе окончание -e («viele neue Freunde»), а после «alle, beide, keine, meine, die, diese» — всегда -en («alle neuen Freunde»)!",
+      "У прилагательных «teuer» и «dunkel» перед окончанием выпадает внутренняя буква «e»: ein teures Auto (не teueres!), ein dunkler Raum (не dunkeler!). У слова «hoch» перед окончанием пропадает буква «c»: ein hohes Haus (не hoches!)!",
+      "Если вы не уверены в Dativ, Genitiv или мн.ч. с артиклем — смело ставьте «-en»: это покрывает больше 60% всех ситуаций в реальной речи!"
+    ]
+  },
+  "exercises": [
+    {
+      "type": "choice",
+      "question": "Ich habe gestern einen sehr ___ Film im Kino gesehen.",
+      "translation": "Вчера я посмотрел в кино очень интересный фильм. (der Film)",
+      "options": ["spannender", "spannende", "spannenden", "spannendes"],
+      "answer": "spannenden",
+      "explanation": "Der Film (м.р.) в Akkusativ («einen») -> мужской род в Akkusativ с артиклем ВСЕГДА получает -en: spannenden."
+    },
+    {
+      "type": "choice",
+      "question": "Das ist ein ___ Auto, aber es ist leider zu teuer.",
+      "translation": "Это красивая машина, но она, к сожалению, слишком дорогая. (das Auto)",
+      "options": ["schöne", "schönen", "schöner", "schönes"],
+      "answer": "schönes",
+      "explanation": "После «ein» (которое не показывает род) для среднего рода (das Auto) прилагательное берёт сигнал -es -> schönes."
+    },
+    {
+      "type": "input",
+      "question": "Wir wohnen in einem ___ (klein) Dorf in der Nähe von München.",
+      "translation": "Мы живём в маленькой деревне недалеко от Мюнхена.",
+      "answer": "kleinen",
+      "explanation": "«in einem» — это Dativ! В Dativ с любым артиклем ВСЕГДА ставится окончание -en -> kleinen."
+    },
+    {
+      "type": "choice",
+      "question": "Die ___ Schuhe passen mir leider nicht.",
+      "translation": "Новые туфли мне, к сожалению, не подходят. (die Schuhe, мн.ч.)",
+      "options": ["neue", "neuer", "neuen", "neues"],
+      "answer": "neuen",
+      "explanation": "Во множественном числе после определённого артикля («die») ВСЕГДА ставится -en -> die neuen Schuhe."
+    },
+    {
+      "type": "input",
+      "question": "Er ist ein sehr ___ (gut) Freund von mir.",
+      "translation": "Он мой очень хороший друг.",
+      "answer": "guter",
+      "explanation": "После «sein» — Nominativ. Der Freund (м.р.) с неопределённым «ein» -> прилагательное показывает род: -er -> guter."
+    },
+    {
+      "type": "choice",
+      "question": "Morgens trinke ich immer ___ Wasser mit Zitrone.",
+      "translation": "Утром я всегда пью холодную воду с лимоном. (das Wasser, без артикля)",
+      "options": ["kalte", "kalten", "kaltes", "kalter"],
+      "answer": "kaltes",
+      "explanation": "Нулевой артикль! Das Wasser (ср.р.) в Akkusativ -> прилагательное само несёт окончание артикля «das»: -es -> kaltes."
+    },
+    {
+      "type": "build",
+      "translation": "Я ищу тихую квартиру в центре.",
+      "words": ["Ich", "suche", "eine", "ruhige", "Wohnung", "im", "Zentrum."],
+      "answer": "Ich suche eine ruhige Wohnung im Zentrum.",
+      "explanation": "Die Wohnung (ж.р.) в Akkusativ после «eine» -> окончание -e: eine ruhige Wohnung."
+    },
+    {
+      "type": "choice",
+      "question": "Ich trinke meinen Tee am liebsten mit ___ Milch.",
+      "translation": "Я больше всего люблю пить свой чай с тёплым молоком. (die Milch, без артикля)",
+      "options": ["warme", "warmen", "warmer", "warmem"],
+      "answer": "warmer",
+      "explanation": "После «mit» нужен Dativ, артикля нет! Die Milch (ж.р.) в Dativ имела бы артикль «der» -> прилагательное берёт -er: mit warmer Milch!"
+    },
+    {
+      "type": "choice",
+      "question": "Heute kommen viele ___ Gäste zu unserer Feier.",
+      "translation": "Сегодня на наш праздник придут много приятных гостей. (viele + мн.ч.)",
+      "options": ["netten", "nette", "netter", "nettes"],
+      "answer": "nette",
+      "explanation": "Ловушка! После «viele» (не артикль!) прилагательное во мн.ч. склоняется как без артикля -> -e: viele nette Gäste."
+    },
+    {
+      "type": "input",
+      "question": "Vor dem Bahnhof steht ein sehr ___ (hoch) Gebäude.",
+      "translation": "Перед вокзалом стоит очень высокое здание. (das Gebäude)",
+      "answer": "hohes",
+      "explanation": "У «hoch» перед окончанием исчезает буква «c»! Для среднего рода с «ein» -> hohes (не hoches!)."
+    },
+    {
+      "type": "choice",
+      "question": "Alle ___ Teilnehmer haben die Prüfung bestanden!",
+      "translation": "Все прилежные участники сдали экзамен! (alle + мн.ч.)",
+      "options": ["fleißige", "fleißigen", "fleißiger", "fleißiges"],
+      "answer": "fleißigen",
+      "explanation": "После «alle» (в отличие от «viele») прилагательное во мн.ч. ВСЕГДА получает -en -> alle fleißigen Teilnehmer."
+    },
+    {
+      "type": "input",
+      "question": "Das ist ein wirklich ___ (teuer) Restaurant, gehen wir lieber woanders hin.",
+      "translation": "Это действительно дорогой ресторан, пойдём лучше в другое место. (das Restaurant)",
+      "answer": "teures",
+      "explanation": "У «teuer» перед окончанием выпадает внутренняя «e» + сигнал среднего рода -es -> teures."
+    },
+    {
+      "type": "choice",
+      "question": "Der ___ Mantel im Schaufenster gefällt mir sehr gut.",
+      "translation": "Синее пальто в витрине мне очень нравится. (der Mantel)",
+      "options": ["blauer", "blauen", "blaue", "blaues"],
+      "answer": "blaue",
+      "explanation": "Nominativ мужского рода с определённым артиклем «Der» (клетка «пистолетика») -> просто -e: Der blaue Mantel."
+    },
+    {
+      "type": "build",
+      "translation": "Мы едем на нашем новом велосипеде в парк.",
+      "words": ["Wir", "fahren", "mit", "unserem", "neuen", "Fahrrad", "in", "den", "Park."],
+      "answer": "Wir fahren mit unserem neuen Fahrrad in den Park.",
+      "explanation": "После «mit» — Dativ с притяжательным «unserem» -> прилагательное получает -en: neuen."
+    },
+    {
+      "type": "choice",
+      "question": "Trotz des ___ Wetters haben wir einen Ausflug gemacht.",
+      "translation": "Несмотря на плохую погоду, мы съездили на экскурсию. (Genitiv)",
+      "options": ["schlechte", "schlechtes", "schlechten", "schlechter"],
+      "answer": "schlechten",
+      "explanation": "В Genitiv с любым артиклем («des») ВСЕГДА ставится окончание -en -> des schlechten Wetters."
+    },
+    {
+      "type": "build",
+      "translation": "Этот чёрный кофе действительно очень вкусный.",
+      "words": ["Dieser", "schwarze", "Kaffee", "ist", "wirklich", "sehr", "lecker."],
+      "answer": "Dieser schwarze Kaffee ist wirklich sehr lecker.",
+      "explanation": "«Dieser» работает как «der» (м.р. Nominativ -> «schwarze»), а «lecker» стоит после глагола «ist», поэтому окончания НЕ имеет!"
+    }
+  ]
+}
